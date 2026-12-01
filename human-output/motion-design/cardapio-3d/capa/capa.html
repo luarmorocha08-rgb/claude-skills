@@ -1,0 +1,47 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:IS;src:url(../marca/fontes/InstrumentSerif-400-italic.woff2);font-style:italic}
+@font-face{font-family:IS;src:url(../marca/fontes/InstrumentSerif-400-normal.woff2);font-style:normal;font-weight:400}
+@font-face{font-family:JB;src:url(../marca/fontes/JetBrainsMono-400-normal.woff2)}
+@font-face{font-family:IN;src:url(../marca/fontes/Inter-Bold.otf);font-weight:700}
+@font-face{font-family:IN;src:url(../marca/fontes/Inter-SemiBold.otf);font-weight:600}
+html,body{margin:0}
+.c{position:relative;width:1080px;height:1920px;overflow:hidden;background:#0d1017;font-family:IN}
+.luz{position:absolute;inset:0;background:radial-gradient(60% 34% at 50% 34%,rgba(233,169,63,.20),transparent 70%),radial-gradient(70% 30% at 50% 78%,rgba(107,69,18,.45),transparent 75%)}
+.tag{position:absolute;top:215px;left:50%;transform:translateX(-50%);font-family:JB;font-size:30px;letter-spacing:.3em;color:#e9a93f;padding:16px 34px;border-radius:60px;box-shadow:inset 0 0 0 3px rgba(233,169,63,.6);white-space:nowrap}
+h1{position:absolute;top:330px;left:0;right:0;margin:0;text-align:center;font-weight:700;color:#f6efe5;font-size:128px;line-height:.98;letter-spacing:-.035em}
+h1 .g{color:#e9a93f;font-size:250px;letter-spacing:-.04em;display:inline-block;margin:6px 0 2px;text-shadow:0 0 60px rgba(233,169,63,.35)}
+.star{position:absolute;width:86px;height:86px;fill:#e9a93f;filter:drop-shadow(0 0 22px rgba(233,169,63,.8))}
+.chips{position:absolute;top:925px;left:0;right:0;display:flex;justify-content:center;align-items:center;gap:26px}
+.chip{font-family:IS;font-size:52px;padding:14px 32px;border-radius:20px;background:#171c27;color:rgba(246,239,229,.82);box-shadow:inset 0 0 0 2px rgba(246,239,229,.14);position:relative;white-space:nowrap}
+.chip.r::after{content:'';position:absolute;left:12%;right:12%;top:54%;height:5px;border-radius:4px;background:#e9a93f;transform:rotate(-3deg)}
+.chip.n{font-style:italic;color:#e9a93f;box-shadow:inset 0 0 0 3px rgba(233,169,63,.55),0 0 40px rgba(233,169,63,.18)}
+.seta{font-size:48px;color:#e9a93f}
+.palco{position:absolute;left:540px;top:1340px;width:0;height:0;perspective:1300px}
+.tampo{position:absolute;width:800px;height:800px;left:-400px;top:-360px;border-radius:66px;transform:rotateX(56deg) rotateZ(-14deg);background:radial-gradient(ellipse 70% 60% at 40% 35%,rgba(255,255,255,.07),transparent 70%),repeating-linear-gradient(92deg,#3b2718 0 12px,#33210f 14px 28px,#402b1b 30px 39px),#36231a;box-shadow:0 0 0 13px #241509,0 60px 110px rgba(0,0,0,.6)}
+.p{position:absolute;transform:translate(-50%,-50%)}
+.p img{width:100%;display:block}
+.com{position:absolute;right:64px;top:1080px;width:330px;padding:26px 28px;border-radius:22px;background:#171c27;box-shadow:inset 0 0 0 3px rgba(233,169,63,.6),0 22px 50px rgba(0,0,0,.5);transform:rotate(6deg);color:#f6efe5}
+.com b{font-family:JB;font-weight:400;font-size:30px;letter-spacing:.12em;color:#e9a93f}
+.com small{float:right;font-family:JB;font-size:20px;color:#9a958c;margin-top:8px}
+.com div{font-size:24px;font-weight:600;margin-top:12px}
+.com div em{font-style:normal;color:#e9a93f;font-weight:700;margin-right:6px}
+.com .k{margin-top:16px;padding-top:12px;border-top:2px dashed rgba(246,239,229,.14);font-family:JB;font-size:19px;letter-spacing:.1em;color:#e9a93f;font-weight:400}
+.ass{position:absolute;bottom:110px;left:0;right:0;display:flex;justify-content:center;align-items:center;gap:22px}
+.ass .rr{width:84px;height:84px;border-radius:50%;display:grid;place-items:center;font-family:IS,Georgia,serif;font-style:normal;font-weight:400;font-size:42px;color:#e9a93f;box-shadow:inset 0 0 0 4px #e9a93f}
+.ass span{font-family:JB;font-size:40px;color:#f6efe5}
+</style></head><body><div class="c">
+<div class="luz"></div>
+<div class="tag">CARDÁPIO 3D · RESTAURANTES</div>
+<h1>VEJA O PRATO<br><span class="g">EM 3D</span><br>ANTES DE PEDIR</h1>
+<svg class="star" style="left:885px;top:530px" viewBox="0 0 100 100"><path d="M50 0 C53 34 66 47 100 50 C66 53 53 66 50 100 C47 66 34 53 0 50 C34 47 47 34 50 0 Z"/></svg>
+<div class="chips"><span class="chip r">foto pequena</span><span class="seta">→</span><span class="chip n">prato em 3D</span></div>
+<div class="palco"><div class="tampo"></div>
+ <div class="p" style="left:-215px;top:-95px;width:370px"><img src="../midia/prato-massa.png"></div>
+ <div class="p" style="left:170px;top:-150px;width:330px"><img src="../midia/prato-salada.png"></div>
+ <div class="p" style="left:-10px;top:40px;width:240px"><img src="../midia/prato-sobremesa.png"></div>
+ <div class="p" style="left:-290px;top:110px;width:130px"><img src="../midia/prato-bebida.png"></div>
+ <div class="p" style="left:-160px;top:165px;width:130px"><img src="../midia/prato-bebida.png"></div>
+ <div class="p" style="left:200px;top:130px;width:380px"><img src="../midia/prato-burger.png"></div>
+</div>
+<div class="ass"><span class="rr">RR</span><span>@ramosraul.ia</span></div>
+</div></body></html>
