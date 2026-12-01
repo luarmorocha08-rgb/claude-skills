@@ -1,0 +1,168 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:transparent}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+</head><body>
+<script type="module">
+import * as THREE from 'three';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
+
+const prato = new URLSearchParams(location.search).get('p') || 'massa';
+const S = 1024;
+const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(1); renderer.setSize(S, S);
+renderer.setClearColor(0x000000, 0);
+renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.toneMapping = THREE.NeutralToneMapping; renderer.toneMappingExposure = 1.05;
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+document.body.appendChild(renderer.domElement);
+
+const scene = new THREE.Scene();
+const pmrem = new THREE.PMREMGenerator(renderer);
+scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
+scene.environmentIntensity = 0.55;
+
+// câmera de cima, quase ortográfica
+const cam = new THREE.PerspectiveCamera(18, 1, 1, 100);
+const EL = (+(new URLSearchParams(location.search).get('el') || 36)) * Math.PI / 180;
+cam.position.set(0, 44 * Math.sin(EL), 44 * Math.cos(EL)); cam.lookAt(0, 1.2, 0);
+
+// luz-chave do alto à esquerda, sombra macia
+const sol = new THREE.DirectionalLight(0xfff1dc, 2.6);
+sol.position.set(-6, 14, -5); sol.castShadow = true;
+sol.shadow.mapSize.set(2048, 2048); sol.shadow.radius = 9; sol.shadow.blurSamples = 24;
+Object.assign(sol.shadow.camera, { left: -8, right: 8, top: 8, bottom: -8, near: 1, far: 40 });
+sol.shadow.bias = -0.0004; sol.shadow.normalBias = 0.02;
+scene.add(sol);
+const fill = new THREE.DirectionalLight(0xdfe8ff, 0.5); fill.position.set(6, 8, 6); scene.add(fill);
+scene.add(new THREE.HemisphereLight(0xffffff, 0x3a2a1c, 0.35));
+
+// chão invisível que só recebe sombra (contato com a mesa)
+const chao = new THREE.Mesh(new THREE.PlaneGeometry(40, 40), new THREE.ShadowMaterial({ opacity: 0.55 }));
+chao.rotation.x = -Math.PI / 2; chao.receiveShadow = true; scene.add(chao);
+
+// aleatório com semente
+let seed = 7; const rnd = () => { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; };
+const R = (a, b) => a + (b - a) * rnd();
+
+// texturas de ruído em canvas
+function ruido(cor1, cor2, { n = 6000, tam = [1, 3], base, w = 512 } = {}) {
+  const c = document.createElement('canvas'); c.width = c.height = w; const g = c.getContext('2d');
+  g.fillStyle = base || cor1; g.fillRect(0, 0, w, w);
+  for (let i = 0; i < n; i++) { g.fillStyle = rnd() < 0.5 ? cor1 : cor2; g.globalAlpha = R(0.15, 0.6); const s = R(...tam); g.beginPath(); g.ellipse(R(0, w), R(0, w), s, s * R(0.5, 1), R(0, 3), 0, 7); g.fill(); }
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.wrapS = t.wrapT = THREE.RepeatWrapping; return t;
+}
+function madeira() {
+  const w = 1024, c = document.createElement('canvas'); c.width = c.height = w; const g = c.getContext('2d');
+  g.fillStyle = '#8a5a34'; g.fillRect(0, 0, w, w);
+  for (let i = 0; i < 260; i++) { const y = R(0, w); g.strokeStyle = rnd() < 0.5 ? '#6b4224' : '#a06c40'; g.globalAlpha = R(0.12, 0.45); g.lineWidth = R(1, 6); g.beginPath(); g.moveTo(0, y); for (let x = 0; x <= w; x += 32) g.lineTo(x, y + Math.sin(x * 0.01 + i) * R(2, 8)); g.stroke(); }
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t;
+}
+
+// a louça: perfil torneado com aba
+function louca(raio = 5, fundo = 0.5) {
+  const pts = [[0, 0.06], [raio * 0.62, 0.06], [raio * 0.66, 0.1], [raio * 0.72, 0.32], [raio * 0.98, 0.5], [raio, 0.56], [raio * 0.97, 0.6], [raio * 0.72, 0.42], [raio * 0.66, 0.2], [0, 0.17]]
+    .map(([x, y]) => new THREE.Vector2(x, y * fundo * 2));
+  const geo = new THREE.LatheGeometry(pts, 160);
+  const mat = new THREE.MeshPhysicalMaterial({ color: 0xf6f2ea, roughness: 0.18, clearcoat: 1, clearcoatRoughness: 0.08, sheen: 0.2 });
+  const m = new THREE.Mesh(geo, mat); m.castShadow = true; m.receiveShadow = true; return m;
+}
+const add = (m, o = scene) => { m.castShadow = true; m.receiveShadow = true; o.add(m); return m; };
+
+function deformar(geo, f) {
+  const p = geo.attributes.position, v = new THREE.Vector3();
+  for (let i = 0; i < p.count; i++) { v.fromBufferAttribute(p, i); f(v); p.setXYZ(i, v.x, v.y, v.z); }
+  geo.computeVertexNormals(); return geo;
+}
+
+// ─── pratos ───
+function massa() {
+  add(louca(5.2));
+  const amarelo = new THREE.MeshPhysicalMaterial({ color: 0xf0c66e, roughness: 0.42, clearcoat: 0.5, clearcoatRoughness: 0.3 });
+  const geos = [];
+  for (let k = 0; k < 140; k++) {
+    const pts = []; const r0 = R(0.2, 2.7), a0 = R(0, 6.28), voltas = R(0.5, 1.4), h0 = R(0.3, 0.9);
+    for (let i = 0; i <= 40; i++) { const u = i / 40, a = a0 + u * voltas * 6.28, r = r0 + Math.sin(u * 9 + k) * 0.35;
+      const rr = Math.min(3, Math.max(0.1, r)); const alt = h0 + (1 - rr / 3.2) * 1.0 + Math.sin(u * 13 + k) * 0.08;
+      pts.push(new THREE.Vector3(Math.cos(a) * rr, alt, Math.sin(a) * rr)); }
+    geos.push(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 80, 0.075, 6));
+  }
+  add(new THREE.Mesh(mergeGeometries(geos), amarelo));
+  // molho
+  const molho = deformar(new THREE.SphereGeometry(1.25, 96, 48), (v) => { v.y *= 0.32; const n = Math.sin(v.x * 4) * Math.cos(v.z * 5) * 0.12; v.x *= 1 + n; v.z *= 1 + n; });
+  const mm = add(new THREE.Mesh(molho, new THREE.MeshPhysicalMaterial({ color: 0xa8281a, roughness: 0.22, clearcoat: 1, clearcoatRoughness: 0.15 })));
+  mm.position.set(0.15, 1.55, -0.1);
+  // pedacinhos de tomate
+  for (let i = 0; i < 9; i++) { const c = add(new THREE.Mesh(new THREE.SphereGeometry(R(0.12, 0.2), 16, 12), new THREE.MeshPhysicalMaterial({ color: 0xc23a22, roughness: 0.3, clearcoat: 1 }))); const a = R(0, 6.3), r = R(0, 1); c.position.set(Math.cos(a) * r, 1.8, Math.sin(a) * r); }
+  // manjericão
+  folha(0.7, 0x2f7a2c, [-0.5, 1.95, 0.3], 0.6); folha(0.6, 0x3c8a34, [0.45, 1.92, 0.5], -0.9); folha(0.5, 0x2f7a2c, [0.1, 2.0, -0.45], 2.1);
+  // queijo ralado
+  for (let i = 0; i < 60; i++) { const q = add(new THREE.Mesh(new THREE.BoxGeometry(R(0.05, 0.1), 0.03, R(0.12, 0.25)), new THREE.MeshStandardMaterial({ color: 0xfaf3dc, roughness: 0.7 }))); const a = R(0, 6.3), r = R(0, 1.6); q.position.set(Math.cos(a) * r, R(1.5, 1.9), Math.sin(a) * r); q.rotation.set(R(0, 1), R(0, 6), R(0, 1)); }
+}
+function folha(tam, cor, pos, rot, curva = 0.25) {
+  const g = deformar(new THREE.PlaneGeometry(tam * 0.62, tam, 12, 16), (v) => { const y = v.y / tam + 0.5; const larg = Math.sin(Math.PI * y) ** 0.8; v.x *= larg; v.z = (v.x * v.x) * curva * 4 / tam + Math.sin(y * 3) * 0.05; });
+  g.rotateX(-Math.PI / 2);
+  const m = add(new THREE.Mesh(g, new THREE.MeshPhysicalMaterial({ color: cor, roughness: 0.35, clearcoat: 0.6, side: THREE.DoubleSide, sheen: 0.4, sheenColor: new THREE.Color(0x9fd27a) })));
+  m.position.set(...pos); m.rotation.y = rot; m.rotation.x = R(-0.25, 0.25); m.rotation.z = R(-0.25, 0.25); return m;
+}
+function salada() {
+  add(louca(5));
+  const verdes = [0x4f9a36, 0x6cb244, 0x3f8a2e, 0x88c457, 0x2f6e25, 0x9bcf63];
+  for (let i = 0; i < 110; i++) { const a = R(0, 6.3), r = Math.sqrt(rnd()) * 2.9; folha(R(1.2, 2.0), verdes[i % verdes.length], [Math.cos(a) * r, 0.35 + (1 - r / 3.1) * (0.6 + i / 110 * 0.9), Math.sin(a) * r], R(0, 6.3), R(0.2, 0.5)); }
+  for (let i = 0; i < 30; i++) { const a = R(0, 6.3), r = R(0, 1.1); folha(R(1.1, 1.7), verdes[i % verdes.length], [Math.cos(a) * r, 1.45 + R(0, 0.35), Math.sin(a) * r], R(0, 6.3), R(0.2, 0.5)); }
+  for (let i = 0; i < 9; i++) { // tomatinhos cortados
+    const g = new THREE.SphereGeometry(0.42, 32, 16, 0, Math.PI * 2, 0, Math.PI / 2);
+    const t = add(new THREE.Mesh(g, new THREE.MeshPhysicalMaterial({ color: 0xd8331f, roughness: 0.2, clearcoat: 1, side: THREE.DoubleSide })));
+    const a = R(0, 6.3), r = R(0.4, 2.4); t.position.set(Math.cos(a) * r, 1.6 + R(0, 0.3), Math.sin(a) * r); t.rotation.set(R(-0.6, 0.6), R(0, 6), R(-0.6, 0.6));
+    const corte = add(new THREE.Mesh(new THREE.CircleGeometry(0.4, 32), new THREE.MeshPhysicalMaterial({ color: 0xf06a45, roughness: 0.35, clearcoat: 0.8 })));
+    corte.position.copy(t.position); corte.rotation.copy(t.rotation); corte.rotateX(-Math.PI / 2); corte.translateZ(0.002);
+  }
+  for (let i = 0; i < 14; i++) { const q = add(new THREE.Mesh(new THREE.BoxGeometry(R(0.4, 0.8), 0.04, R(0.2, 0.35)), new THREE.MeshStandardMaterial({ color: 0xf6eccb, roughness: 0.55 }))); const a = R(0, 6.3), r = R(0, 2.4); q.position.set(Math.cos(a) * r, 1.9 + R(0, 0.2), Math.sin(a) * r); q.rotation.set(R(-0.3, 0.3), R(0, 6), R(-0.3, 0.3)); }
+}
+function burger() {
+  const tabua = add(new THREE.Mesh(new THREE.CylinderGeometry(5.3, 5.3, 0.45, 128), [new THREE.MeshStandardMaterial({ color: 0x6b4426, roughness: 0.6 }), new THREE.MeshStandardMaterial({ map: madeira(), roughness: 0.55 }), new THREE.MeshStandardMaterial({ color: 0x6b4426 })]));
+  tabua.position.y = 0.225;
+  // carne e queijo aparecendo
+  const carne = add(new THREE.Mesh(deformar(new THREE.CylinderGeometry(2.25, 2.3, 0.5, 64, 2), (v) => { v.x *= 1 + Math.sin(Math.atan2(v.z, v.x) * 7) * 0.03; }), new THREE.MeshStandardMaterial({ map: ruido('#3a1f12', '#5a321c', { base: '#47271a', n: 9000 }), roughness: 0.7 })));
+  carne.position.set(-0.9, 0.95, 0);
+  const queijo = add(new THREE.Mesh(new THREE.BoxGeometry(3.6, 0.06, 3.6), new THREE.MeshPhysicalMaterial({ color: 0xf2b237, roughness: 0.3, clearcoat: 0.6 })));
+  queijo.position.set(-0.9, 1.22, 0); queijo.rotation.y = 0.5;
+  // pão com gergelim
+  const pao = add(new THREE.Mesh(deformar(new THREE.SphereGeometry(2.45, 96, 48, 0, Math.PI * 2, 0, Math.PI / 2), (v) => { v.y *= 0.62; }), new THREE.MeshPhysicalMaterial({ map: ruido('#b8692a', '#d08a42', { base: '#c47a36', n: 4000, tam: [2, 6] }), roughness: 0.42, clearcoat: 0.55, clearcoatRoughness: 0.35 })));
+  pao.position.set(-0.9, 1.25, 0);
+  for (let i = 0; i < 55; i++) { const a = R(0, 6.3), r = Math.sqrt(rnd()) * 2.1; const y = Math.sqrt(Math.max(0, 2.45 ** 2 - r * r)) * 0.62; const s = add(new THREE.Mesh(new THREE.SphereGeometry(0.075, 10, 8), new THREE.MeshStandardMaterial({ color: 0xfbf0d2, roughness: 0.5 }))); s.scale.set(1, 0.45, 1.8); s.position.set(-0.9 + Math.cos(a) * r, 1.25 + y, Math.sin(a) * r); s.rotation.y = R(0, 6); }
+  // fritas
+  const frita = new THREE.MeshPhysicalMaterial({ color: 0xe9b04a, roughness: 0.5, clearcoat: 0.3 });
+  for (let i = 0; i < 34; i++) { const f = add(new THREE.Mesh(new THREE.BoxGeometry(0.32, 0.32, R(1.6, 2.6)), frita)); f.position.set(R(1.6, 3.4), 0.6 + R(0, 0.9), R(-1.6, 1.6)); f.rotation.set(R(-0.3, 0.3), R(0, 6.3), R(-0.3, 0.3)); }
+}
+function bebida() {
+  const vidro = new THREE.MeshPhysicalMaterial({ color: 0xffffff, roughness: 0.03, transparent: true, opacity: 0.22, clearcoat: 1, depthWrite: false, side: THREE.DoubleSide, envMapIntensity: 2.5 });
+  const copo = add(new THREE.Mesh(new THREE.CylinderGeometry(2.3, 2.0, 5, 96, 1, true), vidro)); copo.position.y = 2.5;
+  const aro = add(new THREE.Mesh(new THREE.TorusGeometry(2.28, 0.07, 16, 120), vidro)); aro.rotation.x = Math.PI / 2; aro.position.y = 5;
+  const suco = add(new THREE.Mesh(new THREE.CylinderGeometry(2.18, 1.92, 4.3, 96), new THREE.MeshPhysicalMaterial({ color: 0xf28c14, roughness: 0.18, clearcoat: 1, emissive: 0x6a2c00, emissiveIntensity: 0.25 })));
+  suco.position.y = 2.25;
+  const gelo = new THREE.MeshPhysicalMaterial({ color: 0xfff4e6, roughness: 0.1, transparent: true, opacity: 0.6, clearcoat: 1 });
+  [[-0.7, -0.4, 0.4], [0.6, 0.5, -0.5], [0.2, -0.9, 1.2]].forEach(([x, z, r]) => { const g = add(new THREE.Mesh(deformar(new THREE.BoxGeometry(1.25, 1.1, 1.25, 4, 4, 4), (v) => { v.multiplyScalar(1 - 0.06 * (Math.abs(v.x) + Math.abs(v.z))); }), gelo)); g.position.set(x, 4.45, z); g.rotation.set(R(-0.3, 0.3), r, R(-0.3, 0.3)); });
+  const canudo = add(new THREE.Mesh(new THREE.CylinderGeometry(0.17, 0.17, 6.5, 24, 1, true), new THREE.MeshStandardMaterial({ color: 0xf6efe2, roughness: 0.4, side: THREE.DoubleSide })));
+  canudo.castShadow = false;
+  canudo.position.set(0.9, 4.2, 0.6); canudo.rotation.z = -0.45; canudo.rotation.x = 0.25;
+  const fatia = add(new THREE.Mesh(new THREE.CylinderGeometry(0.9, 0.9, 0.18, 48, 1, false, 0, Math.PI), new THREE.MeshPhysicalMaterial({ color: 0xf7a52b, roughness: 0.4, clearcoat: 0.6 })));
+  fatia.position.set(-1.2, 4.85, 1.1); fatia.rotation.y = 0.8;
+}
+function sobremesa() {
+  add(louca(3.6));
+  const brownie = add(new THREE.Mesh(deformar(new THREE.BoxGeometry(2.6, 0.9, 2.6, 24, 6, 24), (v) => { if (v.y > 0.3) v.y += Math.sin(v.x * 6) * Math.cos(v.z * 5) * 0.05; v.x *= 1 + Math.sin(v.y * 9 + v.z) * 0.01; }), new THREE.MeshStandardMaterial({ map: ruido('#2b150c', '#4a2615', { base: '#3a1d10', n: 7000 }), roughness: 0.75 })));
+  brownie.position.set(-0.2, 0.85, 0.1); brownie.rotation.y = 0.35;
+  const sorvete = add(new THREE.Mesh(deformar(new THREE.SphereGeometry(0.9, 64, 32), (v) => { v.y *= 0.8; v.multiplyScalar(1 + Math.sin(v.x * 7) * Math.sin(v.z * 6) * 0.04); }), new THREE.MeshPhysicalMaterial({ color: 0xfbf3e2, roughness: 0.55, sheen: 0.5 })));
+  sorvete.position.set(0.1, 1.85, -0.05);
+  const calda = add(new THREE.Mesh(deformar(new THREE.SphereGeometry(0.75, 48, 24, 0, 6.3, 0, 0.9), (v) => { v.multiplyScalar(1.12); }), new THREE.MeshPhysicalMaterial({ color: 0x3a1a0c, roughness: 0.12, clearcoat: 1 })));
+  calda.position.set(0.1, 1.92, -0.05);
+  folha(0.55, 0x3d8c3a, [0.55, 2.55, -0.35], 0.6);
+}
+({ massa, salada, burger, bebida, sobremesa })[prato]();
+
+renderer.render(scene, cam);
+window.PRONTO = true;
+</script>
+</body></html>

@@ -21,7 +21,7 @@ Motion.cena('qr', {
     <div class="aparelho">${c.mockup('celular', { classe: 'fone', tela: `
       <div class="app">
         <div class="app-topo"><span>Cardápio</span><b>3D</b></div>
-        ${PRATOS.map(([t, n]) => `<div class="item"><div class="thumb">${C3D.prato(t)}</div><div class="nome"><b>${n}</b><span>ver em 3D</span></div><i class="mais">+</i></div>`).join('')}
+        ${PRATOS.map(([t, n]) => `<div class="item"><div class="thumb">${C3D.prato(c, t)}</div><div class="nome"><b>${n}</b><span>ver em 3D</span></div><i class="mais">+</i></div>`).join('')}
       </div>` })}</div>
     ${C3D.faisca('f-qr')}`,
   poses: {

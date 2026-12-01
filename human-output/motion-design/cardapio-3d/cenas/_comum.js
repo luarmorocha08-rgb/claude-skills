@@ -22,16 +22,8 @@
 
     estrela: (classe = '') => `<svg class="${classe}" viewBox="0 0 100 100" aria-hidden="true"><path d="${ESTRELA}"/></svg>`,
 
-    /** um prato visto de cima: massa, salada, burger, bebida, sobremesa */
-    prato: (tipo, classe = '') => {
-      if (tipo === 'bebida') {
-        return `<div class="c3-prato c3-copo ${classe}"><i class="c3-sombra"></i><i class="c3-liquido"></i><i class="c3-gelo g1"></i><i class="c3-gelo g2"></i><i class="c3-canudo"></i><i class="c3-borda"></i></div>`;
-      }
-      if (tipo === 'burger') {
-        return `<div class="c3-prato c3-tabua ${classe}"><i class="c3-sombra"></i><i class="c3-madeira"></i><i class="c3-fritas"></i><i class="c3-pao"></i></div>`;
-      }
-      return `<div class="c3-prato c3-loucaprato c3-${tipo} ${classe}"><i class="c3-sombra"></i><i class="c3-louca"></i><i class="c3-comida"></i><i class="c3-detalhe"></i></div>`;
-    },
+    /** um prato modelado e renderizado em 3D (midia/prato-<tipo>.png), visto em 3/4, com sombra de contato */
+    prato: (c, tipo, classe = '') => `<div class="c3-prato c3-${tipo} ${classe}">${c.foto('prato-' + tipo)}</div>`,
 
     /** a comanda do pedido (a mesma peça no celular, no voo e no painel) */
     comanda: (classe = '', ponte = '') => `

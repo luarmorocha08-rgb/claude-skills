@@ -11,7 +11,7 @@ Motion.cena('ar', {
       <div class="camera">
         <div class="parede"></div>
         <div class="mundo"><div class="madeira"></div></div>
-        <div class="pratos">${C3D.prato('massa', 'a1')}${C3D.prato('bebida', 'a2')}${C3D.prato('salada', 'a3')}</div>
+        <div class="pratos">${C3D.prato(c, 'bebida', 'a2')}${C3D.prato(c, 'massa', 'a1')}${C3D.prato(c, 'salada', 'a3')}</div>
         <div class="selo">${C3D.estrela('mini')}<span>Ver na minha mesa</span></div>
       </div>` })}</div>
     ${C3D.faisca('f-ar')}`,

@@ -16,7 +16,8 @@
 .cena-qr .app-topo b { font-family: var(--fonte-mono); font-weight: 500; font-size: 2.2cqmin; color: var(--destaque); padding: 0.6cqmin 1.4cqmin; border-radius: 3cqmin; box-shadow: inset 0 0 0 0.2cqmin var(--cartao-borda); }
 .cena-qr .item { display: flex; align-items: center; gap: 2cqmin; padding: 1.8cqmin; border-radius: 2cqmin; background: var(--cartao); box-shadow: inset 0 0 0 0.18cqmin var(--linha); }
 .cena-qr .thumb { position: relative; width: 12cqmin; height: 12cqmin; flex: none; perspective: 40cqmin; }
-.cena-qr .thumb .c3-prato { width: 100%; left: 0; top: 0; transform: rotateX(48deg); }
+.cena-qr .thumb { display: grid; place-items: center; }
+.cena-qr .thumb .c3-prato { position: relative; width: 118%; }
 .cena-qr .nome { flex: 1; display: grid; gap: 0.4cqmin; font-family: var(--fonte-texto); }
 .cena-qr .nome b { font-size: 2.7cqmin; font-weight: 600; color: var(--texto); }
 .cena-qr .nome span { font-family: var(--fonte-mono); font-size: 1.8cqmin; color: var(--destaque); letter-spacing: 0.08em; }

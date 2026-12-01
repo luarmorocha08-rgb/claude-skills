@@ -13,10 +13,9 @@
     repeating-linear-gradient(90deg, #6e4a2c 0 2cqmin, #5e3e24 2.3cqmin 4cqmin, #77512f 4.3cqmin 5.6cqmin);
 }
 .cena-ar .pratos { position: absolute; inset: 0; perspective: 60cqmin; }
-.cena-ar .pratos .c3-prato { transform: rotateX(60deg); }
-.cena-ar .a1 { width: 30cqmin; left: 4%; top: 52%; }
-.cena-ar .a2 { width: 14cqmin; left: 62%; top: 49%; }
-.cena-ar .a3 { width: 24cqmin; left: 46%; top: 62%; }
+.cena-ar .a1 { width: 30cqmin; left: 2%; top: 58%; }
+.cena-ar .a2 { width: 15cqmin; left: 60%; top: 44%; }
+.cena-ar .a3 { width: 25cqmin; left: 44%; top: 66%; }
 .cena-ar .selo { position: absolute; left: 50%; bottom: 6%; translate: -50% 0; display: flex; align-items: center; gap: 1.4cqmin; white-space: nowrap; padding: 1.8cqmin 3cqmin; border-radius: 6cqmin; background: var(--destaque); color: var(--fundo); font-family: var(--fonte-texto); font-weight: 700; font-size: 2.8cqmin; }
 .cena-ar .selo .mini { width: 3cqmin; height: 3cqmin; fill: var(--fundo); }
 .cena-ar .f-ar { left: 72cqw; top: 82cqh; }
