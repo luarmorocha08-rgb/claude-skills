@@ -1,0 +1,52 @@
+/* marca/tokens.css — identidade @ramosraul.ia (lida do Reels "Muse Ember"):
+   fundo azul-noite, texto creme, um destaque dourado; títulos em serifada condensada com a
+   palavra de destaque em itálico dourado; etiquetas em mono espaçada; texto de interface em Inter;
+   a faísca ✦ dourada; luz âmbar sem borda; cards de vidro escuro com fio dourado. */
+
+@font-face { font-family: "Instrument Serif"; src: url("fontes/InstrumentSerif-400-normal.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: block; }
+@font-face { font-family: "Instrument Serif"; src: url("fontes/InstrumentSerif-400-italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: block; }
+@font-face { font-family: "JetBrains Mono"; src: url("fontes/JetBrainsMono-400-normal.woff2") format("woff2"); font-weight: 400 500; font-style: normal; font-display: block; }
+@font-face { font-family: "Inter Marca"; src: url("fontes/Inter-Medium.otf") format("opentype"); font-weight: 500; font-style: normal; font-display: block; }
+@font-face { font-family: "Inter Marca"; src: url("fontes/Inter-SemiBold.otf") format("opentype"); font-weight: 600; font-style: normal; font-display: block; }
+@font-face { font-family: "Inter Marca"; src: url("fontes/Inter-Bold.otf") format("opentype"); font-weight: 700; font-style: normal; font-display: block; }
+
+:root {
+  /* cores */
+  --fundo: #0d1017;
+  --fundo-2: #151a24;
+  --texto: #f6efe5;
+  --texto-suave: #9a958c;
+  --destaque: #e9a93f;
+  --destaque-claro: #ffcf7a;
+  --destaque-grad: linear-gradient(100deg, #f3b955 0%, #e9a93f 55%, #d9922b 100%);
+  --luz-1: #6b4512;
+  --luz-2: #1d2433;
+  --luz-3: #e9a93f;
+  --brilho: #fff6e6;
+  --linha: color-mix(in srgb, var(--texto) 14%, transparent);
+  --ok: #e9a93f;
+
+  /* cards (vidro escuro com fio dourado, como os do Reels) */
+  --cartao: #171c27;
+  --cartao-2: #1e2431;
+  --cartao-borda: color-mix(in srgb, var(--destaque) 55%, transparent);
+  --vidro: #161b26;
+  --vidro-borda: color-mix(in srgb, var(--destaque) 40%, transparent);
+
+  /* tipografia */
+  --fonte-titulo: "Instrument Serif", Georgia, serif;
+  --fonte-texto: "Inter Marca", "Inter", system-ui, sans-serif;
+  --fonte-mono: "JetBrains Mono", ui-monospace, monospace;
+  --titulo-peso: 400;
+  --titulo-tracking: -0.015em;
+  --titulo-entrelinha: 1.0;
+
+  /* forma */
+  --raio: 2.2cqmin;
+  --mockup-moldura: #07090d;
+  --mockup-raio: 6cqmin;
+  --mockup-sombra: #000000;
+}
+
+/* o destaque da marca: itálico dourado */
+.destaque { font-style: italic; }

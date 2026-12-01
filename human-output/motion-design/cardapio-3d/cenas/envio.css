@@ -1,0 +1,19 @@
+.cena-envio { --luz-a-x: 66%; --luz-a-y: 36%; --luz-b-x: 30%; --luz-b-y: 74%; }
+.cena-envio .frase { position: absolute; left: 6cqw; right: 6cqw; top: 14cqh; font-size: 13.5cqmin; }
+.cena-envio .aparelho { position: absolute; left: 9cqw; top: 41cqh; rotate: -5deg; }
+.cena-envio .fone.m-celular { width: 44cqmin; }
+.cena-envio .resumo { position: absolute; inset: 0; padding: 9cqmin 3.4cqmin 4cqmin; background: var(--fundo); display: flex; flex-direction: column; font-family: var(--fonte-texto); }
+.cena-envio .r-topo { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 3cqmin; }
+.cena-envio .r-topo span { font-family: var(--fonte-titulo); font-size: 5.6cqmin; color: var(--texto); }
+.cena-envio .r-topo b { font-family: var(--fonte-mono); font-weight: 500; font-size: 2.2cqmin; color: var(--destaque); letter-spacing: 0.1em; }
+.cena-envio .resumo ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 2cqmin; }
+.cena-envio .resumo li { font-size: 2.5cqmin; font-weight: 500; color: var(--texto); padding-bottom: 1.6cqmin; border-bottom: 0.18cqmin solid var(--linha); }
+.cena-envio .resumo li em { font-style: normal; font-weight: 700; color: var(--destaque); margin-right: 0.6cqmin; }
+.cena-envio .enviar { margin-top: auto; padding: 2.6cqmin; border-radius: 2.2cqmin; text-align: center; background: var(--destaque); color: var(--fundo); font-weight: 700; font-size: 2.9cqmin; box-shadow: 0 0 5cqmin color-mix(in srgb, var(--destaque) 35%, transparent); }
+.cena-envio .voo { right: 5cqw; top: 31cqh; rotate: 7deg; }
+.cena-envio .rastro {
+  position: absolute; left: 40cqw; top: 46cqh; width: 40cqw; height: 26cqh;
+  background: radial-gradient(ellipse 50% 22% at 50% 50%, color-mix(in srgb, var(--destaque) 22%, transparent), transparent 100%);
+  rotate: -52deg; filter: blur(1.2cqmin);
+}
+.cena-envio .f-envio { left: 84cqw; top: 33cqh; }

@@ -1,0 +1,34 @@
+.cena-cozinha { --luz-a-x: 30%; --luz-a-y: 56%; --luz-b-x: 74%; --luz-b-y: 30%; }
+.cena-cozinha .frase { position: absolute; left: 6cqw; right: 6cqw; top: 14cqh; font-size: 13.5cqmin; }
+.cena-cozinha .painel {
+  position: absolute; left: 5cqw; right: 5cqw; top: 37cqh; height: 39cqh; padding: 2.6cqmin;
+  border-radius: 3.4cqmin; background: var(--mockup-moldura);
+  box-shadow: inset 0 0 0 0.2cqmin color-mix(in srgb, #fff 9%, transparent), 0 4cqmin 9cqmin color-mix(in srgb, #000 55%, transparent);
+  display: flex; flex-direction: column; gap: 2cqmin; font-family: var(--fonte-texto);
+}
+.cena-cozinha .p-barra { display: flex; align-items: center; gap: 1.6cqmin; padding: 0.6cqmin 1cqmin 0; }
+.cena-cozinha .p-barra span { font-family: var(--fonte-titulo); font-size: 4.6cqmin; color: var(--texto); }
+.cena-cozinha .p-barra i { flex: 1; }
+.cena-cozinha .p-barra .hora { font-family: var(--fonte-mono); font-size: 2cqmin; letter-spacing: 0.18em; color: var(--destaque); }
+.cena-cozinha .colunas { flex: 1; display: grid; grid-template-columns: 1.35fr 1fr 1fr; gap: 1.6cqmin; min-height: 0; }
+.cena-cozinha .col { border-radius: 2cqmin; background: var(--fundo-2); padding: 1.8cqmin; display: flex; flex-direction: column; gap: 1.4cqmin; }
+.cena-cozinha .col h4 { margin: 0 0 0.4cqmin; font-family: var(--fonte-mono); font-weight: 500; font-size: 1.9cqmin; letter-spacing: 0.14em; color: var(--texto-suave); display: flex; justify-content: space-between; }
+.cena-cozinha .col h4 em { font-style: normal; color: var(--texto); }
+.cena-cozinha .novos h4, .cena-cozinha .novos h4 em { color: var(--destaque); }
+.cena-cozinha .mini { padding: 1.6cqmin; border-radius: 1.4cqmin; background: var(--cartao-2); display: grid; gap: 0.6cqmin; opacity: 0.75; }
+.cena-cozinha .mini b { font-family: var(--fonte-mono); font-weight: 500; font-size: 2cqmin; letter-spacing: 0.1em; color: var(--texto); }
+.cena-cozinha .mini span { font-size: 1.9cqmin; color: var(--texto-suave); }
+.cena-cozinha .nova {
+  padding: 2cqmin; border-radius: 1.6cqmin; background: var(--cartao);
+  box-shadow: inset 0 0 0 0.3cqmin var(--destaque), 0 0 5cqmin color-mix(in srgb, var(--destaque) 26%, transparent);
+}
+.cena-cozinha .n-topo { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 1.4cqmin; }
+.cena-cozinha .n-topo b { font-family: var(--fonte-mono); font-weight: 500; font-size: 2.7cqmin; letter-spacing: 0.1em; color: var(--destaque); }
+.cena-cozinha .n-topo span { font-family: var(--fonte-mono); font-size: 1.9cqmin; color: var(--texto-suave); }
+.cena-cozinha .nova ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 1cqmin; }
+.cena-cozinha .nova li { font-size: 2.3cqmin; font-weight: 500; color: var(--texto); }
+.cena-cozinha .nova li em { font-style: normal; font-weight: 700; color: var(--destaque); margin-right: 0.4cqmin; }
+.cena-cozinha .n-obs { margin-top: 1.4cqmin; padding: 1cqmin 1.4cqmin; border-radius: 1cqmin; background: color-mix(in srgb, var(--destaque) 14%, transparent); font-size: 2cqmin; font-weight: 600; color: var(--destaque-claro); }
+.cena-cozinha .legenda { position: absolute; left: 6cqw; right: 6cqw; top: 80cqh; display: flex; justify-content: center; align-items: center; gap: 2.4cqmin; font-family: var(--fonte-titulo); font-style: italic; font-size: 5cqmin; color: color-mix(in srgb, var(--texto) 82%, transparent); white-space: nowrap; }
+.cena-cozinha .legenda .sep { width: 3cqmin; height: 3cqmin; fill: var(--destaque); }
+.cena-cozinha .f-cozinha { left: 13cqw; top: 46cqh; }

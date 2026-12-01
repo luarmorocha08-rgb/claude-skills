@@ -1,0 +1,23 @@
+.cena-mesa { --luz-a-x: 50%; --luz-a-y: 62%; --luz-b-x: 70%; --luz-b-y: 24%; }
+.cena-mesa .frase { position: absolute; left: 6cqw; right: 6cqw; top: 14cqh; font-size: 13.5cqmin; }
+.cena-mesa .palco { position: absolute; left: 50%; top: 58cqh; width: 0; height: 0; perspective: 120cqmin; }
+.cena-mesa .tampo {
+  position: absolute; width: 68cqmin; height: 68cqmin; left: -34cqmin; top: -34cqmin; border-radius: 6cqmin;
+  transform: rotateX(56deg) rotateZ(-14deg); transform-style: preserve-3d;
+  background:
+    radial-gradient(ellipse 70% 60% at 40% 35%, color-mix(in srgb, #fff 7%, transparent), transparent 70%),
+    repeating-linear-gradient(92deg, #3b2718 0 1.1cqmin, #33210f 1.3cqmin 2.6cqmin, #402b1b 2.8cqmin 3.6cqmin),
+    #36231a;
+  box-shadow: 0 0 0 1.2cqmin #241509, 0 6cqmin 10cqmin color-mix(in srgb, #000 60%, transparent);
+}
+.cena-mesa .veio { position: absolute; inset: 0; border-radius: inherit; background: linear-gradient(180deg, color-mix(in srgb, var(--destaque) 8%, transparent), transparent 40%); }
+.cena-mesa .c3-prato { width: 27cqmin; }
+.cena-mesa .p1 { left: 8%; top: 10%; }
+.cena-mesa .p2 { left: 56%; top: 8%; width: 24cqmin; }
+.cena-mesa .p3 { left: 50%; top: 52%; width: 29cqmin; }
+.cena-mesa .p4 { left: 12%; top: 58%; width: 12cqmin; }
+.cena-mesa .p5 { left: 28%; top: 70%; width: 12cqmin; }
+.cena-mesa .p6 { left: 34%; top: 36%; width: 18cqmin; }
+.cena-mesa .contador { position: absolute; left: 6cqw; right: 6cqw; bottom: 18cqh; display: flex; justify-content: center; align-items: center; gap: 2.4cqmin; font-family: var(--fonte-mono); font-size: 2.4cqmin; letter-spacing: 0.18em; color: var(--texto-suave); }
+.cena-mesa .contador b { font-family: var(--fonte-titulo); font-weight: 400; letter-spacing: 0; font-size: 6.4cqmin; color: var(--destaque); font-style: italic; }
+.cena-mesa .f-mesa { left: 70cqw; top: 66cqh; }

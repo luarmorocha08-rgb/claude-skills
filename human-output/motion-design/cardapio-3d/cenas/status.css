@@ -1,0 +1,21 @@
+.cena-status { --luz-a-x: 56%; --luz-a-y: 66%; --luz-b-x: 24%; --luz-b-y: 30%; }
+.cena-status .frase { position: absolute; left: 6cqw; right: 6cqw; top: 14cqh; font-size: 13.5cqmin; }
+.cena-status .aparelho { position: absolute; left: 50%; top: 62cqh; translate: -50% -50%; }
+.cena-status .fone.m-celular { width: 54cqmin; }
+.cena-status .acomp { position: absolute; inset: 0; padding: 10cqmin 4cqmin 4cqmin; background: var(--fundo); font-family: var(--fonte-texto); }
+.cena-status .a-topo { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 6cqmin; }
+.cena-status .a-topo span { font-family: var(--fonte-titulo); font-size: 6.4cqmin; color: var(--texto); }
+.cena-status .a-topo b { font-family: var(--fonte-mono); font-weight: 500; font-size: 2cqmin; letter-spacing: 0.16em; color: var(--destaque); }
+.cena-status .linha-tempo { position: relative; display: grid; gap: 9cqmin; padding-left: 1cqmin; }
+.cena-status .trilho, .cena-status .enche { position: absolute; left: 3.1cqmin; top: 2cqmin; bottom: 4cqmin; width: 0.5cqmin; border-radius: 1cqmin; }
+.cena-status .trilho { background: var(--linha); }
+.cena-status .enche { background: var(--destaque); transform-origin: 50% 0; box-shadow: 0 0 2cqmin color-mix(in srgb, var(--destaque) 50%, transparent); }
+.cena-status .etapa { position: relative; display: flex; gap: 3cqmin; align-items: flex-start; }
+.cena-status .ponto { width: 4.6cqmin; height: 4.6cqmin; flex: none; border-radius: 50%; background: var(--destaque); box-shadow: 0 0 0 1cqmin var(--fundo), 0 0 3cqmin color-mix(in srgb, var(--destaque) 50%, transparent); }
+.cena-status .etapa b { display: block; font-size: 3.4cqmin; font-weight: 600; color: var(--texto); }
+.cena-status .etapa span { display: block; margin-top: 0.6cqmin; font-size: 2.3cqmin; color: var(--texto-suave); }
+.cena-status .e2 b { font-family: var(--fonte-titulo); font-style: italic; font-weight: 400; font-size: 5.4cqmin; color: var(--destaque); }
+.cena-status .selos span { position: absolute; font-family: var(--fonte-mono); font-size: 2.3cqmin; letter-spacing: 0.2em; color: var(--destaque); padding: 1.2cqmin 2.2cqmin; border-radius: 6cqmin; background: var(--cartao); box-shadow: inset 0 0 0 0.22cqmin var(--cartao-borda); }
+.cena-status .s1 { left: 6cqw; top: 46cqh; rotate: -6deg; }
+.cena-status .s2 { right: 6cqw; top: 68cqh; rotate: 5deg; }
+.cena-status .f-status { left: 31cqw; top: 70.5cqh; }

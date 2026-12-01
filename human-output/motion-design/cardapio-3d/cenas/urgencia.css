@@ -1,0 +1,13 @@
+.cena-urgencia { --luz-a-x: 56%; --luz-a-y: 58%; --luz-b-x: 24%; --luz-b-y: 26%; }
+.cena-urgencia .frase { position: absolute; left: 6cqw; right: 6cqw; top: 14cqh; font-size: 12.5cqmin; }
+.cena-urgencia .cidade { position: absolute; left: 10cqw; right: 10cqw; top: 39cqh; display: grid; grid-template-columns: repeat(6, 1fr); gap: 2.4cqmin; }
+.cena-urgencia .loja { --aceso: 1; position: relative; aspect-ratio: 1; border-radius: 1.8cqmin; background: var(--cartao); box-shadow: inset 0 0 0 0.18cqmin var(--linha); }
+.cena-urgencia .loja b { position: absolute; left: 22%; right: 22%; top: 20%; height: 18%; border-radius: 0.8cqmin 0.8cqmin 0 0; background: color-mix(in srgb, var(--texto) 10%, transparent); }
+.cena-urgencia .loja::after { content: ''; position: absolute; left: 38%; right: 38%; bottom: 0; height: 32%; border-radius: 0.6cqmin 0.6cqmin 0 0; background: color-mix(in srgb, var(--texto) 8%, transparent); }
+.cena-urgencia .loja.acesa {
+  background: color-mix(in srgb, var(--destaque) calc(var(--aceso) * 100%), var(--cartao));
+  box-shadow: 0 0 calc(var(--aceso) * 7cqmin) color-mix(in srgb, var(--destaque) calc(var(--aceso) * 60%), transparent);
+  scale: calc(1 + var(--aceso) * 0.12); z-index: 2;
+}
+.cena-urgencia .loja.acesa b, .cena-urgencia .loja.acesa::after { background: color-mix(in srgb, var(--fundo) calc(var(--aceso) * 45%), transparent); }
+.cena-urgencia .f-urg { left: 59cqw; top: 54cqh; }

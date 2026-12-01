@@ -1,0 +1,3 @@
+.cena-virada { --luz-a-x: 50%; --luz-a-y: 56%; --luz-b-x: 30%; --luz-b-y: 30%; }
+.cena-virada .frase { position: absolute; left: 6cqw; right: 6cqw; top: 50%; translate: 0 -50%; font-size: 27cqmin; line-height: 0.95; }
+.cena-virada .f-virada { left: 84cqw; top: 58cqh; }

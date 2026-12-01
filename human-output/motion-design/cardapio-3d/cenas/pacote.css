@@ -1,0 +1,14 @@
+.cena-pacote { --luz-a-x: 64%; --luz-a-y: 56%; --luz-b-x: 30%; --luz-b-y: 28%; }
+.cena-pacote .frase { position: absolute; left: 6cqw; right: 6cqw; top: 14cqh; font-size: 12.5cqmin; }
+.cena-pacote .cards { position: absolute; left: 9cqw; right: 9cqw; top: 41cqh; display: grid; gap: 3cqmin; }
+.cena-pacote .card {
+  display: flex; align-items: center; gap: 4cqmin; padding: 4.4cqmin 5cqmin; border-radius: 3cqmin;
+  background: linear-gradient(140deg, var(--cartao-2), var(--cartao));
+  box-shadow: inset 0 0 0 0.25cqmin var(--cartao-borda), 0 3cqmin 6cqmin color-mix(in srgb, #000 40%, transparent);
+}
+.cena-pacote .ic { width: 11cqmin; height: 11cqmin; flex: none; border-radius: 2.4cqmin; display: grid; place-items: center; background: color-mix(in srgb, var(--destaque) 12%, transparent); }
+.cena-pacote .ic svg { width: 6.4cqmin; height: 6.4cqmin; fill: none; stroke: var(--destaque); stroke-width: 1.7; stroke-linejoin: round; stroke-linecap: round; }
+.cena-pacote .card p { margin: 0; font-family: var(--fonte-titulo); font-size: 7cqmin; line-height: 1.05; color: var(--texto); }
+.cena-pacote .card p em { color: var(--destaque); }
+.cena-pacote .k1 { margin-left: 5cqw; margin-right: -5cqw; }
+.cena-pacote .f-pacote { left: 86cqw; top: 70cqh; }

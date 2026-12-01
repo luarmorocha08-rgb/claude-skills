@@ -1,0 +1,15 @@
+.cena-cta { --luz-a-x: 50%; --luz-a-y: 40%; --luz-b-x: 30%; --luz-b-y: 74%; }
+.cena-cta .frase { position: absolute; left: 6cqw; right: 6cqw; top: 13cqh; font-size: 15cqmin; line-height: 0.9; }
+.cena-cta .gigante { display: inline-block; font-size: 44cqmin; line-height: 0.9; }
+.cena-cta .apoio-cta { position: absolute; left: 6cqw; right: 6cqw; top: 53cqh; margin: 0; text-align: center; font-family: var(--fonte-texto); font-weight: 500; font-size: 3.6cqmin; line-height: 1.4; color: color-mix(in srgb, var(--texto) 78%, transparent); }
+.cena-cta .comentario { position: absolute; left: 12cqw; right: 12cqw; top: 62cqh; padding: 3cqmin 3.4cqmin; border-radius: 2.6cqmin; background: var(--cartao); box-shadow: inset 0 0 0 0.22cqmin var(--linha), 0 3cqmin 6cqmin color-mix(in srgb, #000 40%, transparent); }
+.cena-cta .c-topo { display: flex; justify-content: space-between; font-family: var(--fonte-mono); font-size: 2cqmin; letter-spacing: 0.2em; color: var(--texto-suave); margin-bottom: 2.4cqmin; }
+.cena-cta .c-topo i { font-style: normal; color: var(--destaque); letter-spacing: 0; font-size: 2.8cqmin; }
+.cena-cta .c-linha { display: flex; align-items: center; gap: 2.4cqmin; }
+.cena-cta .avatar { width: 7cqmin; height: 7cqmin; border-radius: 50%; background: linear-gradient(140deg, #3a4456, #232a37); box-shadow: inset 0 0 0 0.2cqmin var(--linha); }
+.cena-cta .balao { display: flex; align-items: center; gap: 1.2cqmin; padding: 1.6cqmin 3cqmin; border-radius: 3cqmin; background: var(--cartao-2); font-family: var(--fonte-texto); font-weight: 700; font-size: 4cqmin; color: var(--texto); }
+.cena-cta .balao .mini { width: 3.4cqmin; height: 3.4cqmin; fill: var(--destaque); }
+.cena-cta .assina-fim { position: absolute; left: 0; right: 0; top: 80cqh; display: flex; justify-content: center; align-items: center; gap: 2cqmin; }
+.cena-cta .assina-fim .c3-rr { width: 8cqmin; height: 8cqmin; font-size: 3.8cqmin; }
+.cena-cta .assina-fim .c3-arroba { font-size: 3.6cqmin; color: var(--texto); }
+.cena-cta .f-cta { left: 80cqw; top: 38cqh; }
