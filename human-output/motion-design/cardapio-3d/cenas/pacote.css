@@ -12,3 +12,5 @@
 .cena-pacote .card p em { color: var(--destaque); }
 .cena-pacote .k1 { margin-left: 5cqw; margin-right: -5cqw; }
 .cena-pacote .f-pacote { left: 86cqw; top: 70cqh; }
+
+.cena-pacote .card small { display: block; margin-top: 1.2cqmin; font-family: var(--fonte-mono); font-size: 1.9cqmin; letter-spacing: 0.14em; color: var(--texto-suave); }

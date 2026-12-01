@@ -23,3 +23,11 @@
 .cena-qr .nome span { font-family: var(--fonte-mono); font-size: 1.8cqmin; color: var(--destaque); letter-spacing: 0.08em; }
 .cena-qr .mais { font-style: normal; width: 5.4cqmin; height: 5.4cqmin; border-radius: 50%; display: grid; place-items: center; background: var(--destaque); color: var(--fundo); font-family: var(--fonte-texto); font-weight: 700; font-size: 3.6cqmin; }
 .cena-qr .f-qr { left: 26cqw; top: 42cqh; }
+
+.cena-qr .cats { display: flex; gap: 1.2cqmin; margin: -0.4cqmin 0 0.4cqmin; }
+.cena-qr .cats i { font-style: normal; font-family: var(--fonte-texto); font-weight: 600; font-size: 1.9cqmin; padding: 0.9cqmin 1.6cqmin; border-radius: 3cqmin; color: var(--texto-suave); background: var(--cartao); }
+.cena-qr .cats i.on { color: var(--fundo); background: var(--destaque); }
+.cena-qr .barra-pedido { margin-top: auto; display: flex; justify-content: space-between; align-items: center; padding: 2cqmin 2.6cqmin; border-radius: 2cqmin; background: var(--destaque); color: var(--fundo); font-family: var(--fonte-texto); font-size: 2.3cqmin; font-weight: 600; }
+.cena-qr .barra-pedido b { font-weight: 800; }
+.cena-qr .barra-pedido em { font-style: normal; font-weight: 800; }
+.cena-qr .toque { position: absolute; left: 86.5cqw; top: 55.5cqh; width: 7cqmin; height: 7cqmin; translate: -50% -50%; border-radius: 50%; background: radial-gradient(closest-side, color-mix(in srgb, var(--brilho) 45%, transparent), transparent); }

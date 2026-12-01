@@ -22,3 +22,10 @@
 .cena-mesa .contador { position: absolute; left: 6cqw; right: 6cqw; bottom: 12cqh; display: flex; justify-content: center; align-items: center; gap: 2.4cqmin; font-family: var(--fonte-mono); font-size: 2.4cqmin; letter-spacing: 0.18em; color: var(--texto-suave); }
 .cena-mesa .contador b { font-family: var(--fonte-titulo); font-weight: 400; letter-spacing: 0; font-size: 6.4cqmin; color: var(--destaque); font-style: italic; }
 .cena-mesa .f-mesa { left: 70cqw; top: 66cqh; }
+
+.cena-mesa .etq { position: absolute; translate: -50% 0; font-family: var(--fonte-mono); font-size: 2cqmin; letter-spacing: 0.08em; color: var(--texto); padding: 0.9cqmin 1.8cqmin; border-radius: 3cqmin; background: color-mix(in srgb, var(--fundo) 78%, transparent); box-shadow: inset 0 0 0 0.2cqmin var(--cartao-borda); white-space: nowrap; }
+.cena-mesa .e1 { left: 31cqw; top: 41.5cqh; }
+.cena-mesa .e2 { left: 67cqw; top: 39cqh; }
+.cena-mesa .e3 { left: 69cqw; top: 73cqh; }
+.cena-mesa .gesto { position: absolute; left: 0; right: 0; bottom: 7.5cqh; display: flex; justify-content: center; align-items: center; gap: 2cqmin; font-family: var(--fonte-mono); font-size: 2.1cqmin; letter-spacing: 0.12em; color: color-mix(in srgb, var(--texto) 55%, transparent); }
+.cena-mesa .gesto i { width: 0.6cqmin; height: 0.6cqmin; border-radius: 50%; background: var(--destaque); }

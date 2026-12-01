@@ -17,3 +17,7 @@
   rotate: -52deg; filter: blur(1.2cqmin);
 }
 .cena-envio .f-envio { left: 84cqw; top: 33cqh; }
+
+.cena-envio .total { display: grid; grid-template-columns: auto 1fr auto auto; gap: 0.6cqmin 1.6cqmin; align-items: baseline; margin: 2.4cqmin 0 2cqmin; font-size: 2.1cqmin; color: var(--texto-suave); }
+.cena-envio .total b { font-family: var(--fonte-mono); font-weight: 500; font-size: 2.6cqmin; color: var(--texto); }
+.cena-envio .aviso { position: absolute; left: 9cqw; top: 82cqh; font-family: var(--fonte-texto); font-weight: 700; font-size: 2.8cqmin; color: var(--fundo); background: var(--destaque); padding: 1.6cqmin 3cqmin; border-radius: 4cqmin; box-shadow: 0 1.6cqmin 4cqmin color-mix(in srgb, #000 40%, transparent); }

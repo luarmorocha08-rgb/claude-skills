@@ -13,3 +13,5 @@
 .cena-cta .assina-fim .c3-rr { width: 8cqmin; height: 8cqmin; font-size: 3.8cqmin; }
 .cena-cta .assina-fim .c3-arroba { font-size: 3.6cqmin; color: var(--texto); }
 .cena-cta .f-cta { left: 80cqw; top: 38cqh; }
+
+.cena-cta .seta-baixo { position: absolute; left: 0; right: 0; top: 74cqh; text-align: center; font-family: var(--fonte-mono); font-size: 2.3cqmin; letter-spacing: 0.2em; text-transform: uppercase; color: var(--destaque); }

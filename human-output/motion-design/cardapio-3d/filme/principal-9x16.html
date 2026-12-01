@@ -596,6 +596,14 @@ body.m-com-player {
 .cena-qr .mais { font-style: normal; width: 5.4cqmin; height: 5.4cqmin; border-radius: 50%; display: grid; place-items: center; background: var(--destaque); color: var(--fundo); font-family: var(--fonte-texto); font-weight: 700; font-size: 3.6cqmin; }
 .cena-qr .f-qr { left: 26cqw; top: 42cqh; }
 
+.cena-qr .cats { display: flex; gap: 1.2cqmin; margin: -0.4cqmin 0 0.4cqmin; }
+.cena-qr .cats i { font-style: normal; font-family: var(--fonte-texto); font-weight: 600; font-size: 1.9cqmin; padding: 0.9cqmin 1.6cqmin; border-radius: 3cqmin; color: var(--texto-suave); background: var(--cartao); }
+.cena-qr .cats i.on { color: var(--fundo); background: var(--destaque); }
+.cena-qr .barra-pedido { margin-top: auto; display: flex; justify-content: space-between; align-items: center; padding: 2cqmin 2.6cqmin; border-radius: 2cqmin; background: var(--destaque); color: var(--fundo); font-family: var(--fonte-texto); font-size: 2.3cqmin; font-weight: 600; }
+.cena-qr .barra-pedido b { font-weight: 800; }
+.cena-qr .barra-pedido em { font-style: normal; font-weight: 800; }
+.cena-qr .toque { position: absolute; left: 86.5cqw; top: 55.5cqh; width: 7cqmin; height: 7cqmin; translate: -50% -50%; border-radius: 50%; background: radial-gradient(closest-side, color-mix(in srgb, var(--brilho) 45%, transparent), transparent); }
+
 /* ── cenas/mesa.css ── */
 .cena-mesa { --luz-a-x: 50%; --luz-a-y: 62%; --luz-b-x: 70%; --luz-b-y: 24%; }
 .cena-mesa .frase { position: absolute; left: 6cqw; right: 6cqw; top: 14cqh; font-size: 13.5cqmin; }
@@ -622,6 +630,13 @@ body.m-com-player {
 .cena-mesa .contador b { font-family: var(--fonte-titulo); font-weight: 400; letter-spacing: 0; font-size: 6.4cqmin; color: var(--destaque); font-style: italic; }
 .cena-mesa .f-mesa { left: 70cqw; top: 66cqh; }
 
+.cena-mesa .etq { position: absolute; translate: -50% 0; font-family: var(--fonte-mono); font-size: 2cqmin; letter-spacing: 0.08em; color: var(--texto); padding: 0.9cqmin 1.8cqmin; border-radius: 3cqmin; background: color-mix(in srgb, var(--fundo) 78%, transparent); box-shadow: inset 0 0 0 0.2cqmin var(--cartao-borda); white-space: nowrap; }
+.cena-mesa .e1 { left: 31cqw; top: 41.5cqh; }
+.cena-mesa .e2 { left: 67cqw; top: 39cqh; }
+.cena-mesa .e3 { left: 69cqw; top: 73cqh; }
+.cena-mesa .gesto { position: absolute; left: 0; right: 0; bottom: 7.5cqh; display: flex; justify-content: center; align-items: center; gap: 2cqmin; font-family: var(--fonte-mono); font-size: 2.1cqmin; letter-spacing: 0.12em; color: color-mix(in srgb, var(--texto) 55%, transparent); }
+.cena-mesa .gesto i { width: 0.6cqmin; height: 0.6cqmin; border-radius: 50%; background: var(--destaque); }
+
 /* ── cenas/ar.css ── */
 .cena-ar { --luz-a-x: 40%; --luz-a-y: 60%; --luz-b-x: 70%; --luz-b-y: 30%; }
 .cena-ar .frase { position: absolute; left: 6cqw; right: 6cqw; top: 14cqh; font-size: 13.5cqmin; }
@@ -644,6 +659,10 @@ body.m-com-player {
 .cena-ar .selo { position: absolute; left: 50%; bottom: 6%; translate: -50% 0; display: flex; align-items: center; gap: 1.4cqmin; white-space: nowrap; padding: 1.8cqmin 3cqmin; border-radius: 6cqmin; background: var(--destaque); color: var(--fundo); font-family: var(--fonte-texto); font-weight: 700; font-size: 2.8cqmin; }
 .cena-ar .selo .mini { width: 3cqmin; height: 3cqmin; fill: var(--fundo); }
 .cena-ar .f-ar { left: 72cqw; top: 82cqh; }
+
+.cena-ar .grade { position: absolute; inset: 0; background-image: radial-gradient(circle, color-mix(in srgb, var(--destaque-claro) 70%, transparent) 0 0.35cqmin, transparent 0.5cqmin); background-size: 4cqmin 4cqmin; mask-image: radial-gradient(ellipse 45% 35% at 50% 30%, #000 30%, transparent 75%); opacity: 0.55; }
+.cena-ar .detectada { position: absolute; left: 50%; top: 12%; translate: -50% 0; display: flex; align-items: center; gap: 1cqmin; white-space: nowrap; font-family: var(--fonte-mono); font-size: 1.9cqmin; letter-spacing: 0.14em; text-transform: uppercase; color: var(--destaque); padding: 1cqmin 1.8cqmin; border-radius: 3cqmin; background: color-mix(in srgb, var(--fundo) 70%, transparent); box-shadow: inset 0 0 0 0.2cqmin var(--cartao-borda); }
+.cena-ar .detectada .mini { width: 2.2cqmin; height: 2.2cqmin; fill: var(--destaque); }
 
 /* ── cenas/virada.css ── */
 .cena-virada { --luz-a-x: 50%; --luz-a-y: 56%; --luz-b-x: 30%; --luz-b-y: 30%; }
@@ -670,6 +689,10 @@ body.m-com-player {
   rotate: -52deg; filter: blur(1.2cqmin);
 }
 .cena-envio .f-envio { left: 84cqw; top: 33cqh; }
+
+.cena-envio .total { display: grid; grid-template-columns: auto 1fr auto auto; gap: 0.6cqmin 1.6cqmin; align-items: baseline; margin: 2.4cqmin 0 2cqmin; font-size: 2.1cqmin; color: var(--texto-suave); }
+.cena-envio .total b { font-family: var(--fonte-mono); font-weight: 500; font-size: 2.6cqmin; color: var(--texto); }
+.cena-envio .aviso { position: absolute; left: 9cqw; top: 82cqh; font-family: var(--fonte-texto); font-weight: 700; font-size: 2.8cqmin; color: var(--fundo); background: var(--destaque); padding: 1.6cqmin 3cqmin; border-radius: 4cqmin; box-shadow: 0 1.6cqmin 4cqmin color-mix(in srgb, #000 40%, transparent); }
 
 /* ── cenas/cozinha.css ── */
 .cena-cozinha { --luz-a-x: 30%; --luz-a-y: 56%; --luz-b-x: 74%; --luz-b-y: 30%; }
@@ -707,6 +730,9 @@ body.m-com-player {
 .cena-cozinha .legenda .sep { width: 3cqmin; height: 3cqmin; fill: var(--destaque); }
 .cena-cozinha .f-cozinha { left: 13cqw; top: 46cqh; }
 
+.cena-cozinha .sino { font-family: var(--fonte-mono); font-weight: 500; font-size: 1.9cqmin; letter-spacing: 0.08em; color: var(--fundo); background: var(--destaque); padding: 0.7cqmin 1.4cqmin; border-radius: 3cqmin; margin-left: 1.4cqmin; }
+.cena-cozinha .mini i { font-style: normal; font-family: var(--fonte-mono); font-size: 1.8cqmin; color: var(--destaque); }
+
 /* ── cenas/status.css ── */
 .cena-status { --luz-a-x: 56%; --luz-a-y: 66%; --luz-b-x: 24%; --luz-b-y: 30%; }
 .cena-status .frase { position: absolute; left: 6cqw; right: 6cqw; top: 14cqh; font-size: 13.5cqmin; }
@@ -730,6 +756,12 @@ body.m-com-player {
 .cena-status .s2 { right: 6cqw; top: 68cqh; rotate: 5deg; }
 .cena-status .f-status { left: 31cqw; top: 70.5cqh; }
 
+.cena-status .notif { position: absolute; left: 3cqmin; right: 3cqmin; top: 6.6cqmin; display: flex; gap: 1.6cqmin; align-items: center; padding: 1.6cqmin 2cqmin; border-radius: 2.4cqmin; background: var(--cartao-2); box-shadow: inset 0 0 0 0.2cqmin var(--cartao-borda), 0 1.4cqmin 3cqmin color-mix(in srgb, #000 45%, transparent); z-index: 3; }
+.cena-status .notif .mini { width: 3.4cqmin; height: 3.4cqmin; flex: none; fill: var(--destaque); }
+.cena-status .notif b { display: block; font-size: 2.3cqmin; font-weight: 700; color: var(--texto); }
+.cena-status .notif span { display: block; font-family: var(--fonte-mono); font-size: 1.7cqmin; color: var(--texto-suave); margin-top: 0.3cqmin; }
+.cena-status .a-topo { margin-top: 9cqmin; }
+
 /* ── cenas/pacote.css ── */
 .cena-pacote { --luz-a-x: 64%; --luz-a-y: 56%; --luz-b-x: 30%; --luz-b-y: 28%; }
 .cena-pacote .frase { position: absolute; left: 6cqw; right: 6cqw; top: 14cqh; font-size: 12.5cqmin; }
@@ -746,6 +778,8 @@ body.m-com-player {
 .cena-pacote .k1 { margin-left: 5cqw; margin-right: -5cqw; }
 .cena-pacote .f-pacote { left: 86cqw; top: 70cqh; }
 
+.cena-pacote .card small { display: block; margin-top: 1.2cqmin; font-family: var(--fonte-mono); font-size: 1.9cqmin; letter-spacing: 0.14em; color: var(--texto-suave); }
+
 /* ── cenas/urgencia.css ── */
 .cena-urgencia { --luz-a-x: 56%; --luz-a-y: 58%; --luz-b-x: 24%; --luz-b-y: 26%; }
 .cena-urgencia .frase { position: absolute; left: 6cqw; right: 6cqw; top: 14cqh; font-size: 12.5cqmin; }
@@ -760,6 +794,8 @@ body.m-com-player {
 }
 .cena-urgencia .loja.acesa b, .cena-urgencia .loja.acesa::after { background: color-mix(in srgb, var(--fundo) calc(var(--aceso) * 45%), transparent); }
 .cena-urgencia .f-urg { left: 59cqw; top: 54cqh; }
+
+.cena-urgencia .marcador { position: absolute; left: 50%; top: 53cqh; translate: -50% 0; font-family: var(--fonte-titulo); font-style: italic; font-size: 5cqmin; color: var(--destaque); white-space: nowrap; padding: 0.4cqmin 2.4cqmin 1cqmin; border-radius: 4cqmin; background: color-mix(in srgb, var(--fundo) 88%, transparent); box-shadow: inset 0 0 0 0.22cqmin var(--cartao-borda); z-index: 3; }
 
 /* ── cenas/cta.css ── */
 .cena-cta { --luz-a-x: 50%; --luz-a-y: 40%; --luz-b-x: 30%; --luz-b-y: 74%; }
@@ -778,11 +814,13 @@ body.m-com-player {
 .cena-cta .assina-fim .c3-arroba { font-size: 3.6cqmin; color: var(--texto); }
 .cena-cta .f-cta { left: 80cqw; top: 38cqh; }
 
+.cena-cta .seta-baixo { position: absolute; left: 0; right: 0; top: 74cqh; text-align: center; font-family: var(--fonte-mono); font-size: 2.3cqmin; letter-spacing: 0.2em; text-transform: uppercase; color: var(--destaque); }
+
 </style>
 </head>
 <body>
 <div id="palco" data-formato="9x16"></div>
-<script>window.MOTION_LINHA={"fps":60,"bpm":120,"total":53.35,"formato":"9x16","montagem":"principal","titulo":"Cardápio 3D","cenas":[{"id":"gancho","titulo":"O gancho","indice":0,"inicio":0,"dur":3.5,"fim":3.5,"variante":null,"fundoPuro":false,"quadros":[{"id":"inicio","rotulo":"Início","legenda":"A pergunta e o cardápio de fotinhas; a faísca ainda fora","t":0.4},{"id":"fim","rotulo":"Fim","legenda":"\"foto pequena\" riscada, \"prato em 3D\" aceso","t":2.6}],"tipo":null,"permitirParado":[],"cortesInternos":[],"saida":{"tipo":"ponte","modo":"sobreposta","dur":0.6},"entrada":null,"hash":"a6552add8824ee71"},{"id":"qr","titulo":"O QR Code","indice":1,"inicio":2.9,"dur":5,"fim":7.9,"variante":null,"fundoPuro":false,"quadros":[{"id":"inicio","rotulo":"Início","legenda":"A placa com o QR, o feixe no topo, celular ainda fora","t":0.6},{"id":"fim","rotulo":"Fim","legenda":"\"Escaneou, abriu\": o cardápio aberto com os pratos em 3D","t":3.8}],"tipo":null,"permitirParado":[],"cortesInternos":[],"saida":{"tipo":"mergulho","modo":"sobreposta","dur":0.75},"entrada":{"tipo":"ponte","modo":"sobreposta","dur":0.6},"hash":"2a542ec3584f6748"},{"id":"mesa","titulo":"A mesa 3D","indice":2,"inicio":7.15,"dur":8,"fim":15.15,"variante":null,"fundoPuro":false,"quadros":[{"id":"inicio","rotulo":"Início","legenda":"Dois pratos na mesa, os outros ainda chegando","t":1.6},{"id":"fim","rotulo":"Fim","legenda":"\"Seu pedido, servido na mesa\": seis itens, tamanho real","t":6.5}],"tipo":null,"permitirParado":[],"cortesInternos":[],"saida":{"tipo":"ponte","modo":"sobreposta","dur":0.6},"entrada":{"tipo":"mergulho","modo":"sobreposta","dur":0.75},"hash":"dbe9edaef757104b"},{"id":"ar","titulo":"Na mesa de verdade","indice":3,"inicio":14.55,"dur":4.5,"fim":19.05,"variante":null,"fundoPuro":false,"quadros":[{"id":"inicio","rotulo":"Início","legenda":"A câmera aberta na mesa vazia","t":0.8},{"id":"fim","rotulo":"Fim","legenda":"Os pratos pousados na madeira, com sombra","t":3.3}],"tipo":null,"permitirParado":[],"cortesInternos":[],"saida":{"tipo":"ponto-de-luz","modo":"sobreposta","dur":0.5},"entrada":{"tipo":"ponte","modo":"sobreposta","dur":0.6},"hash":"dd4bcad286703cb8"},{"id":"virada","titulo":"O loop aberto","indice":4,"inicio":18.55,"dur":2.5,"fim":21.05,"variante":null,"fundoPuro":false,"quadros":[{"id":"inicio","rotulo":"Início","legenda":"A frase ainda saindo do brilho","t":0.3},{"id":"fim","rotulo":"Fim","legenda":"\"A melhor parte vem agora\", gigante","t":1.5}],"tipo":null,"permitirParado":[],"cortesInternos":[],"saida":{"tipo":"avancar-desfocar","modo":"encadeada","dur":0.54},"entrada":{"tipo":"ponto-de-luz","modo":"sobreposta","dur":0.5},"hash":"0a549552cebdce6f"},{"id":"envio","titulo":"Um toque, o pedido sai","indice":5,"inicio":21.05,"dur":5,"fim":26.05,"variante":null,"fundoPuro":false,"quadros":[{"id":"inicio","rotulo":"Início","legenda":"O resumo do pedido no celular","t":0.6},{"id":"meio","rotulo":"Passo 2","legenda":"A faísca aperta o botão e a comanda descola da tela","t":2.2},{"id":"fim","rotulo":"Fim","legenda":"A comanda voando para cima, puxada pela faísca","t":3.4}],"tipo":null,"permitirParado":[],"cortesInternos":[],"saida":{"tipo":"ponte","modo":"sobreposta","dur":0.6},"entrada":{"tipo":"avancar-desfocar","modo":"encadeada","dur":0.54},"hash":"7862a646fb5d2fa3"},{"id":"cozinha","titulo":"Direto no painel da cozinha","indice":6,"inicio":25.45,"dur":7,"fim":32.45,"variante":null,"fundoPuro":false,"quadros":[{"id":"inicio","rotulo":"Início","legenda":"O painel com os pedidos de sempre; a comanda chegando","t":0.4},{"id":"meio","rotulo":"Passo 2","legenda":"A comanda encaixada; os itens começando a aparecer","t":1.7},{"id":"fim","rotulo":"Fim","legenda":"Mesa 07 acesa na coluna Novos, com os itens e a observação","t":5.2}],"tipo":null,"permitirParado":[],"cortesInternos":[],"saida":{"tipo":"corte-no-eixo","modo":"encadeada","dur":0.4},"entrada":{"tipo":"ponte","modo":"sobreposta","dur":0.6},"hash":"40259636fa0e3f17"},{"id":"status","titulo":"O cliente acompanha","indice":7,"inicio":32.45,"dur":5.5,"fim":37.95,"variante":null,"fundoPuro":false,"quadros":[{"id":"inicio","rotulo":"Início","legenda":"\"Recebido\" aceso, o resto apagado","t":0.6},{"id":"meio","rotulo":"Passo 2","legenda":"\"Em preparo\" aceso; a faísca descendo para \"Pronto\"","t":1.8},{"id":"fim","rotulo":"Fim","legenda":"Todas as etapas acesas até \"Pronto\"","t":4.2}],"tipo":null,"permitirParado":[],"cortesInternos":[],"saida":{"tipo":"avancar-desfocar","modo":"encadeada","dur":0.54},"entrada":{"tipo":"corte-no-eixo","modo":"encadeada","dur":0.4},"hash":"845d9e7cbfc49cff"},{"id":"pacote","titulo":"O pacote completo","indice":8,"inicio":37.95,"dur":5.5,"fim":43.45,"variante":null,"fundoPuro":false,"quadros":[{"id":"inicio","rotulo":"Início","legenda":"O primeiro card aceso","t":0.8},{"id":"meio","rotulo":"Passo 2","legenda":"Dois cards acesos, o terceiro chegando","t":1.4},{"id":"fim","rotulo":"Fim","legenda":"Os três cards e o título","t":4}],"tipo":null,"permitirParado":[],"cortesInternos":[],"saida":{"tipo":"ponte","modo":"sobreposta","dur":0.6},"entrada":{"tipo":"avancar-desfocar","modo":"encadeada","dur":0.54},"hash":"4f30f199341a2ca6"},{"id":"urgencia","titulo":"Quem chega primeiro","indice":9,"inicio":42.85,"dur":5,"fim":47.85,"variante":null,"fundoPuro":false,"quadros":[{"id":"inicio","rotulo":"Início","legenda":"A grade de restaurantes, todos apagados","t":1},{"id":"fim","rotulo":"Fim","legenda":"Um restaurante aceso e o título","t":3.6}],"tipo":null,"permitirParado":[],"cortesInternos":[],"saida":{"tipo":"ponto-de-luz","modo":"sobreposta","dur":0.5},"entrada":{"tipo":"ponte","modo":"sobreposta","dur":0.6},"hash":"9f5c745fc11db86b"},{"id":"cta","titulo":"O convite","indice":10,"inicio":47.35,"dur":6,"fim":53.35,"variante":null,"fundoPuro":false,"quadros":[{"id":"inicio","rotulo":"Início","legenda":"\"Comenta 3D\" nascendo","t":0.6},{"id":"fim","rotulo":"Fim","legenda":"O convite, o comentário e a assinatura","t":4}],"tipo":null,"permitirParado":[],"cortesInternos":[],"saida":{"tipo":"esmaecer","modo":"sobreposta","dur":0.4},"entrada":{"tipo":"ponto-de-luz","modo":"sobreposta","dur":0.5},"hash":"d38182be81e79609"}],"transicoes":[{"de":"gancho","para":"qr","tipo":"ponte","modo":"sobreposta","opcoes":{"nome":"faisca","arco":0,"__dur":0.6,"__antes":0,"__depois":0},"texto":null,"textoEntrada":null,"inicio":2.9,"fim":3.5,"corte":null,"dur":0.6000000000000001},{"de":"qr","para":"mesa","tipo":"mergulho","modo":"sobreposta","opcoes":{"alvo":".fone .m-mockup-tela","ponte":null,"antecipacao":0.2,"recuo":0.025,"escurecer":0.4,"cobrir":1.15,"alvoTexto":"na tela do celular","__dur":0.75,"__antes":0,"__depois":0},"texto":null,"textoEntrada":null,"inicio":7.15,"fim":7.9,"corte":null,"dur":0.75},{"de":"mesa","para":"ar","tipo":"ponte","modo":"sobreposta","opcoes":{"nome":"faisca","arco":0,"__dur":0.6,"__antes":0,"__depois":0},"texto":null,"textoEntrada":null,"inicio":14.55,"fim":15.15,"corte":null,"dur":0.5999999999999996},{"de":"ar","para":"virada","tipo":"ponto-de-luz","modo":"sobreposta","opcoes":{"ponto":null,"ponte":null,"cor":"var(--luz-1, var(--destaque, #fff))","__dur":0.5,"__antes":0,"__depois":0},"texto":null,"textoEntrada":null,"inicio":18.55,"fim":19.05,"corte":null,"dur":0.5},{"de":"virada","para":"envio","tipo":"avancar-desfocar","modo":"encadeada","opcoes":{"avanco":0.07,"desfoque":0.8,"__dur":0,"__antes":0.24,"__depois":0.3},"texto":null,"textoEntrada":null,"corte":21.05,"antes":0.24,"depois":0.3,"inicio":20.810000000000002,"fim":21.35,"dur":0.54},{"de":"envio","para":"cozinha","tipo":"ponte","modo":"sobreposta","opcoes":{"nome":"comanda","arco":0,"__dur":0.6,"__antes":0,"__depois":0},"texto":null,"textoEntrada":null,"inicio":25.45,"fim":26.05,"corte":null,"dur":0.6000000000000014},{"de":"cozinha","para":"status","tipo":"corte-no-eixo","modo":"encadeada","opcoes":{"forca":0.006,"desfoque":0.42,"K":2.2,"tau":0.17,"__dur":0,"__antes":0.1,"__depois":0.3},"texto":null,"textoEntrada":null,"corte":32.45,"antes":0.1,"depois":0.3,"inicio":32.35,"fim":32.75,"dur":0.4},{"de":"status","para":"pacote","tipo":"avancar-desfocar","modo":"encadeada","opcoes":{"avanco":0.07,"desfoque":0.8,"__dur":0,"__antes":0.24,"__depois":0.3},"texto":null,"textoEntrada":null,"corte":37.95,"antes":0.24,"depois":0.3,"inicio":37.71,"fim":38.25,"dur":0.54},{"de":"pacote","para":"urgencia","tipo":"ponte","modo":"sobreposta","opcoes":{"nome":"faisca","arco":0,"__dur":0.6,"__antes":0,"__depois":0},"texto":null,"textoEntrada":null,"inicio":42.85,"fim":43.45,"corte":null,"dur":0.6000000000000014},{"de":"urgencia","para":"cta","tipo":"ponto-de-luz","modo":"sobreposta","opcoes":{"ponto":null,"ponte":null,"cor":"var(--luz-1, var(--destaque, #fff))","__dur":0.5,"__antes":0,"__depois":0},"texto":null,"textoEntrada":null,"inicio":47.35,"fim":47.85,"corte":null,"dur":0.5},{"de":"cta","para":null,"tipo":"esmaecer","modo":"sobreposta","opcoes":{"cor":"var(--fundo)","__dur":0.4,"__antes":0,"__depois":0},"texto":null,"textoEntrada":null,"inicio":52.95,"fim":53.35,"corte":null,"dur":0.3999999999999986}],"cortes":[21.05,32.45,37.95],"estilo":{"curvaEntrada":[0.16,1,0.3,1],"cascataLetra":0.026,"cascataPalavra":0.045,"entrada":0.6,"opacidade":0.18,"subida":0.18,"desfoque":0.14,"saida":0.25,"camera":0.012}};
+<script>window.MOTION_LINHA={"fps":30,"bpm":120,"total":54.34,"formato":"9x16","montagem":"principal","titulo":"Cardápio 3D","cenas":[{"id":"gancho","titulo":"O gancho","indice":0,"inicio":0,"dur":3.89,"fim":3.89,"variante":null,"fundoPuro":false,"quadros":[{"id":"inicio","rotulo":"Início","legenda":"A pergunta e o cardápio de fotinhas; a faísca ainda fora","t":0.5},{"id":"meio","rotulo":"Passo 2","legenda":"A faísca riscando \"foto pequena\"","t":1.2},{"id":"fim","rotulo":"Fim","legenda":"\"foto pequena\" riscada, \"prato em 3D\" aceso","t":2.8}],"tipo":null,"permitirParado":[],"cortesInternos":[],"saida":{"tipo":"ponte","modo":"sobreposta","dur":0.6},"entrada":null,"hash":"461f1e3f47a149b3"},{"id":"qr","titulo":"O QR Code","indice":1,"inicio":3.29,"dur":7,"fim":10.29,"variante":null,"fundoPuro":false,"quadros":[{"id":"inicio","rotulo":"Início","legenda":"A placa com o QR, o feixe no topo, celular ainda fora","t":0.9},{"id":"meio","rotulo":"Passo 2","legenda":"O feixe varrendo o QR; o celular subindo","t":1.4},{"id":"meio2","rotulo":"Passo 3","legenda":"Toque no + da Massa: \"3 itens\" na barra","t":2.8},{"id":"fim","rotulo":"Fim","legenda":"\"Escaneou, abriu\": o cardápio aberto com os pratos em 3D","t":4.6}],"tipo":null,"permitirParado":[],"cortesInternos":[],"saida":{"tipo":"mergulho","modo":"sobreposta","dur":0.75},"entrada":{"tipo":"ponte","modo":"sobreposta","dur":0.6},"hash":"f60215580f30f94e"},{"id":"mesa","titulo":"A mesa 3D","indice":2,"inicio":9.54,"dur":8.54,"fim":18.08,"variante":null,"fundoPuro":false,"quadros":[{"id":"inicio","rotulo":"Início","legenda":"Dois pratos na mesa, os outros ainda chegando","t":1.6},{"id":"meio2","rotulo":"Passo 3","legenda":"Quatro pratos na mesa; a faísca servindo o burger","t":3},{"id":"fim","rotulo":"Fim","legenda":"\"Seu pedido, servido na mesa\": seis itens, tamanho real","t":6.2}],"tipo":null,"permitirParado":[],"cortesInternos":[],"saida":{"tipo":"ponte","modo":"sobreposta","dur":0.6},"entrada":{"tipo":"mergulho","modo":"sobreposta","dur":0.75},"hash":"171006a3f2016811"},{"id":"ar","titulo":"Na mesa de verdade","indice":3,"inicio":17.48,"dur":4.22,"fim":21.7,"variante":null,"fundoPuro":false,"quadros":[{"id":"inicio","rotulo":"Início","legenda":"A câmera aberta na mesa vazia","t":0.5},{"id":"meio","rotulo":"Passo 2","legenda":"\"Mesa detectada\": os pontos aparecem na madeira","t":1.1},{"id":"fim","rotulo":"Fim","legenda":"Os pratos pousados na madeira, com sombra","t":3}],"tipo":null,"permitirParado":[],"cortesInternos":[],"saida":{"tipo":"ponto-de-luz","modo":"sobreposta","dur":0.5},"entrada":{"tipo":"ponte","modo":"sobreposta","dur":0.6},"hash":"01d065f5ee7c566c"},{"id":"virada","titulo":"O loop aberto","indice":4,"inicio":21.2,"dur":2.01,"fim":23.21,"variante":null,"fundoPuro":false,"quadros":[{"id":"inicio","rotulo":"Início","legenda":"A frase ainda saindo do brilho","t":0.25},{"id":"meio","rotulo":"Passo 2","legenda":"A faísca riscando a frase até \"agora\"","t":0.6},{"id":"fim","rotulo":"Fim","legenda":"\"A melhor parte vem agora\", gigante","t":1.5}],"tipo":null,"permitirParado":[],"cortesInternos":[],"saida":{"tipo":"avancar-desfocar","modo":"encadeada","dur":0.54},"entrada":{"tipo":"ponto-de-luz","modo":"sobreposta","dur":0.5},"hash":"27cd0713fee11b56"},{"id":"envio","titulo":"Um toque, o pedido sai","indice":5,"inicio":23.21,"dur":4.24,"fim":27.45,"variante":null,"fundoPuro":false,"quadros":[{"id":"inicio","rotulo":"Início","legenda":"O resumo do pedido no celular","t":0.6},{"id":"meio","rotulo":"Passo 2","legenda":"A faísca aperta o botão e a comanda descola da tela","t":1.6},{"id":"meio2","rotulo":"Passo 3","legenda":"A comanda no ar; \"Pedido enviado\" no celular","t":2.2},{"id":"fim","rotulo":"Fim","legenda":"A comanda voando para cima, puxada pela faísca","t":3.3}],"tipo":null,"permitirParado":[],"cortesInternos":[],"saida":{"tipo":"ponte","modo":"sobreposta","dur":0.6},"entrada":{"tipo":"avancar-desfocar","modo":"encadeada","dur":0.54},"hash":"0521ea2b8c2ab51a"},{"id":"cozinha","titulo":"Direto no painel da cozinha","indice":6,"inicio":26.85,"dur":6.52,"fim":33.37,"variante":null,"fundoPuro":false,"quadros":[{"id":"inicio","rotulo":"Início","legenda":"O painel com os pedidos de sempre; a comanda chegando","t":0.3},{"id":"meio","rotulo":"Passo 2","legenda":"A comanda encaixada; os itens começando a aparecer","t":1.2},{"id":"meio2","rotulo":"Passo 3","legenda":"O sino \"novo pedido\" toca; cronômetro em 00:00","t":3.2},{"id":"fim","rotulo":"Fim","legenda":"Mesa 07 acesa na coluna Novos, com os itens e a observação","t":5.4}],"tipo":null,"permitirParado":[],"cortesInternos":[],"saida":{"tipo":"corte-no-eixo","modo":"encadeada","dur":0.4},"entrada":{"tipo":"ponte","modo":"sobreposta","dur":0.6},"hash":"3336110f4df96024"},{"id":"status","titulo":"O cliente acompanha","indice":7,"inicio":33.37,"dur":4.55,"fim":37.92,"variante":null,"fundoPuro":false,"quadros":[{"id":"inicio","rotulo":"Início","legenda":"\"Recebido\" aceso, o resto apagado","t":0.7},{"id":"meio","rotulo":"Passo 2","legenda":"\"Em preparo\" aceso; a faísca descendo para \"Pronto\"","t":1.6},{"id":"meio2","rotulo":"Passo 3","legenda":"A notificação \"Seu pedido está pronto\" desce","t":2.8},{"id":"fim","rotulo":"Fim","legenda":"Todas as etapas acesas até \"Pronto\"","t":3.8}],"tipo":null,"permitirParado":[],"cortesInternos":[],"saida":{"tipo":"avancar-desfocar","modo":"encadeada","dur":0.54},"entrada":{"tipo":"corte-no-eixo","modo":"encadeada","dur":0.4},"hash":"9304c473216b93ba"},{"id":"pacote","titulo":"O pacote completo","indice":8,"inicio":37.92,"dur":5.87,"fim":43.79,"variante":null,"fundoPuro":false,"quadros":[{"id":"inicio","rotulo":"Início","legenda":"O primeiro card aceso","t":1.1},{"id":"meio","rotulo":"Passo 2","legenda":"Dois cards acesos, o terceiro chegando","t":2.2},{"id":"fim","rotulo":"Fim","legenda":"Os três cards e o título","t":4.6}],"tipo":null,"permitirParado":[],"cortesInternos":[],"saida":{"tipo":"ponte","modo":"sobreposta","dur":0.6},"entrada":{"tipo":"avancar-desfocar","modo":"encadeada","dur":0.54},"hash":"2e631a2eb353fdf9"},{"id":"urgencia","titulo":"Quem chega primeiro","indice":9,"inicio":43.19,"dur":4.85,"fim":48.04,"variante":null,"fundoPuro":false,"quadros":[{"id":"inicio","rotulo":"Início","legenda":"A grade de restaurantes, todos apagados","t":0.9},{"id":"meio","rotulo":"Passo 2","legenda":"A faísca pousando; o restaurante acendendo","t":2.75},{"id":"fim","rotulo":"Fim","legenda":"Um restaurante aceso e o título","t":4}],"tipo":null,"permitirParado":[],"cortesInternos":[],"saida":{"tipo":"ponto-de-luz","modo":"sobreposta","dur":0.5},"entrada":{"tipo":"ponte","modo":"sobreposta","dur":0.6},"hash":"bf881f3d5f2e5b90"},{"id":"cta","titulo":"O convite","indice":10,"inicio":47.54,"dur":6.8,"fim":54.34,"variante":null,"fundoPuro":false,"quadros":[{"id":"inicio","rotulo":"Início","legenda":"\"Comenta 3D\" nascendo","t":0.6},{"id":"meio","rotulo":"Passo 2","legenda":"O comentário \"3D\" chegando; a seta aponta","t":1.6},{"id":"fim","rotulo":"Fim","legenda":"O convite, o comentário e a assinatura","t":4.2}],"tipo":null,"permitirParado":[],"cortesInternos":[],"saida":{"tipo":"esmaecer","modo":"sobreposta","dur":0.4},"entrada":{"tipo":"ponto-de-luz","modo":"sobreposta","dur":0.5},"hash":"6f00d368c6b0c402"}],"transicoes":[{"de":"gancho","para":"qr","tipo":"ponte","modo":"sobreposta","opcoes":{"nome":"faisca","arco":0,"__dur":0.6,"__antes":0,"__depois":0},"texto":null,"textoEntrada":null,"inicio":3.29,"fim":3.89,"corte":null,"dur":0.6000000000000001},{"de":"qr","para":"mesa","tipo":"mergulho","modo":"sobreposta","opcoes":{"alvo":".fone .m-mockup-tela","ponte":null,"antecipacao":0.2,"recuo":0.025,"escurecer":0.4,"cobrir":1.15,"alvoTexto":"na tela do celular","__dur":0.75,"__antes":0,"__depois":0},"texto":null,"textoEntrada":null,"inicio":9.54,"fim":10.29,"corte":null,"dur":0.75},{"de":"mesa","para":"ar","tipo":"ponte","modo":"sobreposta","opcoes":{"nome":"faisca","arco":0,"__dur":0.6,"__antes":0,"__depois":0},"texto":null,"textoEntrada":null,"inicio":17.48,"fim":18.08,"corte":null,"dur":0.5999999999999979},{"de":"ar","para":"virada","tipo":"ponto-de-luz","modo":"sobreposta","opcoes":{"ponto":null,"ponte":null,"cor":"var(--luz-1, var(--destaque, #fff))","__dur":0.5,"__antes":0,"__depois":0},"texto":null,"textoEntrada":null,"inicio":21.2,"fim":21.7,"corte":null,"dur":0.5},{"de":"virada","para":"envio","tipo":"avancar-desfocar","modo":"encadeada","opcoes":{"avanco":0.07,"desfoque":0.8,"__dur":0,"__antes":0.24,"__depois":0.3},"texto":null,"textoEntrada":null,"corte":23.21,"antes":0.24,"depois":0.3,"inicio":22.970000000000002,"fim":23.51,"dur":0.54},{"de":"envio","para":"cozinha","tipo":"ponte","modo":"sobreposta","opcoes":{"nome":"comanda","arco":0,"__dur":0.6,"__antes":0,"__depois":0},"texto":null,"textoEntrada":null,"inicio":26.85,"fim":27.45,"corte":null,"dur":0.5999999999999979},{"de":"cozinha","para":"status","tipo":"corte-no-eixo","modo":"encadeada","opcoes":{"forca":0.006,"desfoque":0.42,"K":2.2,"tau":0.17,"__dur":0,"__antes":0.1,"__depois":0.3},"texto":null,"textoEntrada":null,"corte":33.37,"antes":0.1,"depois":0.3,"inicio":33.269999999999996,"fim":33.669999999999995,"dur":0.4},{"de":"status","para":"pacote","tipo":"avancar-desfocar","modo":"encadeada","opcoes":{"avanco":0.07,"desfoque":0.8,"__dur":0,"__antes":0.24,"__depois":0.3},"texto":null,"textoEntrada":null,"corte":37.92,"antes":0.24,"depois":0.3,"inicio":37.68,"fim":38.22,"dur":0.54},{"de":"pacote","para":"urgencia","tipo":"ponte","modo":"sobreposta","opcoes":{"nome":"faisca","arco":0,"__dur":0.6,"__antes":0,"__depois":0},"texto":null,"textoEntrada":null,"inicio":43.19,"fim":43.79,"corte":null,"dur":0.6000000000000014},{"de":"urgencia","para":"cta","tipo":"ponto-de-luz","modo":"sobreposta","opcoes":{"ponto":null,"ponte":null,"cor":"var(--luz-1, var(--destaque, #fff))","__dur":0.5,"__antes":0,"__depois":0},"texto":null,"textoEntrada":null,"inicio":47.54,"fim":48.04,"corte":null,"dur":0.5},{"de":"cta","para":null,"tipo":"esmaecer","modo":"sobreposta","opcoes":{"cor":"var(--fundo)","__dur":0.4,"__antes":0,"__depois":0},"texto":null,"textoEntrada":null,"inicio":53.940000000000005,"fim":54.34,"corte":null,"dur":0.3999999999999986}],"cortes":[23.21,33.37,37.92],"estilo":{"curvaEntrada":[0.16,1,0.3,1],"cascataLetra":0.026,"cascataPalavra":0.045,"entrada":0.6,"opacidade":0.18,"subida":0.18,"desfoque":0.14,"saida":0.25,"camera":0.012}};
 window.MOTION_FONTES=[{"familia":"Instrument Serif","peso":"400","estilo":"normal"},{"familia":"Instrument Serif","peso":"400","estilo":"italic"},{"familia":"JetBrains Mono","peso":"400","estilo":"normal"},{"familia":"Inter Marca","peso":"500","estilo":"normal"},{"familia":"Inter Marca","peso":"600","estilo":"normal"},{"familia":"Inter Marca","peso":"700","estilo":"normal"}];
 window.MOTION_MIDIA={"prato-bebida":{"chave":"prato-bebida","url":"../midia/prato-bebida.png","tipo":"imagem"},"prato-bebida.png":{"chave":"prato-bebida","url":"../midia/prato-bebida.png","tipo":"imagem"},"prato-burger":{"chave":"prato-burger","url":"../midia/prato-burger.png","tipo":"imagem"},"prato-burger.png":{"chave":"prato-burger","url":"../midia/prato-burger.png","tipo":"imagem"},"prato-massa":{"chave":"prato-massa","url":"../midia/prato-massa.png","tipo":"imagem"},"prato-massa.png":{"chave":"prato-massa","url":"../midia/prato-massa.png","tipo":"imagem"},"prato-salada":{"chave":"prato-salada","url":"../midia/prato-salada.png","tipo":"imagem"},"prato-salada.png":{"chave":"prato-salada","url":"../midia/prato-salada.png","tipo":"imagem"},"prato-sobremesa":{"chave":"prato-sobremesa","url":"../midia/prato-sobremesa.png","tipo":"imagem"},"prato-sobremesa.png":{"chave":"prato-sobremesa","url":"../midia/prato-sobremesa.png","tipo":"imagem"}};
 window.MOTION_SVG={};
@@ -4111,6 +4149,73 @@ window.MOTION_CATALOGO={"corte":{"modo":"encadeada","antes":0,"depois":0,"opcoes
   };
 })();
 
+/* ─── animação comum (funções puras do tempo) ─── */
+(function () {
+  const io = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+  window.A3 = {
+    /** objeto que chega de um deslocamento e assenta com mola curta (só objeto) */
+    entra(api, el, t, t0, { x = 0, y = 0, s = 0.94, r = 0, blur = 0, mola = true, freq = 1.5, damp = 6.5, extra = {} } = {}) {
+      if (!el) return 0;
+      const p = mola ? api.spring(t - t0, { freq, damp }) : api.ease.forte(api.prog(t, t0, t0 + 0.7));
+      const o = api.suave(api.prog(t, t0, t0 + 0.16));
+      api.set(el, { x: x * (1 - p), y: y * (1 - p), s: s + (1 - s) * p, r: r * (1 - p), blur: blur * (1 - Math.min(1, p)), o, ...extra });
+      return p;
+    },
+    /** caminho por chaves [[t, x, y, s]] (deslocamentos em cqw a partir do lugar do CSS) */
+    caminho(api, el, t, chaves, { girar = 30, pulso = 0.07 } = {}) {
+      if (!el) return;
+      let a = chaves[0], b = chaves[chaves.length - 1], u = 0;
+      if (t <= chaves[0][0]) { b = a; }
+      else if (t >= b[0]) { a = b; }
+      else for (let i = 0; i < chaves.length - 1; i++) if (t >= chaves[i][0] && t <= chaves[i + 1][0]) { a = chaves[i]; b = chaves[i + 1]; u = io((t - a[0]) / Math.max(1e-6, b[0] - a[0])); break; }
+      const L = (i, d) => (a[i] ?? d) + ((b[i] ?? d) - (a[i] ?? d)) * u;
+      const s = L(3, 1) * (1 + pulso * Math.sin(t * 5.3));
+      api.set(el, { x: L(1, 0), y: L(2, 0), s, r: t * girar, o: L(4, 1) });
+    },
+    /** título: palavra a palavra do desfoque, brilho no destaque */
+    titulo(api, t, partes, ini, { brilho } = {}) {
+      api.tipo.focar(t, partes, { inicio: ini });
+      const d = partes.filter((p) => p.destaque);
+      if (d.length && brilho != null) api.tipo.brilho(t, d, { inicio: brilho, dur: 0.7, forca: 0.45 });
+    },
+    /** moldura: assinatura e etiqueta entram no começo e ficam */
+    topo(api, el, t) {
+      const topo = el.$('.c3-topo'); if (!topo) return;
+      api.set(topo, { o: api.suave(api.prog(t, 0, 0.35)), y: -0.6 * (1 - api.ease.forte(api.prog(t, 0, 0.5))) });
+    },
+    /** quando a faísca toca, um anel de luz macia (sem borda) se abre a partir dela */
+    toque(api, el, t, t0) {
+      if (!el) return;
+      const p = api.prog(t, t0, t0 + 0.5);
+      api.set(el, { s: 0.6 + 1.6 * api.ease.outExpo(p), o: (t < t0 ? 0 : 1) * (1 - p) * 0.9 });
+    },
+  };
+})();
+(function () {
+  /** deslocamento (cqw) da faísca até um ponto de um elemento (fx, fy = fração da caixa) */
+  A3.ponto = (api, el, alvo, fx = 0.5, fy = 0.5, dx = 0, dy = 0) => {
+    const a = typeof alvo === 'string' ? el.$(alvo) : alvo;
+    if (!a || !el.F) return [0, 0];
+    const b = api.caixaNaTela(a);
+    return [b.x + b.l * fx - el.F.cx + dx, b.y + b.a * fy - el.F.cy + dy];
+  };
+  /** preparo comum de toda cena: título dividido, faísca medida, câmera, luz */
+  A3.montar = (api, el) => {
+    const fr = el.$('.frase');
+    if (fr) { api.tipo.semViuva(fr); el.tit = api.tipo.dividir(fr, { por: 'palavra' }); }
+    el.f = el.$('.c3-faisca');
+    el.F = el.f ? api.caixaNaTela(el.f) : null;
+    el.luz = el.$('.luz');
+    el.cam = api.camera();
+  };
+  /** fim comum de todo quadro: moldura, câmera viva, luz que respira */
+  A3.fim = (api, el, t, { zoom = 1, periodo = 4.6 } = {}) => {
+    A3.topo(api, el, t);
+    el.cam.pose({ zoom: api.viva(t) * zoom });
+    if (el.luz) api.fx.respirar(t, el.luz, { periodo, amp: 0.08 });
+  };
+})();
+
 //# sourceURL=cenas/_comum.js</script>
 
 <script>/* gancho — "O gancho" (3,5 s)
@@ -4140,6 +4245,24 @@ Motion.cena('gancho', {
       api.set(el.$('.c3-faisca'), { x: -26, y: 0 });
     },
   },
+  montar(el, api) {
+    A3.montar(api, el);
+    el.linhas = el.$$('.linha');
+    const L = A3.ponto(api, el, '.riscado', 0.04, 0.55), R = A3.ponto(api, el, '.riscado', 0.98, 0.55);
+    el.chaves = [[0, L[0] - 40, L[1] + 6, 0.5, 0], [0.75, L[0] - 6, L[1], 0.8, 1], [0.95, L[0], L[1], 1], [1.35, R[0], R[1], 1.05], [2.1, 0, 0, 1], [3.9, 0, -3, 1]];
+  },
+  quadro(t, el, api) {
+    const { prog, ease, suave } = api;
+    A3.titulo(api, t, el.tit, 0.05, { brilho: 2.0 });
+    el.linhas.forEach((l, i) => A3.entra(api, l, t, 0.32 + i * 0.09, { y: 2.4, s: 0.98, mola: false }));
+    A3.entra(api, el.$('.riscado'), t, 0.62, { y: 2.2, s: 0.95 });
+    api.set(el.$('.risco'), { sx: ease.inOutCubic(prog(t, 0.95, 1.35)) });
+    A3.entra(api, el.$('.seta'), t, 1.4, { x: -2, s: 1, mola: false });
+    const pn = A3.entra(api, el.$('.novo'), t, 1.5, { x: -3, s: 0.92 });
+    api.set(el.$('.novo'), { bright: 1 + 0.7 * (1 - ease.outCubic(prog(t, 1.5, 2.2))) });
+    A3.caminho(api, el.f, t, el.chaves);
+    A3.fim(api, el, t);
+  },
 });
 }
 
@@ -4167,14 +4290,58 @@ Motion.cena('qr', {
     <div class="aparelho">${c.mockup('celular', { classe: 'fone', tela: `
       <div class="app">
         <div class="app-topo"><span>Cardápio</span><b>3D</b></div>
+        <div class="cats"><i class="on">Pratos</i><i>Saladas</i><i>Bebidas</i><i>Doces</i></div>
         ${PRATOS.map(([t, n]) => `<div class="item"><div class="thumb">${C3D.prato(c, t)}</div><div class="nome"><b>${n}</b><span>ver em 3D</span></div><i class="mais">+</i></div>`).join('')}
+        <div class="barra-pedido"><span><b>3</b> itens</span><em>Ver pedido</em></div>
       </div>` })}</div>
+    <div class="toque"><i></i></div>
     ${C3D.faisca('f-qr')}`,
   poses: {
     inicio: (el, api) => {
       api.set(el.$('.aparelho'), { y: 40, o: 0 });
       api.set(el.$('.feixe'), { y: -8 });
     },
+  },
+  montar(el, api) {
+    A3.montar(api, el);
+    el.fone = el.$('.fone');
+    el.celulas = el.$$('.qr i');
+    el.olhos = el.$$('.olho');
+    el.itens = el.$$('.item');
+    el.qrA = api.caixaNaTela(el.$('.qr')).a;
+    const top = A3.ponto(api, el, '.qr', 0.5, 0.02), bas = A3.ponto(api, el, '.qr', 0.5, 0.98);
+    const M = el.$$('.mais').map((m) => A3.ponto(api, el, m));
+    const mais = M[0];
+    const bar = A3.ponto(api, el, '.barra-pedido', 0.82, 0.5);
+    el.chaves = [[0, 0, 0, 1], [0.6, top[0], top[1], 0.9], [1.5, bas[0], bas[1], 0.9], [2.0, M[0][0] - 4, M[0][1] - 6, 1], [2.45, M[0][0], M[0][1], 0.8], [3.15, M[1][0] + 2, M[1][1] - 4, 1], [3.5, M[1][0], M[1][1], 0.8], [4.15, M[2][0] + 2, M[2][1] - 4, 1], [4.5, M[2][0], M[2][1], 0.8], [5.3, bar[0], bar[1] - 2, 0.8], [7, bar[0] + 1, bar[1] - 4, 0.9]];
+    el.toqueBase = A3.ponto(api, el, el.$$('.mais')[0]);
+  },
+  quadro(t, el, api) {
+    const { prog, ease, suave, spring } = api;
+    A3.entra(api, el.$('.placa'), t, 0.0, { y: 4, r: -4, s: 0.94 });
+    el.celulas.forEach((c, i) => { const d = (parseFloat(c.style.left) + parseFloat(c.style.top)) / 200; const t0 = 0.12 + d * 0.5; api.set(c, { o: suave(prog(t, t0, t0 + 0.12)), s: 0.6 + 0.4 * ease.outBack(1.6)(prog(t, t0, t0 + 0.2)) }); });
+    el.olhos.forEach((o, i) => A3.entra(api, o, t, 0.08 + i * 0.06, { s: 0.7 }));
+    const fp = ease.inOutCubic(prog(t, 0.6, 1.5));
+    api.set(el.$('.feixe'), { y: el.qrA * (-0.62 + fp), o: suave(prog(t, 0.55, 0.65)) * (1 - suave(prog(t, 1.5, 1.7))) });
+    A3.titulo(api, t, el.tit, 1.0, { brilho: 1.6 });
+    const p = spring(t - 1.15, { freq: 1.3, damp: 6 });
+    api.midia.mockup(el.fone, { ry: -28 * (1 - p) + 1.5 * Math.sin(t * 0.9), rx: 14 * (1 - p), s: 0.88 + 0.12 * Math.min(1.02, p) });
+    api.set(el.$('.aparelho'), { y: 34 * (1 - Math.min(1, ease.outExpo(prog(t, 1.15, 1.9)))) + 0.4 * Math.sin(t * 1.3), o: suave(prog(t, 1.15, 1.3)) });
+    A3.entra(api, el.$('.cats'), t, 1.55, { y: 1.5, s: 1, mola: false });
+    el.itens.forEach((it, i) => A3.entra(api, it, t, 1.65 + i * 0.11, { y: 3, s: 0.94 }));
+    el.$$('.thumb .c3-prato').forEach((pr, i) => api.set(pr, { r: 3 * Math.sin(t * 1.4 + i), y: -0.3 * Math.sin(t * 2 + i) }));
+    const toques = [2.45, 3.5, 4.5];
+    el.$$('.mais').forEach((m, i) => { const pm = prog(t, toques[i], toques[i] + 0.3); api.set(m, { s: 1 + 0.3 * Math.sin(Math.PI * pm), bright: 1 + 0.6 * Math.sin(Math.PI * pm) }); });
+    el.itens.forEach((it, i) => api.set(it.querySelector('.thumb'), { s: 1 + 0.12 * Math.sin(Math.PI * prog(t, toques[i], toques[i] + 0.4)) }));
+    A3.entra(api, el.$('.barra-pedido'), t, 2.6, { y: 4, s: 0.96 });
+    const n = toques.filter((x) => t >= x + 0.1).length;
+    el.$('.barra-pedido b').textContent = String(Math.max(1, n));
+    el.$('.barra-pedido span').lastChild.textContent = n > 1 ? ' itens' : ' item';
+    const pb = prog(t, 5.35, 5.65);
+    api.set(el.$('.barra-pedido em'), { s: 1 + 0.15 * Math.sin(Math.PI * pb) });
+    api.set(el.$('.toque'), { x: 0, y: 0, o: 0 });
+    A3.caminho(api, el.f, t, el.chaves);
+    A3.fim(api, el, t);
   },
 });
 }
@@ -4194,12 +4361,48 @@ Motion.cena('mesa', {
       <div class="tampo"><i class="veio"></i></div>
       <div class="servidos">${SERVIDOS.map(([t, k]) => C3D.prato(c, t, k)).join('')}</div>
     </div>
+    <div class="etq e1">Massa da casa</div><div class="etq e2">Salada verde</div><div class="etq e3">Burger artesanal</div>
+    <div class="gesto"><span>↻ girar</span><i></i><span>⤢ aproximar</span></div>
     <div class="contador"><span>PEDIDO</span><b>6 itens</b><span>TAMANHO REAL</span></div>
     ${C3D.faisca('f-mesa')}`,
   poses: {
     inicio: (el, api) => {
       ['.p3', '.p4', '.p5', '.p6'].forEach((s) => api.set(el.$(s), { o: 0 }));
     },
+  },
+  montar(el, api) {
+    A3.montar(api, el);
+    el.ordem = ['.p1', '.p2', '.p6', '.p4', '.p5', '.p3'].map((s) => el.$(s));
+    el.t0 = [0.55, 1.25, 1.95, 2.55, 2.9, 3.55];
+    const pts = el.ordem.map((p) => A3.ponto(api, el, p, 0.5, 0.55));
+    el.chaves = [[0, 0, -30, 0.6, 0]];
+    pts.forEach((q, i) => { el.chaves.push([el.t0[i] - 0.22, q[0], q[1] - 7, 1]); el.chaves.push([el.t0[i] - 0.04, q[0], q[1] - 1, 0.85]); });
+    el.chaves.push([4.4, 0, 0, 1], [8.6, -2, -2, 1]);
+    el.tampo = el.$('.tampo');
+    el.num = el.$('.contador b');
+  },
+  quadro(t, el, api) {
+    const { prog, ease, suave, spring } = api;
+    A3.titulo(api, t, el.tit, 0.05, { brilho: 1.0 });
+    const pt = ease.forte(prog(t, 0, 0.9));
+    api.set(el.tampo, { o: suave(prog(t, 0, 0.3)), post: `rotateZ(${-10 * (1 - pt)}deg) scale(${0.92 + 0.08 * pt})` });
+    const gira = ease.inOutSine(prog(t, 4.2, 8.5));
+    api.set(el.$('.palco'), { r: -5 * Math.sin(gira * Math.PI * 1.2), y: -2 * gira });
+    let n = 0;
+    el.ordem.forEach((p, i) => {
+      const t0 = el.t0[i];
+      if (t >= t0) n++;
+      const k = spring(t - t0, { freq: 1.7, damp: 7 });
+      api.set(p, { y: -26 * (1 - k), s: 1.08 - 0.08 * Math.min(1, k), o: suave(prog(t, t0 - 0.02, t0 + 0.12)), blur: 0.5 * (1 - suave(prog(t, t0, t0 + 0.25))) });
+    });
+    el.num.textContent = `${Math.max(1, n)} ${n === 1 ? 'item' : 'itens'}`;
+    A3.entra(api, el.$('.contador'), t, 0.6, { y: 2, s: 1, mola: false });
+    A3.entra(api, el.$('.e1'), t, 1.0, { y: 1.5, s: 0.9 });
+    A3.entra(api, el.$('.e2'), t, 1.7, { y: 1.5, s: 0.9 });
+    A3.entra(api, el.$('.e3'), t, 4.0, { y: 1.5, s: 0.9 });
+    A3.entra(api, el.$('.gesto'), t, 4.6, { y: 1.5, s: 1, mola: false });
+    A3.caminho(api, el.f, t, el.chaves);
+    A3.fim(api, el, t, { zoom: 1 + 0.12 * ease.inOutSine(prog(t, 4.3, 8.4)) });
   },
 });
 }
@@ -4217,7 +4420,8 @@ Motion.cena('ar', {
     <div class="aparelho">${c.mockup('celular', { classe: 'fone', tela: `
       <div class="camera">
         <div class="parede"></div>
-        <div class="mundo"><div class="madeira"></div></div>
+        <div class="mundo"><div class="madeira"><div class="grade"></div></div></div>
+        <div class="detectada">${C3D.estrela('mini')} Mesa detectada</div>
         <div class="pratos">${C3D.prato(c, 'bebida', 'a2')}${C3D.prato(c, 'massa', 'a1')}${C3D.prato(c, 'salada', 'a3')}</div>
         <div class="selo">${C3D.estrela('mini')}<span>Ver na minha mesa</span></div>
       </div>` })}</div>
@@ -4226,6 +4430,28 @@ Motion.cena('ar', {
     inicio: (el, api) => {
       api.set(el.$$('.pratos .c3-prato'), { o: 0 });
     },
+  },
+  montar(el, api) {
+    A3.montar(api, el);
+    el.fone = el.$('.fone');
+    el.pratos = ['.a1', '.a3', '.a2'].map((s) => el.$(s));
+    const selo = A3.ponto(api, el, '.selo', 0.5, 0.5);
+    el.chaves = [[0, selo[0] + 10, selo[1] + 14, 0.7, 0], [0.32, selo[0], selo[1], 0.85], [0.7, selo[0] + 6, selo[1] - 4, 1], [4.3, 0, 0, 1]];
+  },
+  quadro(t, el, api) {
+    const { prog, ease, suave, spring } = api;
+    const p = spring(t, { freq: 1.3, damp: 6 });
+    api.midia.mockup(el.fone, { rx: 16 * (1 - p) + 1.2 * Math.sin(t * 0.8), ry: 1.5 * Math.sin(t * 0.6), s: 0.92 + 0.08 * Math.min(1.02, p) });
+    api.set(el.$('.aparelho'), { y: 22 * (1 - ease.outExpo(prog(t, 0, 0.8))), o: suave(prog(t, 0, 0.15)) });
+    const ps = prog(t, 0.32, 0.6);
+    api.set(el.$('.selo'), { s: 1 - 0.08 * Math.sin(Math.PI * ps), bright: 1 + 0.4 * Math.sin(Math.PI * ps) });
+    api.set(el.$('.madeira'), { o: 0.15 + 0.85 * suave(prog(t, 0.4, 0.9)) });
+    api.set(el.$('.grade'), { o: 0.55 * suave(prog(t, 0.6, 0.9)) * (1 - 0.6 * suave(prog(t, 1.8, 2.6))) });
+    A3.entra(api, el.$('.detectada'), t, 0.6, { y: -1.5, s: 0.9 });
+    el.pratos.forEach((pr, i) => { const t0 = 1.0 + i * 0.28; const k = spring(t - t0, { freq: 1.7, damp: 7 }); api.set(pr, { y: -9 * (1 - k), o: suave(prog(t, t0, t0 + 0.12)) }); });
+    A3.titulo(api, t, el.tit, 0.85, { brilho: 2.4 });
+    A3.caminho(api, el.f, t, el.chaves);
+    A3.fim(api, el, t);
   },
 });
 }
@@ -4242,6 +4468,19 @@ Motion.cena('virada', {
     <h2 class="titulo c3-titulo frase">A melhor<br>parte vem<br><span class="destaque">agora</span></h2>
     ${C3D.faisca('f-virada')}`,
   poses: { inicio: (el, api) => api.set(el.$('.frase'), { o: 0.25, blur: 0.4 }) },
+  montar(el, api) {
+    A3.montar(api, el);
+    const a = A3.ponto(api, el, el.$('.frase .destaque') || el.$('.frase'), -0.1, 0.5);
+    el.chaves = [[0, a[0] - 40, a[1], 0.6, 0], [0.35, a[0] - 8, a[1], 0.9], [0.85, 0, 0, 1.15], [2.1, 0, -1, 1]];
+    el.dest = el.tit.filter((p) => p.destaque);
+  },
+  quadro(t, el, api) {
+    const { prog, ease } = api;
+    api.tipo.focar(t, el.tit, { inicio: 0.0, cascata: 0.06 });
+    api.set(el.dest.map((p) => p.el), { bright: 1 + 0.9 * (1 - ease.outCubic(prog(t, 0.8, 1.4))) });
+    A3.caminho(api, el.f, t, el.chaves, { girar: 60 });
+    A3.fim(api, el, t, { zoom: 1 + 0.05 * ease.inOutSine(prog(t, 0, 2.1)) });
+  },
 });
 }
 
@@ -4264,8 +4503,10 @@ Motion.cena('envio', {
           <li><em>1×</em> Burger artesanal</li>
           <li><em>2×</em> Suco natural</li>
         </ul>
+        <div class="total"><span>Mesa</span><b>07</b><span>Itens</span><b>6</b></div>
         <div class="enviar">Enviar para a cozinha</div>
       </div>` })}</div>
+    <div class="aviso">✓ Pedido enviado</div>
     <div class="rastro"></div>
     ${C3D.comanda('voo', 'comanda')}
     ${C3D.faisca('f-envio')}`,
@@ -4280,6 +4521,31 @@ Motion.cena('envio', {
       api.set(el.$('.rastro'), { o: 0 });
     },
   },
+  montar(el, api) {
+    A3.montar(api, el);
+    el.fone = el.$('.fone');
+    el.voo = el.$('.voo');
+    const V = api.caixaNaTela(el.voo), T = api.caixaNaTela(el.$('.resumo ul'));
+    el.de = [T.cx - V.cx, T.cy - V.cy];
+    const bt = A3.ponto(api, el, '.enviar', 0.6, 0.5);
+    el.chaves = [[0, bt[0] + 20, bt[1] + 10, 0.7, 0], [0.7, bt[0] + 4, bt[1] - 3, 1], [0.95, bt[0], bt[1], 0.8], [1.2, bt[0] + 2, bt[1] - 6, 1], [2.25, 0, 0, 1.1], [4.3, 1, -2, 1]];
+  },
+  quadro(t, el, api) {
+    const { prog, ease, suave, spring, lerp } = api;
+    const p = spring(t, { freq: 1.3, damp: 6 });
+    api.midia.mockup(el.fone, { ry: 24 * (1 - p) + 1.2 * Math.sin(t), s: 0.92 + 0.08 * Math.min(1.02, p) });
+    api.set(el.$('.aparelho'), { x: -24 * (1 - ease.outExpo(prog(t, 0, 0.8))), o: suave(prog(t, 0, 0.15)) });
+    A3.titulo(api, t, el.tit, 0.15, { brilho: 1.7 });
+    const pb = prog(t, 0.95, 1.2);
+    api.set(el.$('.enviar'), { s: 1 - 0.06 * Math.sin(Math.PI * pb), bright: 1 + 0.5 * Math.sin(Math.PI * pb) });
+    const pv = ease.forte(prog(t, 1.05, 2.25));
+    const vida = suave(prog(t, 2.2, 2.8));
+    api.set(el.voo, { x: lerp(el.de[0], 0, pv), y: lerp(el.de[1], 0, pv) + vida * 0.5 * Math.sin(t * 2.1), s: lerp(0.5, 1, pv), r: lerp(-12, 0, pv) + vida * 1.2 * Math.sin(t * 1.6), o: suave(prog(t, 1.05, 1.2)), blur: 0.35 * Math.sin(Math.PI * pv) });
+    api.set(el.$('.rastro'), { o: suave(prog(t, 1.2, 1.9)) * (0.75 + 0.25 * Math.sin(t * 2.4)) });
+    A3.entra(api, el.$('.aviso'), t, 1.35, { y: 3, s: 0.9 });
+    A3.caminho(api, el.f, t, el.chaves);
+    A3.fim(api, el, t);
+  },
 });
 }
 
@@ -4288,15 +4554,15 @@ Motion.cena('envio', {
    Ideia: a comanda pousa no painel. Ela chega voando da cena anterior, encaixa na coluna "Novos"
    com um clique, acende em dourado e os itens e a observação aparecem um a um, legíveis. */
 {
-const OUTROS = { preparo: [['MESA 03', '3 itens'], ['MESA 12', '5 itens']], prontos: [['BALCÃO 21', '2 itens']] };
-const mini = ([m, n]) => `<div class="mini"><b>${m}</b><span>${n}</span></div>`;
+const OUTROS = { preparo: [['MESA 03', '3 itens', '08:12'], ['MESA 12', '5 itens', '04:40']], prontos: [['BALCÃO 21', '2 itens', '✓ pronto']] };
+const mini = ([m, n, t]) => `<div class="mini"><b>${m}</b><span>${n}</span><i>${t}</i></div>`;
 Motion.cena('cozinha', {
   render: () => `
     <div class="luz"></div>
     ${C3D.topo('Painel da cozinha')}
     <h2 class="titulo c3-titulo frase">Direto no<br><span class="destaque">painel da cozinha</span></h2>
     <div class="painel">
-      <div class="p-barra"><span>Cozinha</span><i></i><span class="hora">AO VIVO</span></div>
+      <div class="p-barra"><span>Cozinha</span><b class="sino">● novo pedido</b><i></i><span class="hora">● AO VIVO</span></div>
       <div class="colunas">
         <div class="col novos"><h4>NOVOS <em>1</em></h4>
           <div class="nova" data-ponte="comanda">
@@ -4322,6 +4588,37 @@ Motion.cena('cozinha', {
       api.set(el.$('.legenda'), { o: 0 });
     },
   },
+  montar(el, api) {
+    A3.montar(api, el);
+    el.itens = el.$$('.nova li');
+    el.minis = el.$$('.mini');
+    el.relogio = el.$('.n-topo span');
+    const nv = A3.ponto(api, el, '.nova', 0.96, 0.04), ob = A3.ponto(api, el, '.n-obs', 1.0, 0.5), lg = A3.ponto(api, el, '.legenda .sep');
+    el.chaves = [[0, nv[0], nv[1] - 20, 0.8, 0], [0.35, nv[0], nv[1], 1], [1.45, ob[0] + 2, ob[1] - 2, 0.9], [1.9, ob[0] + 3, ob[1] - 3, 1], [3.9, lg[0], lg[1] - 5, 1], [4.3, lg[0], lg[1], 0.75], [6.6, lg[0], lg[1] - 1, 0.8]];
+  },
+  quadro(t, el, api) {
+    const { prog, ease, suave } = api;
+    A3.entra(api, el.$('.painel'), t, 0.0, { y: 4, s: 0.96, mola: false });
+    el.minis.forEach((m, i) => A3.entra(api, m, t, 0.15 + i * 0.07, { y: 1.5, s: 0.96, mola: false, extra: {} }));
+    el.minis.forEach((m) => api.set(m, { o: 0.75 * suave(prog(t, 0.15, 0.4)) }));
+    A3.entra(api, el.$('.nova'), t, 0.05, { y: -8, s: 1.12, freq: 1.6, damp: 7 });
+    api.set(el.$('.nova'), { bright: 1 + 0.5 * (1 - ease.outCubic(prog(t, 0.3, 1.0))) });
+    const ps = prog(t, 0.2, 1.4);
+    A3.entra(api, el.$('.sino'), t, 0.2, { s: 0.7 });
+    api.set(el.$('.sino'), { r: 10 * Math.sin(ps * Math.PI * 6) * (1 - ps) });
+    el.itens.forEach((li, i) => A3.entra(api, li, t, 0.55 + i * 0.18, { x: -2, s: 1, mola: false }));
+    A3.entra(api, el.$('.n-obs'), t, 1.45, { y: 1, s: 0.96 });
+    api.set(el.$('.n-obs'), { bright: 1 + 0.6 * Math.sin(Math.PI * prog(t, 1.6, 2.2)) });
+    const seg = Math.max(0, Math.floor(t - 0.6));
+    el.relogio.textContent = `00:${String(seg).padStart(2, '0')}`;
+    A3.titulo(api, t, el.tit, 0.25, { brilho: 2.4 });
+    const sp = el.$$('.legenda span');
+    A3.entra(api, sp[0], t, 2.85, { y: 1.5, s: 1, mola: false });
+    A3.entra(api, el.$('.legenda .sep'), t, 3.9, { s: 0.5 });
+    A3.entra(api, sp[1], t, 4.0, { y: 1.5, s: 1, mola: false });
+    A3.caminho(api, el.f, t, el.chaves);
+    A3.fim(api, el, t, { zoom: 1 + 0.035 * ease.inOutSine(prog(t, 0.5, 6.5)) });
+  },
 });
 }
 
@@ -4338,6 +4635,7 @@ Motion.cena('status', {
     <h2 class="titulo c3-titulo frase">O cliente<br><span class="destaque">acompanha</span></h2>
     <div class="aparelho">${c.mockup('celular', { classe: 'fone', tela: `
       <div class="acomp">
+        <div class="notif">${C3D.estrela('mini')}<div><b>Seu pedido está pronto</b><span>Mesa 07 · agora</span></div></div>
         <div class="a-topo"><span>Mesa 07</span><b>AO VIVO</b></div>
         <div class="linha-tempo"><i class="trilho"></i><i class="enche"></i>
           ${ETAPAS.map(([t, s], i) => `<div class="etapa e${i}"><i class="ponto"></i><div><b>${t}</b><span>${s}</span></div></div>`).join('')}
@@ -4358,6 +4656,29 @@ Motion.cena('status', {
       api.set(el.$$('.selos span'), { o: 0 });
     },
   },
+  montar(el, api) {
+    A3.montar(api, el);
+    el.fone = el.$('.fone');
+    const e = ['.e0 .ponto', '.e1 .ponto', '.e2 .ponto'].map((s) => A3.ponto(api, el, s));
+    el.chaves = [[0, e[0][0], e[0][1] - 20, 0.8, 0], [0.5, e[0][0], e[0][1], 0.8], [0.9, e[0][0], e[0][1] + 2, 0.9], [1.4, e[1][0], e[1][1], 0.85], [1.9, e[1][0], e[1][1] + 2, 0.9], [2.4, e[2][0], e[2][1], 0.9], [4.6, 0, 0, 1]];
+  },
+  quadro(t, el, api) {
+    const { prog, ease, suave, spring } = api;
+    const p = spring(t, { freq: 1.3, damp: 6 });
+    api.midia.mockup(el.fone, { rx: 12 * (1 - p), ry: 1.4 * Math.sin(t * 0.8), s: 0.92 + 0.08 * Math.min(1.02, p) });
+    api.set(el.$('.aparelho'), { y: 24 * (1 - ease.outExpo(prog(t, 0, 0.8))), o: suave(prog(t, 0, 0.15)) });
+    A3.titulo(api, t, el.tit, 0.1, { brilho: 3.0 });
+    const enche = 0.05 + 0.45 * ease.forte(prog(t, 0.9, 1.4)) + 0.5 * ease.forte(prog(t, 1.9, 2.4));
+    api.set(el.$('.enche'), { sy: enche });
+    api.set(el.$('.e1'), { o: 0.35 + 0.65 * suave(prog(t, 1.3, 1.5)) });
+    api.set(el.$('.e2'), { o: 0.35 + 0.65 * suave(prog(t, 2.3, 2.5)) });
+    api.set(el.$('.e2 b'), { bright: 1 + 0.6 * Math.sin(Math.PI * prog(t, 2.4, 3.0)) });
+    A3.entra(api, el.$('.s1'), t, 0.85, { r: -24, s: 0.7, y: -2 });
+    A3.entra(api, el.$('.s2'), t, 1.85, { r: 24, s: 0.7, y: -2 });
+    A3.entra(api, el.$('.notif'), t, 2.45, { y: -8, s: 0.96 });
+    A3.caminho(api, el.f, t, el.chaves);
+    A3.fim(api, el, t);
+  },
 });
 }
 
@@ -4371,14 +4692,14 @@ const ICONES = {
   agenda: '<svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>',
   site: '<svg viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="15" rx="2"/><path d="M3 9h18"/><circle cx="6" cy="6.8" r=".6"/><circle cx="8.2" cy="6.8" r=".6"/></svg>',
 };
-const CARDS = [['chat', 'Delivery pelo', 'WhatsApp'], ['agenda', 'Reservas em', 'poucos toques'], ['site', 'Site completo,', 'com a sua marca']];
+const CARDS = [['chat', 'Delivery pelo', 'WhatsApp', 'PEDIDO PRONTO NA MENSAGEM'], ['agenda', 'Reservas em', 'poucos toques', 'DATA · HORA · PESSOAS'], ['site', 'Site completo,', 'com a sua marca', 'CARDÁPIO · LOCAL · CONTATO']];
 Motion.cena('pacote', {
   render: () => `
     <div class="luz"></div>
     ${C3D.topo('O pacote')}
     <h2 class="titulo c3-titulo frase">Tudo com a cara<br><span class="destaque">do seu restaurante</span></h2>
     <div class="cards">
-      ${CARDS.map(([ic, a, b], i) => `<div class="card k${i}"><span class="ic">${ICONES[ic]}</span><p>${a} <em>${b}</em></p></div>`).join('')}
+      ${CARDS.map(([ic, a, b, d], i) => `<div class="card k${i}"><span class="ic">${ICONES[ic]}</span><div><p>${a} <em>${b}</em></p><small>${d}</small></div></div>`).join('')}
     </div>
     ${C3D.faisca('f-pacote')}`,
   poses: {
@@ -4390,6 +4711,24 @@ Motion.cena('pacote', {
       api.set(el.$('.k1'), { o: 0, y: 6 });
       api.set(el.$('.k2'), { o: 0, y: 12 });
     },
+  },
+  montar(el, api) {
+    A3.montar(api, el);
+    el.k = ['.k0', '.k1', '.k2'].map((s) => el.$(s));
+    el.t0 = { '.k2': 0.75, '.k0': 1.6, '.k1': 3.05 };
+    const ic = (s) => A3.ponto(api, el, el.$(s + ' .ic'));
+    const a = ic('.k2'), b = ic('.k0'), c = ic('.k1');
+    el.chaves = [[0, a[0], a[1] - 25, 0.8, 0], [0.6, a[0], a[1], 0.9], [1.45, b[0], b[1], 0.9], [2.9, c[0], c[1], 0.9], [3.6, 0, 0, 1], [6, -1, -1, 1]];
+  },
+  quadro(t, el, api) {
+    const { prog, ease } = api;
+    A3.titulo(api, t, el.tit, 0.1, { brilho: 4.6 });
+    Object.entries(el.t0).forEach(([s, t0]) => {
+      A3.entra(api, el.$(s), t, t0, { y: 5, s: 0.94, r: s === '.k1' ? 2 : -2 });
+      api.set(el.$(s + ' .ic'), { bright: 1 + 0.8 * Math.sin(Math.PI * prog(t, t0 + 0.05, t0 + 0.6)), s: 1 + 0.12 * Math.sin(Math.PI * prog(t, t0 + 0.05, t0 + 0.6)) });
+    });
+    A3.caminho(api, el.f, t, el.chaves);
+    A3.fim(api, el, t);
   },
 });
 }
@@ -4408,9 +4747,32 @@ Motion.cena('urgencia', {
     <div class="cidade">
       ${Array.from({ length: COLS * LINHAS }, (_, i) => `<i class="loja${i === ACESO ? ' acesa' : ''}"><b></b></i>`).join('')}
     </div>
+    <div class="marcador">seu restaurante</div>
     ${C3D.faisca('f-urg')}`,
   poses: {
     inicio: (el, api) => api.set(el.$('.acesa'), { vars: { '--aceso': 0 } }),
+  },
+  montar(el, api) {
+    A3.montar(api, el);
+    el.lojas = el.$$('.loja');
+    el.acesa = el.$('.acesa');
+    const A = api.caixaNaTela(el.acesa);
+    el.dist = el.lojas.map((l) => { const b = api.caixaNaTela(l); return Math.hypot(b.cx - A.cx, b.cy - A.cy); });
+    const mx = Math.max(...el.dist);
+    el.dist = el.dist.map((d) => d / mx);
+    const q = (i) => A3.ponto(api, el, el.lojas[i]);
+    const ac = A3.ponto(api, el, el.acesa, 0.5, 0.5);
+    el.chaves = [[0, q(0)[0], q(0)[1] - 18, 0.7, 0], [0.9, q(7)[0], q(7)[1], 0.8], [1.5, q(28)[0], q(28)[1], 0.8], [2.1, q(16)[0], q(16)[1], 0.8], [2.55, ac[0], ac[1] - 6, 1], [2.8, ac[0], ac[1], 0.75], [5, ac[0] + 0.5, ac[1] - 0.5, 0.8]];
+  },
+  quadro(t, el, api) {
+    const { prog, ease, suave } = api;
+    A3.titulo(api, t, el.tit, 0.15, { brilho: 3.6 });
+    el.lojas.forEach((l, i) => { const t0 = 0.1 + (1 - el.dist[i]) * 0.1 + el.dist[i] * 0.7; api.set(l, { o: suave(prog(t, t0, t0 + 0.2)) * (l === el.acesa ? 1 : 0.95 - 0.35 * suave(prog(t, 2.8, 3.4))), s: 0.9 + 0.1 * ease.forte(prog(t, t0, t0 + 0.4)) }); });
+    const ac = ease.forte(prog(t, 2.8, 3.3));
+    api.set(el.acesa, { vars: { '--aceso': (ac * (0.92 + 0.08 * Math.sin(t * 3))).toFixed(4) } });
+    A3.entra(api, el.$('.marcador'), t, 3.05, { y: 1.5, s: 0.9 });
+    A3.caminho(api, el.f, t, el.chaves);
+    A3.fim(api, el, t, { zoom: 1 + 0.05 * ease.inOutSine(prog(t, 2.6, 4.9)) });
   },
 });
 }
@@ -4430,6 +4792,7 @@ Motion.cena('cta', {
       <div class="c-topo"><span>COMENTÁRIOS</span><i>♡</i></div>
       <div class="c-linha"><span class="avatar"></span><div class="balao">3D ${C3D.estrela('mini')}</div></div>
     </div>
+    <div class="seta-baixo">↓ comenta aqui</div>
     <div class="assina-fim"><span class="c3-rr">RR</span><span class="c3-arroba">@ramosraul.ia</span></div>
     ${C3D.faisca('f-cta')}`,
   poses: {
@@ -4438,6 +4801,27 @@ Motion.cena('cta', {
       api.set(el.$('.apoio-cta'), { o: 0 });
       api.set(el.$('.assina-fim'), { o: 0 });
     },
+  },
+  montar(el, api) {
+    A3.montar(api, el);
+    const ap = el.$('.apoio-cta');
+    el.apoio = api.tipo.dividir(ap, { por: 'palavra' });
+    const bl = A3.ponto(api, el, '.balao .mini');
+    el.chaves = [[0, 0, -10, 0.6, 0], [0.6, 0, 0, 1.1], [1.25, bl[0] + 6, bl[1] - 8, 1], [1.55, bl[0], bl[1], 0.7], [6.9, bl[0], bl[1] - 0.6, 0.75]];
+    el.d3 = el.tit.filter((p) => p.destaque);
+  },
+  quadro(t, el, api) {
+    const { prog, ease, suave } = api;
+    api.tipo.focar(t, el.tit, { inicio: 0.05, cascata: 0.35 });
+    api.set(el.d3.map((p) => p.el), { bright: 1 + 0.9 * (1 - ease.outCubic(prog(t, 0.4, 1.2))) });
+    api.tipo.brilho(t, el.d3, { inicio: 3.5, dur: 0.8, forca: 0.5 });
+    api.tipo.focar(t, el.apoio, { inicio: 1.55, cascata: 0.04 });
+    A3.entra(api, el.$('.comentario'), t, 0.95, { y: 5, s: 0.94 });
+    A3.entra(api, el.$('.seta-baixo'), t, 1.1, { y: -1, s: 1, mola: false });
+    api.set(el.$('.seta-baixo'), { y: 0.5 * Math.sin(t * 4) });
+    A3.entra(api, el.$('.assina-fim'), t, 2.6, { y: 2, s: 0.96 });
+    A3.caminho(api, el.f, t, el.chaves);
+    A3.fim(api, el, t);
   },
 });
 }

@@ -32,3 +32,6 @@
 .cena-cozinha .legenda { position: absolute; left: 6cqw; right: 6cqw; top: 80cqh; display: flex; justify-content: center; align-items: center; gap: 2.4cqmin; font-family: var(--fonte-titulo); font-style: italic; font-size: 5cqmin; color: color-mix(in srgb, var(--texto) 82%, transparent); white-space: nowrap; }
 .cena-cozinha .legenda .sep { width: 3cqmin; height: 3cqmin; fill: var(--destaque); }
 .cena-cozinha .f-cozinha { left: 13cqw; top: 46cqh; }
+
+.cena-cozinha .sino { font-family: var(--fonte-mono); font-weight: 500; font-size: 1.9cqmin; letter-spacing: 0.08em; color: var(--fundo); background: var(--destaque); padding: 0.7cqmin 1.4cqmin; border-radius: 3cqmin; margin-left: 1.4cqmin; }
+.cena-cozinha .mini i { font-style: normal; font-family: var(--fonte-mono); font-size: 1.8cqmin; color: var(--destaque); }

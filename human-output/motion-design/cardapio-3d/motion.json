@@ -2,7 +2,7 @@
   "versao": 1,
   "titulo": "Cardápio 3D",
   "slug": "cardapio-3d",
-  "fps": 60,
+  "fps": 30,
   "bpm": 120,
   "formatoBase": "9x16",
   "formatos": [
@@ -55,7 +55,7 @@
     {
       "id": "gancho",
       "titulo": "O gancho",
-      "dur": 3.5,
+      "dur": 3.89,
       "ideia": "A faísca risca o cardápio antigo: \"foto pequena\" é riscada em dourado e a resposta acende ao lado.",
       "camera": "Nasce em close de 1,2× na pergunta e recua; push-in vivo de 3 % no hold.",
       "som": "Narração: \"Seu cliente ainda escolhe o prato por uma foto pequena no cardápio?\"",
@@ -64,13 +64,19 @@
           "id": "inicio",
           "rotulo": "Início",
           "legenda": "A pergunta e o cardápio de fotinhas; a faísca ainda fora",
-          "t": 0.4
+          "t": 0.5
+        },
+        {
+          "id": "meio",
+          "rotulo": "Passo 2",
+          "legenda": "A faísca riscando \"foto pequena\"",
+          "t": 1.2
         },
         {
           "id": "fim",
           "rotulo": "Fim",
           "legenda": "\"foto pequena\" riscada, \"prato em 3D\" aceso",
-          "t": 2.6
+          "t": 2.8
         }
       ],
       "batidas": [
@@ -108,7 +114,7 @@
     {
       "id": "qr",
       "titulo": "O QR Code",
-      "dur": 5,
+      "dur": 7.0,
       "ideia": "A faísca vira o feixe do leitor: o QR dourado se desenha, o feixe desce e o celular sobe com o cardápio já aberto.",
       "camera": "Deriva lenta para a direita, acompanhando o celular que sobe.",
       "som": "Narração: \"Agora imagina: ele escaneia o QR Code da mesa e o cardápio abre no celular, com cada prato em 3D.\"",
@@ -117,13 +123,25 @@
           "id": "inicio",
           "rotulo": "Início",
           "legenda": "A placa com o QR, o feixe no topo, celular ainda fora",
-          "t": 0.6
+          "t": 0.9
+        },
+        {
+          "id": "meio",
+          "rotulo": "Passo 2",
+          "legenda": "O feixe varrendo o QR; o celular subindo",
+          "t": 1.4
+        },
+        {
+          "id": "meio2",
+          "rotulo": "Passo 3",
+          "legenda": "Toque no + da Massa: \"3 itens\" na barra",
+          "t": 2.8
         },
         {
           "id": "fim",
           "rotulo": "Fim",
           "legenda": "\"Escaneou, abriu\": o cardápio aberto com os pratos em 3D",
-          "t": 3.8
+          "t": 4.6
         }
       ],
       "batidas": [
@@ -167,7 +185,7 @@
     {
       "id": "mesa",
       "titulo": "A mesa 3D",
-      "dur": 8,
+      "dur": 8.54,
       "ideia": "A faísca serve a mesa: cada toque dela no tampo derruba um prato do alto, que cai com peso e assenta.",
       "camera": "A mesa gira 20° em volta do próprio centro durante a cena inteira; push-in de 4 %.",
       "som": "Narração: \"A cada prato que ele escolhe, o prato chega numa mesa 3D, no tamanho real. Ele gira, aproxima e vê o pedido inteiro antes de pedir.\"",
@@ -179,10 +197,16 @@
           "t": 1.6
         },
         {
+          "id": "meio2",
+          "rotulo": "Passo 3",
+          "legenda": "Quatro pratos na mesa; a faísca servindo o burger",
+          "t": 3.0
+        },
+        {
           "id": "fim",
           "rotulo": "Fim",
           "legenda": "\"Seu pedido, servido na mesa\": seis itens, tamanho real",
-          "t": 6.5
+          "t": 6.2
         }
       ],
       "batidas": [
@@ -225,7 +249,7 @@
     {
       "id": "ar",
       "titulo": "Na mesa de verdade",
-      "dur": 4.5,
+      "dur": 4.22,
       "ideia": "A faísca toca \"Ver na minha mesa\" e a tela vira janela: a madeira aparece pela câmera e os pratos pousam nela.",
       "camera": "O celular entra de frente e inclina 8° para trás, como se apontasse para a mesa.",
       "som": "Narração: \"E com um toque, a câmera coloca os pratos em cima da mesa de verdade.\"",
@@ -234,13 +258,19 @@
           "id": "inicio",
           "rotulo": "Início",
           "legenda": "A câmera aberta na mesa vazia",
-          "t": 0.8
+          "t": 0.5
+        },
+        {
+          "id": "meio",
+          "rotulo": "Passo 2",
+          "legenda": "\"Mesa detectada\": os pontos aparecem na madeira",
+          "t": 1.1
         },
         {
           "id": "fim",
           "rotulo": "Fim",
           "legenda": "Os pratos pousados na madeira, com sombra",
-          "t": 3.3
+          "t": 3.0
         }
       ],
       "batidas": [
@@ -265,7 +295,7 @@
           "texto": "\"Na mesa de verdade\" sai do desfoque; \"de verdade\" acende."
         },
         {
-          "t": 4.1,
+          "t": 3.97,
           "tipo": "transicao",
           "texto": "Tudo se contrai num ponto de luz: a faísca."
         }
@@ -277,7 +307,7 @@
     {
       "id": "virada",
       "titulo": "O loop aberto",
-      "dur": 2.5,
+      "dur": 2.01,
       "ideia": "A faísca acelera e escreve a promessa: \"agora\" acende no instante em que ela para em cima.",
       "camera": "Push-in mais rápido que o resto do filme (6 %): é o momento de tensão.",
       "som": "Narração: \"Mas a melhor parte vem agora.\"",
@@ -286,7 +316,13 @@
           "id": "inicio",
           "rotulo": "Início",
           "legenda": "A frase ainda saindo do brilho",
-          "t": 0.3
+          "t": 0.25
+        },
+        {
+          "id": "meio",
+          "rotulo": "Passo 2",
+          "legenda": "A faísca riscando a frase até \"agora\"",
+          "t": 0.6
         },
         {
           "id": "fim",
@@ -312,7 +348,7 @@
           "texto": "\"agora\" acende quente e esfria até o dourado."
         },
         {
-          "t": 2.2,
+          "t": 1.76,
           "tipo": "transicao",
           "texto": "Corte no eixo, herdando o embalo do push."
         }
@@ -324,7 +360,7 @@
     {
       "id": "envio",
       "titulo": "Um toque, o pedido sai",
-      "dur": 5,
+      "dur": 4.24,
       "ideia": "A faísca aperta \"Enviar para a cozinha\" e arranca a comanda de dentro do celular, que voa para cima rumo à cozinha.",
       "camera": "Sobe junto com a comanda no fim (tilt de 6 %).",
       "som": "Narração: \"Ele toca em enviar, e o pedido sai na hora para o painel da cozinha.\"",
@@ -339,13 +375,19 @@
           "id": "meio",
           "rotulo": "Passo 2",
           "legenda": "A faísca aperta o botão e a comanda descola da tela",
+          "t": 1.6
+        },
+        {
+          "id": "meio2",
+          "rotulo": "Passo 3",
+          "legenda": "A comanda no ar; \"Pedido enviado\" no celular",
           "t": 2.2
         },
         {
           "id": "fim",
           "rotulo": "Fim",
           "legenda": "A comanda voando para cima, puxada pela faísca",
-          "t": 3.4
+          "t": 3.3
         }
       ],
       "batidas": [
@@ -375,12 +417,12 @@
           "texto": "A comanda gira um fio no ar enquanto sobe; a luz do rastro respira."
         },
         {
-          "t": 4,
+          "t": 3.99,
           "tipo": "luz",
           "texto": "Um brilho corre pela borda dourada da comanda."
         },
         {
-          "t": 4.5,
+          "t": 3.99,
           "tipo": "transicao",
           "texto": "A comanda segue voando para fora do quadro e pousa na próxima cena."
         }
@@ -393,7 +435,7 @@
     {
       "id": "cozinha",
       "titulo": "Direto no painel da cozinha",
-      "dur": 7,
+      "dur": 6.52,
       "ideia": "A comanda pousa no painel: encaixa na coluna \"Novos\" com um clique, acende em dourado e os itens aparecem um a um.",
       "camera": "Push-in de 5 % na comanda nova, deixando as outras colunas desfocarem um fio.",
       "som": "Narração: \"Mesa, itens e observações chegam certinhos. Sem comanda de papel, sem garçom anotando errado.\"",
@@ -402,19 +444,25 @@
           "id": "inicio",
           "rotulo": "Início",
           "legenda": "O painel com os pedidos de sempre; a comanda chegando",
-          "t": 0.4
+          "t": 0.3
         },
         {
           "id": "meio",
           "rotulo": "Passo 2",
           "legenda": "A comanda encaixada; os itens começando a aparecer",
-          "t": 1.7
+          "t": 1.2
+        },
+        {
+          "id": "meio2",
+          "rotulo": "Passo 3",
+          "legenda": "O sino \"novo pedido\" toca; cronômetro em 00:00",
+          "t": 3.2
         },
         {
           "id": "fim",
           "rotulo": "Fim",
           "legenda": "Mesa 07 acesa na coluna Novos, com os itens e a observação",
-          "t": 5.2
+          "t": 5.4
         }
       ],
       "batidas": [
@@ -459,7 +507,7 @@
           "texto": "Hold: a câmera continua chegando na comanda."
         },
         {
-          "t": 6.7,
+          "t": 6.27,
           "tipo": "transicao",
           "texto": "Corte no eixo para o celular do cliente."
         }
@@ -471,7 +519,7 @@
     {
       "id": "status",
       "titulo": "O cliente acompanha",
-      "dur": 5.5,
+      "dur": 4.55,
       "ideia": "A faísca corre pela linha do pedido: em preparo, pronto, e o celular do cliente acende cada etapa.",
       "camera": "Desce acompanhando a faísca pela linha do tempo.",
       "som": "Narração: \"A cozinha marca em preparo, depois pronto, e o cliente acompanha tudo pelo celular.\"",
@@ -480,19 +528,25 @@
           "id": "inicio",
           "rotulo": "Início",
           "legenda": "\"Recebido\" aceso, o resto apagado",
-          "t": 0.6
+          "t": 0.7
         },
         {
           "id": "meio",
           "rotulo": "Passo 2",
           "legenda": "\"Em preparo\" aceso; a faísca descendo para \"Pronto\"",
-          "t": 1.8
+          "t": 1.6
+        },
+        {
+          "id": "meio2",
+          "rotulo": "Passo 3",
+          "legenda": "A notificação \"Seu pedido está pronto\" desce",
+          "t": 2.8
         },
         {
           "id": "fim",
           "rotulo": "Fim",
           "legenda": "Todas as etapas acesas até \"Pronto\"",
-          "t": 4.2
+          "t": 3.8
         }
       ],
       "batidas": [
@@ -522,7 +576,7 @@
           "texto": "Um brilho passa por \"Pronto\"."
         },
         {
-          "t": 5.2,
+          "t": 4.3,
           "tipo": "transicao",
           "texto": "Avança e desfoca para o pacote."
         }
@@ -534,7 +588,7 @@
     {
       "id": "pacote",
       "titulo": "O pacote completo",
-      "dur": 5.5,
+      "dur": 5.87,
       "ideia": "A faísca acende a pilha: três cards de vidro chegam e ela desce por eles, acendendo o fio de cada um.",
       "camera": "Push-in de 3 % com paralaxe (cards andam mais que a luz).",
       "som": "Narração: \"E vem com site completo, delivery pelo WhatsApp e reservas. Tudo com a cara do seu restaurante.\"",
@@ -543,19 +597,19 @@
           "id": "inicio",
           "rotulo": "Início",
           "legenda": "O primeiro card aceso",
-          "t": 0.8
+          "t": 1.1
         },
         {
           "id": "meio",
           "rotulo": "Passo 2",
           "legenda": "Dois cards acesos, o terceiro chegando",
-          "t": 1.4
+          "t": 2.2
         },
         {
           "id": "fim",
           "rotulo": "Fim",
           "legenda": "Os três cards e o título",
-          "t": 4
+          "t": 4.6
         }
       ],
       "batidas": [
@@ -598,7 +652,7 @@
     {
       "id": "urgencia",
       "titulo": "Quem chega primeiro",
-      "dur": 5,
+      "dur": 4.85,
       "ideia": "A cidade inteira apagada e uma luz só: a faísca pousa num restaurante, que acende dourado.",
       "camera": "Começa aberta e se aproxima do restaurante aceso (push-in de 6 %).",
       "som": "Narração: \"Quantos restaurantes da sua cidade já têm isso? Quem chegar primeiro vira referência.\"",
@@ -607,13 +661,19 @@
           "id": "inicio",
           "rotulo": "Início",
           "legenda": "A grade de restaurantes, todos apagados",
-          "t": 1
+          "t": 0.9
+        },
+        {
+          "id": "meio",
+          "rotulo": "Passo 2",
+          "legenda": "A faísca pousando; o restaurante acendendo",
+          "t": 2.75
         },
         {
           "id": "fim",
           "rotulo": "Fim",
           "legenda": "Um restaurante aceso e o título",
-          "t": 3.6
+          "t": 4.0
         }
       ],
       "batidas": [
@@ -655,7 +715,7 @@
     {
       "id": "cta",
       "titulo": "O convite",
-      "dur": 6,
+      "dur": 6.8,
       "ideia": "A faísca vira o comentário: \"Comenta 3D\" nasce grande e um comentário chega como num post.",
       "camera": "Push-in lento de 3 %, passando por 1,0 no quadro final.",
       "som": "Narração: \"Comenta 3D aqui embaixo que eu te mando uma demonstração com os pratos do seu restaurante.\"",
@@ -667,10 +727,16 @@
           "t": 0.6
         },
         {
+          "id": "meio",
+          "rotulo": "Passo 2",
+          "legenda": "O comentário \"3D\" chegando; a seta aponta",
+          "t": 1.6
+        },
+        {
           "id": "fim",
           "rotulo": "Fim",
           "legenda": "O convite, o comentário e a assinatura",
-          "t": 4
+          "t": 4.2
         }
       ],
       "batidas": [

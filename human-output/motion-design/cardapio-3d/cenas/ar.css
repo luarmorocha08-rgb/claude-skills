@@ -19,3 +19,7 @@
 .cena-ar .selo { position: absolute; left: 50%; bottom: 6%; translate: -50% 0; display: flex; align-items: center; gap: 1.4cqmin; white-space: nowrap; padding: 1.8cqmin 3cqmin; border-radius: 6cqmin; background: var(--destaque); color: var(--fundo); font-family: var(--fonte-texto); font-weight: 700; font-size: 2.8cqmin; }
 .cena-ar .selo .mini { width: 3cqmin; height: 3cqmin; fill: var(--fundo); }
 .cena-ar .f-ar { left: 72cqw; top: 82cqh; }
+
+.cena-ar .grade { position: absolute; inset: 0; background-image: radial-gradient(circle, color-mix(in srgb, var(--destaque-claro) 70%, transparent) 0 0.35cqmin, transparent 0.5cqmin); background-size: 4cqmin 4cqmin; mask-image: radial-gradient(ellipse 45% 35% at 50% 30%, #000 30%, transparent 75%); opacity: 0.55; }
+.cena-ar .detectada { position: absolute; left: 50%; top: 12%; translate: -50% 0; display: flex; align-items: center; gap: 1cqmin; white-space: nowrap; font-family: var(--fonte-mono); font-size: 1.9cqmin; letter-spacing: 0.14em; text-transform: uppercase; color: var(--destaque); padding: 1cqmin 1.8cqmin; border-radius: 3cqmin; background: color-mix(in srgb, var(--fundo) 70%, transparent); box-shadow: inset 0 0 0 0.2cqmin var(--cartao-borda); }
+.cena-ar .detectada .mini { width: 2.2cqmin; height: 2.2cqmin; fill: var(--destaque); }
