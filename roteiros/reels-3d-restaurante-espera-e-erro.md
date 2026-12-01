@@ -1,7 +1,7 @@
 # Roteiro: Reels animado 3D — "O garçom não vem"
 
 **Objetivo:** vender o sistema de cardápio digital para donos de restaurante, mostrando a dor (espera e pedido errado) e a solução (cardápio no celular, mesa 3D, comanda no painel, acompanhar o pedido e pedir a conta pelo celular).
-**Formato:** 9:16, 55 a 60 s, animação 3D com personagens e cenário.
+**Formato:** 9:16, cerca de 62 s, animação 3D com personagens e cenário.
 **Narração:** voz masculina brasileira, ritmo de vídeo curto (a mesma do vídeo anterior, "Marcio", se quiser manter a identidade).
 **Identidade:** a do @ramosraul.ia — luz quente âmbar no restaurante, interface do sistema em azul-noite com dourado, a faísca dourada ✦ aparecendo sempre que o sistema entra em cena.
 
@@ -22,22 +22,25 @@
 
 ## Cena 1 · Gancho (0:00–0:03)
 
-**Imagem:** close na mão de Júlia levantada no ar, balançando. A câmera recua e revela: ela e Pedro na mesa, cardápio fechado, o salão cheio. Um relógio na parede gira rápido (time-lapse).
-**Texto na tela:** "Quanto tempo seu cliente espera?"
-**Som:** burburinho do salão, tique-taque acelerando.
+**Imagem:** começa pelo fim. A porta do restaurante bate. Júlia e Pedro saem bravos para a calçada, Pedro rasga o guardanapo e joga no lixo. A câmera dá um zoom rápido no rosto de Júlia, que fala direto para a câmera: "Nunca mais."
+**Texto na tela:** "Esse cliente nunca mais volta 😤"
+**Som:** porta batendo, sino da porta, corte seco no silêncio.
 
 **Narração:**
-> Quanto tempo o seu cliente espera só pra conseguir fazer o pedido?
+> Esse cliente nunca mais volta no seu restaurante. E a culpa não foi da comida.
+
+**Logo em seguida (0:03):** a imagem rebobina rápido até o casal entrando e sentando à mesa.
+**Texto na tela:** "20 minutos antes…"
 
 ---
 
-## Cena 2 · A espera (0:03–0:09)
+## Cena 2 · A espera (0:04–0:09)
 
-**Imagem:** Téo passa correndo pela mesa três vezes, equilibrando pratos, sem ver o casal. Pedro bufa, Júlia olha o celular. Corte rápido: a mesa ao lado também com a mão levantada.
+**Imagem:** Júlia levanta a mão e fica balançando; o relógio da parede gira em time-lapse. Téo passa correndo pela mesa três vezes, equilibrando pratos, sem ver o casal. Pedro bufa, Júlia olha o celular. Corte rápido: a mesa ao lado também com a mão levantada.
 **Texto na tela:** "15 min esperando…" *(ilustrativo; não é dado real)*
 
 **Narração:**
-> O salão cheio, o garçom correndo, e a mesa ali… esperando.
+> Foi a mão levantada esperando o garçom, que nunca vinha.
 
 ---
 
@@ -48,7 +51,7 @@
 **Som:** "plim" de erro.
 
 **Narração:**
-> E quando o pedido chega… vem errado. Cliente irritado, prato voltando, cozinha perdendo tempo.
+> E quando ele veio… anotou errado. Pedido sem cebola, chegou com cebola.
 
 ---
 
@@ -59,7 +62,7 @@
 **Som:** rebobinar + "shimmer" brilhante.
 
 **Narração:**
-> Agora, olha como fica com o cardápio digital.
+> Agora volta a fita e olha a mesma noite com o cardápio digital. Fica até o final, que o último botão é o que o cliente mais ama.
 
 ---
 
@@ -128,35 +131,42 @@
 
 ---
 
-## Cena 11 · CTA (0:55–1:00)
+## Cena 11 · CTA (0:55–1:02)
 
-**Imagem:** a faísca volta para a plaquinha de QR, que vira a tela final: "Comenta **3D**" em dourado, gigante, e a assinatura RR @ramosraul.ia.
-**Texto na tela:** "Comenta 3D 👇"
+**Imagem:** volta a cena do gancho, agora ao contrário: o casal sai do restaurante sorrindo, Júlia segura a porta e diz para a câmera: "Semana que vem a gente volta." A faísca sobe para a plaquinha de QR, que vira a tela final: "Comenta **3D**" gigante em dourado, um balão de comentário com "3D ✦" chegando e a assinatura RR @ramosraul.ia.
+**Texto na tela:** "Comenta 3D 👇 e receba o SEU cardápio em 3D"
+**Som:** sino da porta, agora suave, e a batida final da trilha.
 
 **Narração:**
-> Quer isso no seu restaurante? Comenta "3D" que eu te mando uma demonstração.
+> Esse cliente volta. Quer o mesmo no seu restaurante? Comenta "3D" aqui embaixo que eu te mando no direct como fica o cardápio do SEU restaurante em 3D, com os seus pratos.
 
 ---
 
 ## Só a narração (para gravar)
 
-1. Quanto tempo o seu cliente espera só pra conseguir fazer o pedido?
-2. O salão cheio, o garçom correndo, e a mesa ali… esperando.
-3. E quando o pedido chega… vem errado. Cliente irritado, prato voltando, cozinha perdendo tempo.
-4. Agora, olha como fica com o cardápio digital.
+1. Esse cliente nunca mais volta no seu restaurante. E a culpa não foi da comida.
+2. Foi a mão levantada esperando o garçom, que nunca vinha.
+3. E quando ele veio… anotou errado. Pedido sem cebola, chegou com cebola.
+4. Agora volta a fita e olha a mesma noite com o cardápio digital. Fica até o final, que o último botão é o que o cliente mais ama.
 5. O cliente escaneia o QR Code da mesa e pede na hora, pelo celular. Sem esperar ninguém.
 6. E antes de confirmar, ele vê o pedido inteiro em 3D, em cima da mesa, no tamanho real.
 7. A comanda cai direto no painel da cozinha: mesa, itens e observações, do jeitinho que o cliente pediu.
 8. E o cliente acompanha tudo pelo celular: em preparo, pronto, chegando.
 9. Na hora de ir embora, é só tocar em "pedir a conta". A comanda aparece no painel pronta pra fechar, e o garçom já chega com a maquininha.
 10. Menos espera, pedido sem erro, cozinha organizada e mesa girando mais rápido.
-11. Quer isso no seu restaurante? Comenta "3D" que eu te mando uma demonstração.
+11. Esse cliente volta. Quer o mesmo no seu restaurante? Comenta "3D" aqui embaixo que eu te mando no direct como fica o cardápio do SEU restaurante em 3D, com os seus pratos.
 
----
+### CTA alternativos (escolha um, se quiser trocar)
+- **Com oferta:** "Comenta 3D que eu monto um prato do seu cardápio em 3D pra você testar na sua mesa." *(só use se você for mesmo oferecer isso)*
+- **Com urgência real:** "Comenta 3D. Essa semana eu vou atender só 5 restaurantes da sua região." *(só use se a vaga for limitada de verdade)*
+- **Para salvar e compartilhar:** "Manda esse vídeo pro dono do restaurante que você mais frequenta."
 
 ## Estratégias de retenção
 
-- **Gancho com dor reconhecível** nos 3 primeiros segundos: a mão levantada é uma imagem que todo dono de restaurante já viu.
+- **Gancho pelo fim (loop aberto):** o vídeo abre com o cliente indo embora para sempre e a frase "a culpa não foi da comida". Quem assiste fica para descobrir o que foi.
+- **Rebobinar duas vezes:** primeiro para mostrar o problema, depois para mostrar a mesma noite com o sistema.
+- **Retenção no meio:** "fica até o final, que o último botão é o que o cliente mais ama" segura até o "pedir a conta".
+- **CTA que fecha o ciclo:** o casal que nunca mais voltaria agora sai dizendo "semana que vem a gente volta", e o CTA promete algo concreto e pessoal (o cardápio DO restaurante de quem comenta).
 - **Humor no erro** (a cebola): dá vontade de compartilhar e marca a dor sem ser pesado.
 - **Rebobinar como virada:** a mesma cena, refeita com o sistema, deixa o antes e depois óbvio.
 - **A faísca dourada** liga cada função do sistema; o olho aprende a segui-la.
