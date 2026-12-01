@@ -114,7 +114,7 @@
     {
       "id": "qr",
       "titulo": "O QR Code",
-      "dur": 7.0,
+      "dur": 7,
       "ideia": "A faísca vira o feixe do leitor: o QR dourado se desenha, o feixe desce e o celular sobe com o cardápio já aberto.",
       "camera": "Deriva lenta para a direita, acompanhando o celular que sobe.",
       "som": "Narração: \"Agora imagina: ele escaneia o QR Code da mesa e o cardápio abre no celular, com cada prato em 3D.\"",
@@ -200,7 +200,7 @@
           "id": "meio2",
           "rotulo": "Passo 3",
           "legenda": "Quatro pratos na mesa; a faísca servindo o burger",
-          "t": 3.0
+          "t": 3
         },
         {
           "id": "fim",
@@ -270,7 +270,7 @@
           "id": "fim",
           "rotulo": "Fim",
           "legenda": "Os pratos pousados na madeira, com sombra",
-          "t": 3.0
+          "t": 3
         }
       ],
       "batidas": [
@@ -673,7 +673,7 @@
           "id": "fim",
           "rotulo": "Fim",
           "legenda": "Um restaurante aceso e o título",
-          "t": 4.0
+          "t": 4
         }
       ],
       "batidas": [
@@ -789,7 +789,17 @@
     "revisao": 8,
     "aprovadoEm": null
   },
-  "versoes": [],
+  "versoes": [
+    {
+      "v": 1,
+      "data": "2026-12-01",
+      "formatos": [
+        "9x16"
+      ],
+      "fps": 30,
+      "nota": "primeira animação completa"
+    }
+  ],
   "criadoEm": "2026-12-01",
   "cartaz": "Ainda escolhem pela foto?"
 }
