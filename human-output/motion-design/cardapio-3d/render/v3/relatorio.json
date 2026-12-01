@@ -1,0 +1,66 @@
+{
+ "versao": 3,
+ "data": "2026-12-01",
+ "fps": 30,
+ "qualidade": "final",
+ "montagem": "principal",
+ "formatos": {
+  "9x16": {
+   "arquivo": "cardapio-3d-9x16-30fps.mp4",
+   "quadros": 1755,
+   "de": 0,
+   "ate": 58.49,
+   "segundosRender": 176,
+   "renderizados": 1656,
+   "capa": "capa-9x16.png",
+   "fluidez": {
+    "resumo": "1 ponto(s) para olhar: 1 degrau",
+    "alertas": [
+     {
+      "tipo": "degrau",
+      "i": 1423,
+      "t": 47.467,
+      "d": 0.34,
+      "viz": 2.98,
+      "cena": "urgencia",
+      "tituloCena": "Quem chega primeiro",
+      "tLocal": 0.627,
+      "frase": "movimento forte que para seco: falta pouso (velocidade e desaceleração chegando juntas a zero)"
+     }
+    ]
+   },
+   "diretor": {
+    "metricas": {
+     "energia": {
+      "media": 1.06,
+      "mediana": 0.64,
+      "quaseParados": 5
+     },
+     "paradoAosOlhos": 0,
+     "cortesPorSegundo": 0.17,
+     "duracao": 58.5
+    },
+    "notas": [
+     {
+      "gravidade": "media",
+      "tipo": "corte-vazio",
+      "cena": "envio",
+      "t": 25.66,
+      "tLocal": 0,
+      "frase": "o corte para \"envio\" cai num quadro quase vazio (a frase ainda não entrou): comece a entrada antes do corte (api.inicioEntrada, ou inicio −0,1 a −0,15 s)"
+     },
+     {
+      "gravidade": "media",
+      "tipo": "corte-vazio",
+      "cena": "status",
+      "t": 36.42,
+      "tLocal": 0,
+      "frase": "o corte para \"status\" cai num quadro quase vazio (a frase ainda não entrou): comece a entrada antes do corte (api.inicioEntrada, ou inicio −0,1 a −0,15 s)"
+     }
+    ]
+   }
+  }
+ },
+ "erros": [],
+ "segundos": 307
+}

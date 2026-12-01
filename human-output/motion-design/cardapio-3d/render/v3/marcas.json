@@ -1,0 +1,1336 @@
+{
+ "titulo": "Cardápio 3D",
+ "fps": 30,
+ "bpm": 120,
+ "total": 58.49,
+ "inicio": 0,
+ "cenas": [
+  {
+   "id": "gancho",
+   "titulo": "O gancho",
+   "inicio": 0,
+   "fim": 4.49
+  },
+  {
+   "id": "qr",
+   "titulo": "O QR Code",
+   "inicio": 3.89,
+   "fim": 11.64
+  },
+  {
+   "id": "mesa",
+   "titulo": "A mesa 3D",
+   "inicio": 10.89,
+   "fim": 20.03
+  },
+  {
+   "id": "ar",
+   "titulo": "Na mesa de verdade",
+   "inicio": 19.43,
+   "fim": 24.15
+  },
+  {
+   "id": "virada",
+   "titulo": "O loop aberto",
+   "inicio": 23.65,
+   "fim": 25.66
+  },
+  {
+   "id": "envio",
+   "titulo": "Um toque, o pedido sai",
+   "inicio": 25.66,
+   "fim": 30.5
+  },
+  {
+   "id": "cozinha",
+   "titulo": "Direto no painel da cozinha",
+   "inicio": 29.9,
+   "fim": 36.42
+  },
+  {
+   "id": "status",
+   "titulo": "O cliente acompanha",
+   "inicio": 36.42,
+   "fim": 40.97
+  },
+  {
+   "id": "pacote",
+   "titulo": "O pacote completo",
+   "inicio": 40.97,
+   "fim": 47.44
+  },
+  {
+   "id": "urgencia",
+   "titulo": "Quem chega primeiro",
+   "inicio": 46.84,
+   "fim": 52.19
+  },
+  {
+   "id": "cta",
+   "titulo": "O convite",
+   "inicio": 51.69,
+   "fim": 58.49
+  }
+ ],
+ "cortes": [
+  25.66,
+  36.42,
+  40.97
+ ],
+ "transicoes": [
+  {
+   "de": "gancho",
+   "para": "qr",
+   "tipo": "ponte",
+   "inicio": 3.89,
+   "fim": 4.49,
+   "corte": null
+  },
+  {
+   "de": "qr",
+   "para": "mesa",
+   "tipo": "mergulho",
+   "inicio": 10.89,
+   "fim": 11.64,
+   "corte": null
+  },
+  {
+   "de": "mesa",
+   "para": "ar",
+   "tipo": "ponte",
+   "inicio": 19.43,
+   "fim": 20.03,
+   "corte": null
+  },
+  {
+   "de": "ar",
+   "para": "virada",
+   "tipo": "ponto-de-luz",
+   "inicio": 23.65,
+   "fim": 24.15,
+   "corte": null
+  },
+  {
+   "de": "virada",
+   "para": "envio",
+   "tipo": "avancar-desfocar",
+   "inicio": 25.42,
+   "fim": 25.96,
+   "corte": 25.66
+  },
+  {
+   "de": "envio",
+   "para": "cozinha",
+   "tipo": "ponte",
+   "inicio": 29.9,
+   "fim": 30.5,
+   "corte": null
+  },
+  {
+   "de": "cozinha",
+   "para": "status",
+   "tipo": "corte-no-eixo",
+   "inicio": 36.32,
+   "fim": 36.72,
+   "corte": 36.42
+  },
+  {
+   "de": "status",
+   "para": "pacote",
+   "tipo": "avancar-desfocar",
+   "inicio": 40.73,
+   "fim": 41.269999999999996,
+   "corte": 40.97
+  },
+  {
+   "de": "pacote",
+   "para": "urgencia",
+   "tipo": "ponte",
+   "inicio": 46.84,
+   "fim": 47.44,
+   "corte": null
+  },
+  {
+   "de": "urgencia",
+   "para": "cta",
+   "tipo": "ponto-de-luz",
+   "inicio": 51.69,
+   "fim": 52.19,
+   "corte": null
+  },
+  {
+   "de": "cta",
+   "para": null,
+   "tipo": "esmaecer",
+   "inicio": 58.09,
+   "fim": 58.49,
+   "corte": null
+  }
+ ],
+ "batidas": [
+  {
+   "cena": "gancho",
+   "tipo": "tipo",
+   "t": 0,
+   "texto": "A pergunta sai do desfoque palavra a palavra, 45 ms entre elas; \"foto\" chega por último, já dourada."
+  },
+  {
+   "cena": "gancho",
+   "tipo": "objeto",
+   "t": 0.5,
+   "texto": "O cardápio velho sobe de pertinho, linha a linha, apagado e sem graça (opacidade 80 %)."
+  },
+  {
+   "cena": "gancho",
+   "tipo": "objeto",
+   "t": 1,
+   "texto": "A faísca cruza da esquerda e risca \"foto pequena\" em 300 ms, com um rastro de luz."
+  },
+  {
+   "cena": "gancho",
+   "tipo": "tipo",
+   "t": 1.5,
+   "texto": "A seta e \"prato em 3D\" acendem quentes e esfriam até o dourado."
+  },
+  {
+   "cena": "gancho",
+   "tipo": "transicao",
+   "t": 3.2,
+   "texto": "A faísca dispara para cima e puxa a próxima cena atrás dela."
+  },
+  {
+   "cena": "qr",
+   "tipo": "objeto",
+   "t": 3.89,
+   "texto": "A faísca pousa na placa e os quadradinhos do QR acendem em ondas de 30 ms, do canto para o meio."
+  },
+  {
+   "cena": "qr",
+   "tipo": "luz",
+   "t": 4.39,
+   "texto": "O feixe dourado desce pelo código em 600 ms."
+  },
+  {
+   "cena": "qr",
+   "tipo": "tipo",
+   "t": 4.89,
+   "texto": "\"Escaneou, abriu\" sai do desfoque; \"abriu\" acende no fim do feixe."
+  },
+  {
+   "cena": "qr",
+   "tipo": "objeto",
+   "t": 5.09,
+   "texto": "O celular sobe de baixo girando 20°, com mola curta, e os pratos caem na tela um a um (90 → 40 ms)."
+  },
+  {
+   "cena": "qr",
+   "tipo": "vida",
+   "t": 6.39,
+   "texto": "Hold: cada prato gira devagar no próprio eixo, como num prato giratório."
+  },
+  {
+   "cena": "qr",
+   "tipo": "transicao",
+   "t": 8.29,
+   "texto": "A câmera mergulha na tela do celular, que vira a mesa da próxima cena."
+  },
+  {
+   "cena": "mesa",
+   "tipo": "tipo",
+   "t": 10.89,
+   "texto": "\"Seu pedido, servido na mesa\" sai do desfoque; o destaque varre em dourado."
+  },
+  {
+   "cena": "mesa",
+   "tipo": "objeto",
+   "t": 11.39,
+   "texto": "A faísca toca o tampo e o primeiro prato cai do alto, afunda um fio e assenta (mola 1,4 Hz)."
+  },
+  {
+   "cena": "mesa",
+   "tipo": "objeto",
+   "t": 11.89,
+   "texto": "Os outros caem na batida, um por toque da faísca, cada um com a sua sombra crescendo antes do pouso."
+  },
+  {
+   "cena": "mesa",
+   "tipo": "tipo",
+   "t": 14.39,
+   "texto": "O contador \"6 itens\" rola em odômetro até travar."
+  },
+  {
+   "cena": "mesa",
+   "tipo": "camera",
+   "t": 14.89,
+   "texto": "A mesa gira devagar e a câmera se aproxima, como o dedo do cliente faria."
+  },
+  {
+   "cena": "mesa",
+   "tipo": "transicao",
+   "t": 18.39,
+   "texto": "A faísca sobe de volta para o celular: corte para a câmera."
+  },
+  {
+   "cena": "ar",
+   "tipo": "objeto",
+   "t": 19.43,
+   "texto": "A faísca toca o botão dourado, que afunda e devolve."
+  },
+  {
+   "cena": "ar",
+   "tipo": "luz",
+   "t": 19.73,
+   "texto": "A tela clareia do centro para fora e mostra a madeira pela câmera."
+  },
+  {
+   "cena": "ar",
+   "tipo": "objeto",
+   "t": 20.23,
+   "texto": "Os pratos descem na mesa um a um, cada um projetando a sombra antes de tocar."
+  },
+  {
+   "cena": "ar",
+   "tipo": "tipo",
+   "t": 20.43,
+   "texto": "\"Na mesa de verdade\" sai do desfoque; \"de verdade\" acende."
+  },
+  {
+   "cena": "ar",
+   "tipo": "transicao",
+   "t": 23.4,
+   "texto": "Tudo se contrai num ponto de luz: a faísca."
+  },
+  {
+   "cena": "virada",
+   "tipo": "tipo",
+   "t": 23.65,
+   "texto": "A frase gigante nasce do brilho, letra a letra, 22 ms entre elas."
+  },
+  {
+   "cena": "virada",
+   "tipo": "objeto",
+   "t": 24.15,
+   "texto": "A faísca risca a frase da esquerda para a direita e para em cima de \"agora\"."
+  },
+  {
+   "cena": "virada",
+   "tipo": "luz",
+   "t": 24.4,
+   "texto": "\"agora\" acende quente e esfria até o dourado."
+  },
+  {
+   "cena": "virada",
+   "tipo": "transicao",
+   "t": 25.41,
+   "texto": "Corte no eixo, herdando o embalo do push."
+  },
+  {
+   "cena": "envio",
+   "tipo": "objeto",
+   "t": 25.66,
+   "texto": "O celular chega da esquerda com o resumo do pedido da Mesa 07."
+  },
+  {
+   "cena": "envio",
+   "tipo": "tipo",
+   "t": 26.16,
+   "texto": "\"Um toque, o pedido sai\" sai do desfoque; \"sai\" acende."
+  },
+  {
+   "cena": "envio",
+   "tipo": "objeto",
+   "t": 27.16,
+   "texto": "A faísca aperta o botão, que afunda e brilha."
+  },
+  {
+   "cena": "envio",
+   "tipo": "objeto",
+   "t": 27.66,
+   "texto": "A comanda descola da tela, ganha corpo e voa na diagonal, com obturador de movimento."
+  },
+  {
+   "cena": "envio",
+   "tipo": "vida",
+   "t": 28.66,
+   "texto": "A comanda gira um fio no ar enquanto sobe; a luz do rastro respira."
+  },
+  {
+   "cena": "envio",
+   "tipo": "luz",
+   "t": 29.65,
+   "texto": "Um brilho corre pela borda dourada da comanda."
+  },
+  {
+   "cena": "envio",
+   "tipo": "transicao",
+   "t": 29.65,
+   "texto": "A comanda segue voando para fora do quadro e pousa na próxima cena."
+  },
+  {
+   "cena": "cozinha",
+   "tipo": "objeto",
+   "t": 29.9,
+   "texto": "A comanda chega voando da cena anterior e encaixa na coluna \"Novos\" com um estalo."
+  },
+  {
+   "cena": "cozinha",
+   "tipo": "luz",
+   "t": 30.4,
+   "texto": "O fio dourado da comanda acende e um brilho passa pelo painel."
+  },
+  {
+   "cena": "cozinha",
+   "tipo": "tipo",
+   "t": 30.9,
+   "texto": "\"Direto no painel da cozinha\" sai do desfoque."
+  },
+  {
+   "cena": "cozinha",
+   "tipo": "objeto",
+   "t": 31.4,
+   "texto": "Os itens aparecem um a um (150 ms), e a observação \"Burger sem cebola\" pisca dourado uma vez."
+  },
+  {
+   "cena": "cozinha",
+   "tipo": "tipo",
+   "t": 32.9,
+   "texto": "\"sem comanda de papel ✦ sem anotar errado\" entra embaixo, palavra a palavra."
+  },
+  {
+   "cena": "cozinha",
+   "tipo": "luz",
+   "t": 33.9,
+   "texto": "Um reflexo passa uma vez pelo painel."
+  },
+  {
+   "cena": "cozinha",
+   "tipo": "vida",
+   "t": 34.9,
+   "texto": "O cronômetro da comanda começa a contar: 00:01, 00:02."
+  },
+  {
+   "cena": "cozinha",
+   "tipo": "vida",
+   "t": 35.9,
+   "texto": "Hold: a câmera continua chegando na comanda."
+  },
+  {
+   "cena": "cozinha",
+   "tipo": "transicao",
+   "t": 36.17,
+   "texto": "Corte no eixo para o celular do cliente."
+  },
+  {
+   "cena": "status",
+   "tipo": "tipo",
+   "t": 36.42,
+   "texto": "\"O cliente acompanha\" sai do desfoque."
+  },
+  {
+   "cena": "status",
+   "tipo": "objeto",
+   "t": 37.42,
+   "texto": "O selo \"EM PREPARO\" chega girando; a faísca desce e acende a segunda etapa."
+  },
+  {
+   "cena": "status",
+   "tipo": "objeto",
+   "t": 38.92,
+   "texto": "O selo \"PRONTO\" chega; a faísca desce até o fim e \"Pronto\" acende em itálico dourado."
+  },
+  {
+   "cena": "status",
+   "tipo": "vida",
+   "t": 39.42,
+   "texto": "Hold: a linha dourada pulsa de leve."
+  },
+  {
+   "cena": "status",
+   "tipo": "luz",
+   "t": 40.42,
+   "texto": "Um brilho passa por \"Pronto\"."
+  },
+  {
+   "cena": "status",
+   "tipo": "transicao",
+   "t": 40.72,
+   "texto": "Avança e desfoca para o pacote."
+  },
+  {
+   "cena": "pacote",
+   "tipo": "objeto",
+   "t": 40.97,
+   "texto": "Os cards caem em pilha, 120 ms entre eles, com um estalo pequeno cada."
+  },
+  {
+   "cena": "pacote",
+   "tipo": "luz",
+   "t": 41.47,
+   "texto": "A faísca desce pelos cards e o fio dourado de cada um acende quando ela passa."
+  },
+  {
+   "cena": "pacote",
+   "tipo": "tipo",
+   "t": 42.47,
+   "texto": "\"Tudo com a cara do seu restaurante\" sai do desfoque."
+  },
+  {
+   "cena": "pacote",
+   "tipo": "vida",
+   "t": 43.97,
+   "texto": "Hold: um reflexo atravessa os cards uma vez."
+  },
+  {
+   "cena": "pacote",
+   "tipo": "vida",
+   "t": 44.97,
+   "texto": "A luz atrás de cada card circula devagar."
+  },
+  {
+   "cena": "pacote",
+   "tipo": "transicao",
+   "t": 46.17,
+   "texto": "A faísca sai pelo canto e leva a câmera para a cidade."
+  },
+  {
+   "cena": "urgencia",
+   "tipo": "objeto",
+   "t": 46.84,
+   "texto": "As fachadas surgem em ondas do centro para as bordas (40 ms)."
+  },
+  {
+   "cena": "urgencia",
+   "tipo": "objeto",
+   "t": 48.34,
+   "texto": "A faísca procura e pousa num restaurante; ele acende dourado e cresce 12 %."
+  },
+  {
+   "cena": "urgencia",
+   "tipo": "tipo",
+   "t": 48.84,
+   "texto": "\"Quem chega primeiro vira referência\" sai do desfoque."
+  },
+  {
+   "cena": "urgencia",
+   "tipo": "luz",
+   "t": 49.84,
+   "texto": "O restaurante aceso pulsa de leve; os outros continuam foscos."
+  },
+  {
+   "cena": "urgencia",
+   "tipo": "vida",
+   "t": 50.84,
+   "texto": "A câmera segue chegando nele."
+  },
+  {
+   "cena": "urgencia",
+   "tipo": "transicao",
+   "t": 51.44,
+   "texto": "O restaurante aceso vira um ponto de luz."
+  },
+  {
+   "cena": "cta",
+   "tipo": "tipo",
+   "t": 51.69,
+   "texto": "\"Comenta\" sai do desfoque; \"3D\" nasce gigante do ponto de luz, quente, e esfria."
+  },
+  {
+   "cena": "cta",
+   "tipo": "tipo",
+   "t": 52.69,
+   "texto": "A frase de apoio entra palavra a palavra."
+  },
+  {
+   "cena": "cta",
+   "tipo": "objeto",
+   "t": 53.19,
+   "texto": "O comentário sobe com mola curta; a faísca pousa no balão \"3D\"."
+  },
+  {
+   "cena": "cta",
+   "tipo": "tipo",
+   "t": 54.19,
+   "texto": "A assinatura RR · @ramosraul.ia acende."
+  },
+  {
+   "cena": "cta",
+   "tipo": "luz",
+   "t": 55.19,
+   "texto": "Um brilho atravessa o \"3D\" gigante."
+  },
+  {
+   "cena": "cta",
+   "tipo": "vida",
+   "t": 56.19,
+   "texto": "A faísca gira devagar sobre o balão."
+  },
+  {
+   "cena": "cta",
+   "tipo": "transicao",
+   "t": 57.29,
+   "texto": "Esmaece para o azul-noite."
+  }
+ ],
+ "linhas": {
+  "9x16": {
+   "fps": 30,
+   "bpm": 120,
+   "total": 58.49,
+   "formato": "9x16",
+   "montagem": "principal",
+   "titulo": "Cardápio 3D",
+   "cenas": [
+    {
+     "id": "gancho",
+     "titulo": "O gancho",
+     "indice": 0,
+     "inicio": 0,
+     "dur": 4.49,
+     "fim": 4.49,
+     "variante": null,
+     "fundoPuro": false,
+     "quadros": [
+      {
+       "id": "inicio",
+       "rotulo": "Início",
+       "legenda": "A pergunta e o cardápio de fotinhas; a faísca ainda fora",
+       "t": 0.5
+      },
+      {
+       "id": "meio",
+       "rotulo": "Passo 2",
+       "legenda": "A faísca riscando \"foto pequena\"",
+       "t": 1.2
+      },
+      {
+       "id": "fim",
+       "rotulo": "Fim",
+       "legenda": "\"foto pequena\" riscada, \"prato em 3D\" aceso",
+       "t": 2.8
+      }
+     ],
+     "tipo": null,
+     "permitirParado": [],
+     "cortesInternos": [],
+     "saida": {
+      "tipo": "ponte",
+      "modo": "sobreposta",
+      "dur": 0.6
+     },
+     "entrada": null,
+     "hash": "461f1e3f47a149b3"
+    },
+    {
+     "id": "qr",
+     "titulo": "O QR Code",
+     "indice": 1,
+     "inicio": 3.89,
+     "dur": 7.75,
+     "fim": 11.64,
+     "variante": null,
+     "fundoPuro": false,
+     "quadros": [
+      {
+       "id": "inicio",
+       "rotulo": "Início",
+       "legenda": "A placa com o QR, o feixe no topo, celular ainda fora",
+       "t": 0.9
+      },
+      {
+       "id": "meio",
+       "rotulo": "Passo 2",
+       "legenda": "O feixe varrendo o QR; o celular subindo",
+       "t": 1.4
+      },
+      {
+       "id": "meio2",
+       "rotulo": "Passo 3",
+       "legenda": "Toque no + da Massa: \"3 itens\" na barra",
+       "t": 2.8
+      },
+      {
+       "id": "fim",
+       "rotulo": "Fim",
+       "legenda": "\"Escaneou, abriu\": o cardápio aberto com os pratos em 3D",
+       "t": 4.6
+      }
+     ],
+     "tipo": null,
+     "permitirParado": [],
+     "cortesInternos": [],
+     "saida": {
+      "tipo": "mergulho",
+      "modo": "sobreposta",
+      "dur": 0.75
+     },
+     "entrada": {
+      "tipo": "ponte",
+      "modo": "sobreposta",
+      "dur": 0.6
+     },
+     "hash": "f60215580f30f94e"
+    },
+    {
+     "id": "mesa",
+     "titulo": "A mesa 3D",
+     "indice": 2,
+     "inicio": 10.89,
+     "dur": 9.14,
+     "fim": 20.03,
+     "variante": null,
+     "fundoPuro": false,
+     "quadros": [
+      {
+       "id": "inicio",
+       "rotulo": "Início",
+       "legenda": "Dois pratos na mesa, os outros ainda chegando",
+       "t": 1.6
+      },
+      {
+       "id": "meio2",
+       "rotulo": "Passo 3",
+       "legenda": "Quatro pratos na mesa; a faísca servindo o burger",
+       "t": 3
+      },
+      {
+       "id": "fim",
+       "rotulo": "Fim",
+       "legenda": "\"Seu pedido, servido na mesa\": seis itens, tamanho real",
+       "t": 6.2
+      }
+     ],
+     "tipo": null,
+     "permitirParado": [],
+     "cortesInternos": [],
+     "saida": {
+      "tipo": "ponte",
+      "modo": "sobreposta",
+      "dur": 0.6
+     },
+     "entrada": {
+      "tipo": "mergulho",
+      "modo": "sobreposta",
+      "dur": 0.75
+     },
+     "hash": "171006a3f2016811"
+    },
+    {
+     "id": "ar",
+     "titulo": "Na mesa de verdade",
+     "indice": 3,
+     "inicio": 19.43,
+     "dur": 4.72,
+     "fim": 24.15,
+     "variante": null,
+     "fundoPuro": false,
+     "quadros": [
+      {
+       "id": "inicio",
+       "rotulo": "Início",
+       "legenda": "A câmera aberta na mesa vazia",
+       "t": 0.5
+      },
+      {
+       "id": "meio",
+       "rotulo": "Passo 2",
+       "legenda": "\"Mesa detectada\": os pontos aparecem na madeira",
+       "t": 1.1
+      },
+      {
+       "id": "fim",
+       "rotulo": "Fim",
+       "legenda": "Os pratos pousados na madeira, com sombra",
+       "t": 3
+      }
+     ],
+     "tipo": null,
+     "permitirParado": [],
+     "cortesInternos": [],
+     "saida": {
+      "tipo": "ponto-de-luz",
+      "modo": "sobreposta",
+      "dur": 0.5
+     },
+     "entrada": {
+      "tipo": "ponte",
+      "modo": "sobreposta",
+      "dur": 0.6
+     },
+     "hash": "01d065f5ee7c566c"
+    },
+    {
+     "id": "virada",
+     "titulo": "O loop aberto",
+     "indice": 4,
+     "inicio": 23.65,
+     "dur": 2.01,
+     "fim": 25.66,
+     "variante": null,
+     "fundoPuro": false,
+     "quadros": [
+      {
+       "id": "inicio",
+       "rotulo": "Início",
+       "legenda": "A frase ainda saindo do brilho",
+       "t": 0.25
+      },
+      {
+       "id": "meio",
+       "rotulo": "Passo 2",
+       "legenda": "A faísca riscando a frase até \"agora\"",
+       "t": 0.6
+      },
+      {
+       "id": "fim",
+       "rotulo": "Fim",
+       "legenda": "\"A melhor parte vem agora\", gigante",
+       "t": 1.5
+      }
+     ],
+     "tipo": null,
+     "permitirParado": [],
+     "cortesInternos": [],
+     "saida": {
+      "tipo": "avancar-desfocar",
+      "modo": "encadeada",
+      "dur": 0.54
+     },
+     "entrada": {
+      "tipo": "ponto-de-luz",
+      "modo": "sobreposta",
+      "dur": 0.5
+     },
+     "hash": "27cd0713fee11b56"
+    },
+    {
+     "id": "envio",
+     "titulo": "Um toque, o pedido sai",
+     "indice": 5,
+     "inicio": 25.66,
+     "dur": 4.84,
+     "fim": 30.5,
+     "variante": null,
+     "fundoPuro": false,
+     "quadros": [
+      {
+       "id": "inicio",
+       "rotulo": "Início",
+       "legenda": "O resumo do pedido no celular",
+       "t": 0.6
+      },
+      {
+       "id": "meio",
+       "rotulo": "Passo 2",
+       "legenda": "A faísca aperta o botão e a comanda descola da tela",
+       "t": 1.6
+      },
+      {
+       "id": "meio2",
+       "rotulo": "Passo 3",
+       "legenda": "A comanda no ar; \"Pedido enviado\" no celular",
+       "t": 2.2
+      },
+      {
+       "id": "fim",
+       "rotulo": "Fim",
+       "legenda": "A comanda voando para cima, puxada pela faísca",
+       "t": 3.3
+      }
+     ],
+     "tipo": null,
+     "permitirParado": [],
+     "cortesInternos": [],
+     "saida": {
+      "tipo": "ponte",
+      "modo": "sobreposta",
+      "dur": 0.6
+     },
+     "entrada": {
+      "tipo": "avancar-desfocar",
+      "modo": "encadeada",
+      "dur": 0.54
+     },
+     "hash": "0521ea2b8c2ab51a"
+    },
+    {
+     "id": "cozinha",
+     "titulo": "Direto no painel da cozinha",
+     "indice": 6,
+     "inicio": 29.9,
+     "dur": 6.52,
+     "fim": 36.42,
+     "variante": null,
+     "fundoPuro": false,
+     "quadros": [
+      {
+       "id": "inicio",
+       "rotulo": "Início",
+       "legenda": "O painel com os pedidos de sempre; a comanda chegando",
+       "t": 0.3
+      },
+      {
+       "id": "meio",
+       "rotulo": "Passo 2",
+       "legenda": "A comanda encaixada; os itens começando a aparecer",
+       "t": 1.2
+      },
+      {
+       "id": "meio2",
+       "rotulo": "Passo 3",
+       "legenda": "O sino \"novo pedido\" toca; cronômetro em 00:00",
+       "t": 3.2
+      },
+      {
+       "id": "fim",
+       "rotulo": "Fim",
+       "legenda": "Mesa 07 acesa na coluna Novos, com os itens e a observação",
+       "t": 5.4
+      }
+     ],
+     "tipo": null,
+     "permitirParado": [],
+     "cortesInternos": [],
+     "saida": {
+      "tipo": "corte-no-eixo",
+      "modo": "encadeada",
+      "dur": 0.4
+     },
+     "entrada": {
+      "tipo": "ponte",
+      "modo": "sobreposta",
+      "dur": 0.6
+     },
+     "hash": "3336110f4df96024"
+    },
+    {
+     "id": "status",
+     "titulo": "O cliente acompanha",
+     "indice": 7,
+     "inicio": 36.42,
+     "dur": 4.55,
+     "fim": 40.97,
+     "variante": null,
+     "fundoPuro": false,
+     "quadros": [
+      {
+       "id": "inicio",
+       "rotulo": "Início",
+       "legenda": "\"Recebido\" aceso, o resto apagado",
+       "t": 0.7
+      },
+      {
+       "id": "meio",
+       "rotulo": "Passo 2",
+       "legenda": "\"Em preparo\" aceso; a faísca descendo para \"Pronto\"",
+       "t": 1.6
+      },
+      {
+       "id": "meio2",
+       "rotulo": "Passo 3",
+       "legenda": "A notificação \"Seu pedido está pronto\" desce",
+       "t": 2.8
+      },
+      {
+       "id": "fim",
+       "rotulo": "Fim",
+       "legenda": "Todas as etapas acesas até \"Pronto\"",
+       "t": 3.8
+      }
+     ],
+     "tipo": null,
+     "permitirParado": [],
+     "cortesInternos": [],
+     "saida": {
+      "tipo": "avancar-desfocar",
+      "modo": "encadeada",
+      "dur": 0.54
+     },
+     "entrada": {
+      "tipo": "corte-no-eixo",
+      "modo": "encadeada",
+      "dur": 0.4
+     },
+     "hash": "9304c473216b93ba"
+    },
+    {
+     "id": "pacote",
+     "titulo": "O pacote completo",
+     "indice": 8,
+     "inicio": 40.97,
+     "dur": 6.47,
+     "fim": 47.44,
+     "variante": null,
+     "fundoPuro": false,
+     "quadros": [
+      {
+       "id": "inicio",
+       "rotulo": "Início",
+       "legenda": "O primeiro card aceso",
+       "t": 1.1
+      },
+      {
+       "id": "meio",
+       "rotulo": "Passo 2",
+       "legenda": "Dois cards acesos, o terceiro chegando",
+       "t": 2.2
+      },
+      {
+       "id": "fim",
+       "rotulo": "Fim",
+       "legenda": "Os três cards e o título",
+       "t": 4.6
+      }
+     ],
+     "tipo": null,
+     "permitirParado": [],
+     "cortesInternos": [],
+     "saida": {
+      "tipo": "ponte",
+      "modo": "sobreposta",
+      "dur": 0.6
+     },
+     "entrada": {
+      "tipo": "avancar-desfocar",
+      "modo": "encadeada",
+      "dur": 0.54
+     },
+     "hash": "2e631a2eb353fdf9"
+    },
+    {
+     "id": "urgencia",
+     "titulo": "Quem chega primeiro",
+     "indice": 9,
+     "inicio": 46.84,
+     "dur": 5.35,
+     "fim": 52.19,
+     "variante": null,
+     "fundoPuro": false,
+     "quadros": [
+      {
+       "id": "inicio",
+       "rotulo": "Início",
+       "legenda": "A grade de restaurantes, todos apagados",
+       "t": 0.9
+      },
+      {
+       "id": "meio",
+       "rotulo": "Passo 2",
+       "legenda": "A faísca pousando; o restaurante acendendo",
+       "t": 2.75
+      },
+      {
+       "id": "fim",
+       "rotulo": "Fim",
+       "legenda": "Um restaurante aceso e o título",
+       "t": 4
+      }
+     ],
+     "tipo": null,
+     "permitirParado": [],
+     "cortesInternos": [],
+     "saida": {
+      "tipo": "ponto-de-luz",
+      "modo": "sobreposta",
+      "dur": 0.5
+     },
+     "entrada": {
+      "tipo": "ponte",
+      "modo": "sobreposta",
+      "dur": 0.6
+     },
+     "hash": "bf881f3d5f2e5b90"
+    },
+    {
+     "id": "cta",
+     "titulo": "O convite",
+     "indice": 10,
+     "inicio": 51.69,
+     "dur": 6.8,
+     "fim": 58.49,
+     "variante": null,
+     "fundoPuro": false,
+     "quadros": [
+      {
+       "id": "inicio",
+       "rotulo": "Início",
+       "legenda": "\"Comenta 3D\" nascendo",
+       "t": 0.6
+      },
+      {
+       "id": "meio",
+       "rotulo": "Passo 2",
+       "legenda": "O comentário \"3D\" chegando; a seta aponta",
+       "t": 1.6
+      },
+      {
+       "id": "fim",
+       "rotulo": "Fim",
+       "legenda": "O convite, o comentário e a assinatura",
+       "t": 4.2
+      }
+     ],
+     "tipo": null,
+     "permitirParado": [],
+     "cortesInternos": [],
+     "saida": {
+      "tipo": "esmaecer",
+      "modo": "sobreposta",
+      "dur": 0.4
+     },
+     "entrada": {
+      "tipo": "ponto-de-luz",
+      "modo": "sobreposta",
+      "dur": 0.5
+     },
+     "hash": "6f00d368c6b0c402"
+    }
+   ],
+   "transicoes": [
+    {
+     "de": "gancho",
+     "para": "qr",
+     "tipo": "ponte",
+     "modo": "sobreposta",
+     "opcoes": {
+      "nome": "faisca",
+      "arco": 0,
+      "__dur": 0.6,
+      "__antes": 0,
+      "__depois": 0
+     },
+     "texto": null,
+     "textoEntrada": null,
+     "inicio": 3.89,
+     "fim": 4.49,
+     "corte": null,
+     "dur": 0.6000000000000001
+    },
+    {
+     "de": "qr",
+     "para": "mesa",
+     "tipo": "mergulho",
+     "modo": "sobreposta",
+     "opcoes": {
+      "alvo": ".fone .m-mockup-tela",
+      "ponte": null,
+      "antecipacao": 0.2,
+      "recuo": 0.025,
+      "escurecer": 0.4,
+      "cobrir": 1.15,
+      "alvoTexto": "na tela do celular",
+      "__dur": 0.75,
+      "__antes": 0,
+      "__depois": 0
+     },
+     "texto": null,
+     "textoEntrada": null,
+     "inicio": 10.89,
+     "fim": 11.64,
+     "corte": null,
+     "dur": 0.75
+    },
+    {
+     "de": "mesa",
+     "para": "ar",
+     "tipo": "ponte",
+     "modo": "sobreposta",
+     "opcoes": {
+      "nome": "faisca",
+      "arco": 0,
+      "__dur": 0.6,
+      "__antes": 0,
+      "__depois": 0
+     },
+     "texto": null,
+     "textoEntrada": null,
+     "inicio": 19.43,
+     "fim": 20.03,
+     "corte": null,
+     "dur": 0.6000000000000014
+    },
+    {
+     "de": "ar",
+     "para": "virada",
+     "tipo": "ponto-de-luz",
+     "modo": "sobreposta",
+     "opcoes": {
+      "ponto": null,
+      "ponte": null,
+      "cor": "var(--luz-1, var(--destaque, #fff))",
+      "__dur": 0.5,
+      "__antes": 0,
+      "__depois": 0
+     },
+     "texto": null,
+     "textoEntrada": null,
+     "inicio": 23.65,
+     "fim": 24.15,
+     "corte": null,
+     "dur": 0.5
+    },
+    {
+     "de": "virada",
+     "para": "envio",
+     "tipo": "avancar-desfocar",
+     "modo": "encadeada",
+     "opcoes": {
+      "avanco": 0.07,
+      "desfoque": 0.8,
+      "__dur": 0,
+      "__antes": 0.24,
+      "__depois": 0.3
+     },
+     "texto": null,
+     "textoEntrada": null,
+     "corte": 25.66,
+     "antes": 0.24,
+     "depois": 0.3,
+     "inicio": 25.42,
+     "fim": 25.96,
+     "dur": 0.54
+    },
+    {
+     "de": "envio",
+     "para": "cozinha",
+     "tipo": "ponte",
+     "modo": "sobreposta",
+     "opcoes": {
+      "nome": "comanda",
+      "arco": 0,
+      "__dur": 0.6,
+      "__antes": 0,
+      "__depois": 0
+     },
+     "texto": null,
+     "textoEntrada": null,
+     "inicio": 29.9,
+     "fim": 30.5,
+     "corte": null,
+     "dur": 0.6000000000000014
+    },
+    {
+     "de": "cozinha",
+     "para": "status",
+     "tipo": "corte-no-eixo",
+     "modo": "encadeada",
+     "opcoes": {
+      "forca": 0.006,
+      "desfoque": 0.42,
+      "K": 2.2,
+      "tau": 0.17,
+      "__dur": 0,
+      "__antes": 0.1,
+      "__depois": 0.3
+     },
+     "texto": null,
+     "textoEntrada": null,
+     "corte": 36.42,
+     "antes": 0.1,
+     "depois": 0.3,
+     "inicio": 36.32,
+     "fim": 36.72,
+     "dur": 0.4
+    },
+    {
+     "de": "status",
+     "para": "pacote",
+     "tipo": "avancar-desfocar",
+     "modo": "encadeada",
+     "opcoes": {
+      "avanco": 0.07,
+      "desfoque": 0.8,
+      "__dur": 0,
+      "__antes": 0.24,
+      "__depois": 0.3
+     },
+     "texto": null,
+     "textoEntrada": null,
+     "corte": 40.97,
+     "antes": 0.24,
+     "depois": 0.3,
+     "inicio": 40.73,
+     "fim": 41.269999999999996,
+     "dur": 0.54
+    },
+    {
+     "de": "pacote",
+     "para": "urgencia",
+     "tipo": "ponte",
+     "modo": "sobreposta",
+     "opcoes": {
+      "nome": "faisca",
+      "arco": 0,
+      "__dur": 0.6,
+      "__antes": 0,
+      "__depois": 0
+     },
+     "texto": null,
+     "textoEntrada": null,
+     "inicio": 46.84,
+     "fim": 47.44,
+     "corte": null,
+     "dur": 0.5999999999999943
+    },
+    {
+     "de": "urgencia",
+     "para": "cta",
+     "tipo": "ponto-de-luz",
+     "modo": "sobreposta",
+     "opcoes": {
+      "ponto": null,
+      "ponte": null,
+      "cor": "var(--luz-1, var(--destaque, #fff))",
+      "__dur": 0.5,
+      "__antes": 0,
+      "__depois": 0
+     },
+     "texto": null,
+     "textoEntrada": null,
+     "inicio": 51.69,
+     "fim": 52.19,
+     "corte": null,
+     "dur": 0.5
+    },
+    {
+     "de": "cta",
+     "para": null,
+     "tipo": "esmaecer",
+     "modo": "sobreposta",
+     "opcoes": {
+      "cor": "var(--fundo)",
+      "__dur": 0.4,
+      "__antes": 0,
+      "__depois": 0
+     },
+     "texto": null,
+     "textoEntrada": null,
+     "inicio": 58.09,
+     "fim": 58.49,
+     "corte": null,
+     "dur": 0.3999999999999986
+    }
+   ],
+   "cortes": [
+    25.66,
+    36.42,
+    40.97
+   ],
+   "estilo": {
+    "curvaEntrada": [
+     0.16,
+     1,
+     0.3,
+     1
+    ],
+    "cascataLetra": 0.026,
+    "cascataPalavra": 0.045,
+    "entrada": 0.6,
+    "opacidade": 0.18,
+    "subida": 0.18,
+    "desfoque": 0.14,
+    "saida": 0.25,
+    "camera": 0.012
+   }
+  }
+ }
+}

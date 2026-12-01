@@ -1,0 +1,30 @@
+{
+ "metricas": {
+  "energia": {
+   "media": 1.06,
+   "mediana": 0.64,
+   "quaseParados": 5
+  },
+  "paradoAosOlhos": 0,
+  "cortesPorSegundo": 0.17,
+  "duracao": 58.5
+ },
+ "notas": [
+  {
+   "gravidade": "media",
+   "tipo": "corte-vazio",
+   "cena": "envio",
+   "t": 25.66,
+   "tLocal": 0,
+   "frase": "o corte para \"envio\" cai num quadro quase vazio (a frase ainda não entrou): comece a entrada antes do corte (api.inicioEntrada, ou inicio −0,1 a −0,15 s)"
+  },
+  {
+   "gravidade": "media",
+   "tipo": "corte-vazio",
+   "cena": "status",
+   "t": 36.42,
+   "tLocal": 0,
+   "frase": "o corte para \"status\" cai num quadro quase vazio (a frase ainda não entrou): comece a entrada antes do corte (api.inicioEntrada, ou inicio −0,1 a −0,15 s)"
+  }
+ ]
+}

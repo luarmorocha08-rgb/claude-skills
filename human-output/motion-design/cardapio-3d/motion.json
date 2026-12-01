@@ -55,7 +55,7 @@
     {
       "id": "gancho",
       "titulo": "O gancho",
-      "dur": 3.89,
+      "dur": 4.49,
       "ideia": "A faísca risca o cardápio antigo: \"foto pequena\" é riscada em dourado e a resposta acende ao lado.",
       "camera": "Nasce em close de 1,2× na pergunta e recua; push-in vivo de 3 % no hold.",
       "som": "Narração: \"Seu cliente ainda escolhe o prato por uma foto pequena no cardápio?\"",
@@ -114,7 +114,7 @@
     {
       "id": "qr",
       "titulo": "O QR Code",
-      "dur": 7,
+      "dur": 7.75,
       "ideia": "A faísca vira o feixe do leitor: o QR dourado se desenha, o feixe desce e o celular sobe com o cardápio já aberto.",
       "camera": "Deriva lenta para a direita, acompanhando o celular que sobe.",
       "som": "Narração: \"Agora imagina: ele escaneia o QR Code da mesa e o cardápio abre no celular, com cada prato em 3D.\"",
@@ -185,7 +185,7 @@
     {
       "id": "mesa",
       "titulo": "A mesa 3D",
-      "dur": 8.54,
+      "dur": 9.14,
       "ideia": "A faísca serve a mesa: cada toque dela no tampo derruba um prato do alto, que cai com peso e assenta.",
       "camera": "A mesa gira 20° em volta do próprio centro durante a cena inteira; push-in de 4 %.",
       "som": "Narração: \"A cada prato que ele escolhe, o prato chega numa mesa 3D, no tamanho real. Ele gira, aproxima e vê o pedido inteiro antes de pedir.\"",
@@ -249,7 +249,7 @@
     {
       "id": "ar",
       "titulo": "Na mesa de verdade",
-      "dur": 4.22,
+      "dur": 4.72,
       "ideia": "A faísca toca \"Ver na minha mesa\" e a tela vira janela: a madeira aparece pela câmera e os pratos pousam nela.",
       "camera": "O celular entra de frente e inclina 8° para trás, como se apontasse para a mesa.",
       "som": "Narração: \"E com um toque, a câmera coloca os pratos em cima da mesa de verdade.\"",
@@ -360,7 +360,7 @@
     {
       "id": "envio",
       "titulo": "Um toque, o pedido sai",
-      "dur": 4.24,
+      "dur": 4.84,
       "ideia": "A faísca aperta \"Enviar para a cozinha\" e arranca a comanda de dentro do celular, que voa para cima rumo à cozinha.",
       "camera": "Sobe junto com a comanda no fim (tilt de 6 %).",
       "som": "Narração: \"Ele toca em enviar, e o pedido sai na hora para o painel da cozinha.\"",
@@ -588,7 +588,7 @@
     {
       "id": "pacote",
       "titulo": "O pacote completo",
-      "dur": 5.87,
+      "dur": 6.47,
       "ideia": "A faísca acende a pilha: três cards de vidro chegam e ela desce por eles, acendendo o fio de cada um.",
       "camera": "Push-in de 3 % com paralaxe (cards andam mais que a luz).",
       "som": "Narração: \"E vem com site completo, delivery pelo WhatsApp e reservas. Tudo com a cara do seu restaurante.\"",
@@ -652,7 +652,7 @@
     {
       "id": "urgencia",
       "titulo": "Quem chega primeiro",
-      "dur": 4.85,
+      "dur": 5.35,
       "ideia": "A cidade inteira apagada e uma luz só: a faísca pousa num restaurante, que acende dourado.",
       "camera": "Começa aberta e se aproxima do restaurante aceso (push-in de 6 %).",
       "som": "Narração: \"Quantos restaurantes da sua cidade já têm isso? Quem chegar primeiro vira referência.\"",
@@ -798,6 +798,24 @@
       ],
       "fps": 30,
       "nota": "primeira animação completa"
+    },
+    {
+      "v": 2,
+      "data": "2026-12-01",
+      "formatos": [
+        "9x16"
+      ],
+      "fps": 30,
+      "nota": "tempos casados com a narração"
+    },
+    {
+      "v": 3,
+      "data": "2026-12-01",
+      "formatos": [
+        "9x16"
+      ],
+      "fps": 30,
+      "nota": "tempos casados com a narração"
     }
   ],
   "criadoEm": "2026-12-01",
