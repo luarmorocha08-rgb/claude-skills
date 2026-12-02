@@ -27,6 +27,7 @@ if (teste) {
   const n0 = Math.round(de * fps), n1 = Math.round(ate * fps);
   const t0 = Date.now();
   for (let i = n0; i < n1; i++) {
+    if (fs.existsSync(path.join(pasta, `q_${String(i).padStart(5, '0')}.jpg`)) && !process.env.REFAZER) continue;
     await p.evaluate((t) => window.render(t), i / fps);
     await stage.screenshot({ path: path.join(pasta, `q_${String(i).padStart(5, '0')}.jpg`), type: 'jpeg', quality: 90 });
     if (i % 60 === 0) console.log(`quadro ${i}/${n1} · ${((Date.now() - t0) / 1000).toFixed(0)} s`);
