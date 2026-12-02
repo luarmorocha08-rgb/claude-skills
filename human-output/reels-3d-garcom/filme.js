@@ -19,7 +19,16 @@ const rnd = () => { semente = (semente * 16807) % 2147483647; return (semente - 
 const A = 0.4;
 const L = [0, 3.83, 6.68, 11.73, 19.28, 25.1, 31.03, 36.95, 41.4, 50.06, 55.31, 66.3].map((x) => x + A);
 const DUR = 68.2;
-window.DUR = DUR;
+// narração nova (voz jovem, silêncios cortados): as cenas acompanham as falas novas por um mapa de tempo
+const AN = 0.3;
+const LN = [0, 4.04, 7.541, 12.334, 20.52, 26.902, 32.867, 39.649, 44.76, 52.997, 58.247, 68.806].map((x) => x + AN);
+const DUR_N = LN[11] + 1.9;
+window.DUR = DUR_N;
+function mapaTempo(t) {
+  const A1 = [...LN, DUR_N], A0 = [...L, DUR];
+  for (let i = 0; i < A1.length - 1; i++) if (t <= A1[i + 1]) return A0[i] + (t - A1[i]) * (A0[i + 1] - A0[i]) / (A1[i + 1] - A1[i]);
+  return DUR;
+}
 
 // ───────── renderizador ─────────
 const canvas = document.getElementById('c');
@@ -609,7 +618,7 @@ function render(t) {
   sol.target.position.set(cam.position.x > 20 ? 40 : 0, 0, 0); sol.position.set((cam.position.x > 20 ? 40 : 0) - 4, 9, 5);
   R.render(S, cam);
 }
-window.render = render;
+window.render = (t) => render(mapaTempo(t));
 await document.fonts.ready;
 render(0);
 window.PRONTO = true;
