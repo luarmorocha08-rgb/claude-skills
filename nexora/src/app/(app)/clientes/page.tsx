@@ -40,8 +40,8 @@ export default async function ClientsPage({ searchParams }: { searchParams: Prom
         segmentIcon: schema.segments.icon,
         ownerName: schema.users.name,
         ownerAvatar: schema.users.avatarUrl,
-        services: sql<number>`(select count(*)::int from deliveries d where d.client_id = ${schema.clients.id})`,
-        delivered: sql<number>`(select count(*)::int from deliveries d where d.client_id = ${schema.clients.id} and d.status = 'entregue')`,
+        services: sql<number>`(select count(*)::int from deliveries d where d.client_id = "clients"."id")`,
+        delivered: sql<number>`(select count(*)::int from deliveries d where d.client_id = "clients"."id" and d.status = 'entregue')`,
       })
       .from(schema.clients)
       .leftJoin(schema.segments, eq(schema.segments.id, schema.clients.segmentId))
@@ -61,6 +61,7 @@ export default async function ClientsPage({ searchParams }: { searchParams: Prom
       counts={Object.fromEntries(counts.map((c) => [c.status, c.n]))}
       filters={{ q: q ?? "", segment: sp.segment ?? "", owner: sp.owner ?? "", status: status ?? "" }}
       openNew={sp.novo === "1"}
+      prefill={sp.novo === "1" ? { company: sp.empresa?.slice(0, 160), segmentId: sp.segmento && /^[0-9a-f-]{36}$/i.test(sp.segmento) ? sp.segmento : undefined } : undefined}
     />
   );
 }

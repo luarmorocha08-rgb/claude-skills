@@ -30,6 +30,7 @@ export function ClientForm({
   open,
   onClose,
   initial,
+  prefill,
   team,
   segments,
   onSaved,
@@ -37,6 +38,7 @@ export function ClientForm({
   open: boolean;
   onClose: () => void;
   initial?: ClientFormValue | null;
+  prefill?: Partial<ClientFormValue>;
   team: { id: string; name: string }[];
   segments: { id: string; name: string }[];
   onSaved?: (id: string) => void;
@@ -44,14 +46,14 @@ export function ClientForm({
   const user = useUser();
   const router = useRouter();
   const { toast } = useFeedback();
-  const [v, setV] = useState<ClientFormValue>(initial ?? { ...EMPTY, ownerId: user.id });
+  const [v, setV] = useState<ClientFormValue>(initial ?? { ...EMPTY, ownerId: user.id, ...Object.fromEntries(Object.entries(prefill ?? {}).filter(([, x]) => x != null)) });
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [saving, setSaving] = useState(false);
   const [lastOpen, setLastOpen] = useState(false);
   if (open !== lastOpen) {
     setLastOpen(open);
     if (open) {
-      setV(initial ?? { ...EMPTY, ownerId: user.id });
+      setV(initial ?? { ...EMPTY, ownerId: user.id, ...Object.fromEntries(Object.entries(prefill ?? {}).filter(([, x]) => x != null)) });
       setErrors({});
     }
   }

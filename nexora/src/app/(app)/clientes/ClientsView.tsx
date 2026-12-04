@@ -39,6 +39,7 @@ export function ClientsView({
   counts,
   filters,
   openNew,
+  prefill,
 }: {
   rows: Row[];
   team: { id: string; name: string }[];
@@ -46,6 +47,7 @@ export function ClientsView({
   counts: Record<string, number>;
   filters: { q: string; segment: string; owner: string; status: string };
   openNew: boolean;
+  prefill?: { company?: string; segmentId?: string };
 }) {
   const router = useRouter();
   const pathname = usePathname();
@@ -321,7 +323,7 @@ export function ClientsView({
         )}
       </div>
 
-      <ClientForm open={form.open} onClose={closeForm} initial={form.initial} team={team} segments={segments} onSaved={(id) => !form.initial && router.push(`/clientes/${id}`)} />
+      <ClientForm prefill={form.initial ? undefined : prefill} open={form.open} onClose={closeForm} initial={form.initial} team={team} segments={segments} onSaved={(id) => !form.initial && router.push(`/clientes/${id}`)} />
     </div>
   );
 }
