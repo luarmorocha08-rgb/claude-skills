@@ -12,7 +12,8 @@ import { useFeedback } from "@/components/ui/Feedback";
 import { Field, Input, Select, Textarea } from "@/components/ui/Field";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { api, type ApiError } from "@/lib/client";
-import { GOALS, SIGNALS, SIZES, type DiagnosticResultT, type SignalKey } from "@/lib/diagnostic";
+import { GOALS, SIGNALS, SIZES, type SignalKey } from "@/lib/diagnostic-meta";
+import type { DiagnosticResultT } from "@/lib/diagnostic";
 import { cn, relativeTime } from "@/lib/utils";
 
 type Size = keyof typeof SIZES;
