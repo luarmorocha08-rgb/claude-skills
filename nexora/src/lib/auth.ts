@@ -69,6 +69,7 @@ export const getSessionUser = cache(async (): Promise<SessionUser | null> => {
       avatarUrl: schema.users.avatarUrl,
       active: schema.users.active,
       onboardedAt: schema.users.onboardedAt,
+      lastSeenAt: schema.users.lastSeenAt,
       roleId: schema.roles.id,
       roleSlug: schema.roles.slug,
       roleName: schema.roles.name,
@@ -81,6 +82,9 @@ export const getSessionUser = cache(async (): Promise<SessionUser | null> => {
     .limit(1);
   const u = rows[0];
   if (!u || !u.active) return null;
+  if (!u.lastSeenAt || Date.now() - u.lastSeenAt.getTime() > 120_000) {
+    await db.update(schema.users).set({ lastSeenAt: new Date() }).where(eq(schema.users.id, u.id)).catch(() => {});
+  }
   return {
     id: u.id,
     name: u.name,

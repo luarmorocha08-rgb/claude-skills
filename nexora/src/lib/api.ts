@@ -21,8 +21,8 @@ export function route<C = unknown>(handler: Handler<C>) {
           { status: 422 },
         );
       }
-      const pgCode = (err as { code?: string })?.code;
-      if (pgCode === "23505") return NextResponse.json({ error: "Já existe um registro com estes dados." }, { status: 409 });
+      const pgCode = (err as { code?: string })?.code ?? (err as { cause?: { code?: string } })?.cause?.code;
+      if (pgCode === "23505") return NextResponse.json({ error: "Já existe um registro com estes dados (ex.: e-mail já cadastrado)." }, { status: 409 });
       if (pgCode === "23503") return NextResponse.json({ error: "Registro relacionado não encontrado." }, { status: 422 });
       console.error("[api]", err);
       return NextResponse.json({ error: "Erro interno. Tente novamente." }, { status: 500 });

@@ -9,6 +9,16 @@ const optText = (max = 500) =>
     .nullable()
     .transform((v) => (v ? v : null));
 
+/** Like optText, but a missing field stays undefined (for partial updates). */
+const patchText = (max = 500) =>
+  z
+    .string()
+    .trim()
+    .max(max, `Máximo de ${max} caracteres.`)
+    .nullable()
+    .optional()
+    .transform((v) => (v === undefined ? undefined : v ? v : null));
+
 const optUuid = z
   .string()
   .uuid()
@@ -148,7 +158,7 @@ export const UserCreate = z.object({
 
 export const UserUpdate = z.object({
   name: z.string().trim().min(2).max(120).optional(),
-  title: optText(120),
+  title: patchText(120),
   roleId: z.string().uuid().optional(),
   active: z.boolean().optional(),
   joinedAt: optDate,
@@ -183,4 +193,11 @@ export const RoleInput = z.object({
 export const GoalsInput = z.object({
   monthlyDeliveries: z.coerce.number().int().min(0).max(10000),
   monthlyClients: z.coerce.number().int().min(0).max(10000),
+});
+
+export const CatalogPatch = z.object({
+  categoryId: z.string().uuid().optional(),
+  name: z.string().trim().min(2, "Informe o nome.").max(120).optional(),
+  description: patchText(500),
+  active: z.boolean().optional(),
 });
