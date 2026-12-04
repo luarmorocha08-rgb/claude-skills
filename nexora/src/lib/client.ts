@@ -4,6 +4,7 @@ export class ApiError extends Error {
   constructor(
     message: string,
     public status: number,
+    public issues?: { path: string; message: string }[],
   ) {
     super(message);
   }
@@ -19,7 +20,8 @@ export async function api<T = unknown>(url: string, init: { method?: string; bod
   const data = await res.json().catch(() => ({}));
   if (!res.ok) {
     if (res.status === 401 && typeof window !== "undefined") window.location.href = "/login";
-    throw new ApiError((data as { error?: string }).error ?? "Algo deu errado.", res.status);
+    const d = data as { error?: string; issues?: { path: string; message: string }[] };
+    throw new ApiError(d.error ?? "Algo deu errado.", res.status, d.issues);
   }
   return data as T;
 }
