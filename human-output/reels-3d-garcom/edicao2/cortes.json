@@ -1,0 +1,694 @@
+{
+ "cortes": [
+  {
+   "clipe": 1,
+   "a": 0.0,
+   "b": 2.195,
+   "fala": 0,
+   "ini": 0,
+   "fim": 2.195,
+   "n": 0
+  },
+  {
+   "clipe": 1,
+   "a": 2.52,
+   "b": 3.98,
+   "fala": 0,
+   "ini": 2.195,
+   "fim": 3.655,
+   "n": 1
+  },
+  {
+   "clipe": 1,
+   "a": 4.426,
+   "b": 5.98,
+   "fala": 1,
+   "ini": 3.655,
+   "fim": 5.209,
+   "n": 2
+  },
+  {
+   "clipe": 1,
+   "a": 6.0,
+   "b": 7.906,
+   "fala": 2,
+   "ini": 5.209,
+   "fim": 7.115,
+   "n": 3
+  },
+  {
+   "clipe": 1,
+   "a": 8.256,
+   "b": 10.14,
+   "fala": 2,
+   "ini": 7.115,
+   "fim": 8.999,
+   "n": 4
+  },
+  {
+   "clipe": 2,
+   "a": 0.0,
+   "b": 2.331,
+   "fala": 3,
+   "ini": 8.999,
+   "fim": 11.33,
+   "n": 5
+  },
+  {
+   "clipe": 2,
+   "a": 2.529,
+   "b": 4.097,
+   "fala": 3,
+   "ini": 11.33,
+   "fim": 12.898,
+   "n": 6
+  },
+  {
+   "clipe": 2,
+   "a": 4.513,
+   "b": 6.14,
+   "fala": 3,
+   "ini": 12.898,
+   "fim": 14.525,
+   "n": 7
+  },
+  {
+   "clipe": 2,
+   "a": 6.14,
+   "b": 8.2,
+   "fala": 3,
+   "ini": 14.525,
+   "fim": 16.585,
+   "n": 8
+  },
+  {
+   "clipe": 2,
+   "a": 8.639,
+   "b": 10.12,
+   "fala": 4,
+   "ini": 16.585,
+   "fim": 18.066,
+   "n": 9
+  },
+  {
+   "clipe": 2,
+   "a": 10.12,
+   "b": 11.698,
+   "fala": 4,
+   "ini": 18.066,
+   "fim": 19.644,
+   "n": 10
+  },
+  {
+   "clipe": 2,
+   "a": 11.945,
+   "b": 12.8,
+   "fala": 4,
+   "ini": 19.644,
+   "fim": 20.499,
+   "n": 11
+  },
+  {
+   "clipe": 2,
+   "a": 13.2,
+   "b": 15.4,
+   "fala": 5,
+   "ini": 20.499,
+   "fim": 22.699,
+   "n": 12
+  },
+  {
+   "clipe": 2,
+   "a": 15.4,
+   "b": 17.75,
+   "fala": 5,
+   "ini": 22.699,
+   "fim": 25.049,
+   "n": 13
+  },
+  {
+   "clipe": 3,
+   "a": 0.36,
+   "b": 2.6,
+   "fala": 6,
+   "ini": 25.049,
+   "fim": 27.289,
+   "n": 14
+  },
+  {
+   "clipe": 3,
+   "a": 2.6,
+   "b": 4.651,
+   "fala": 6,
+   "ini": 27.289,
+   "fim": 29.34,
+   "n": 15
+  },
+  {
+   "clipe": 3,
+   "a": 5.01,
+   "b": 6.55,
+   "fala": 6,
+   "ini": 29.34,
+   "fim": 30.88,
+   "n": 16
+  },
+  {
+   "clipe": 3,
+   "a": 7.036,
+   "b": 8.68,
+   "fala": 7,
+   "ini": 30.88,
+   "fim": 32.524,
+   "n": 17
+  },
+  {
+   "clipe": 3,
+   "a": 8.68,
+   "b": 10.207,
+   "fala": 7,
+   "ini": 32.524,
+   "fim": 34.051,
+   "n": 18
+  },
+  {
+   "clipe": 3,
+   "a": 10.433,
+   "b": 11.65,
+   "fala": 7,
+   "ini": 34.051,
+   "fim": 35.268,
+   "n": 19
+  },
+  {
+   "clipe": 3,
+   "a": 12.236,
+   "b": 14.686,
+   "fala": 8,
+   "ini": 35.268,
+   "fim": 37.718,
+   "n": 20
+  },
+  {
+   "clipe": 3,
+   "a": 15.007,
+   "b": 17.12,
+   "fala": 8,
+   "ini": 37.718,
+   "fim": 39.831,
+   "n": 21
+  },
+  {
+   "clipe": 3,
+   "a": 17.12,
+   "b": 18.913,
+   "fala": 8,
+   "ini": 39.831,
+   "fim": 41.624,
+   "n": 22
+  },
+  {
+   "clipe": 4,
+   "a": 0.304,
+   "b": 2.132,
+   "fala": 9,
+   "ini": 41.624,
+   "fim": 43.452,
+   "n": 23
+  },
+  {
+   "clipe": 4,
+   "a": 2.33,
+   "b": 3.84,
+   "fala": 9,
+   "ini": 43.452,
+   "fim": 44.962,
+   "n": 24
+  },
+  {
+   "clipe": 4,
+   "a": 3.84,
+   "b": 5.3,
+   "fala": 9,
+   "ini": 44.962,
+   "fim": 46.422,
+   "n": 25
+  },
+  {
+   "clipe": 4,
+   "a": 5.983,
+   "b": 7.474,
+   "fala": 10,
+   "ini": 46.422,
+   "fim": 47.913,
+   "n": 26
+  },
+  {
+   "clipe": 4,
+   "a": 7.726,
+   "b": 9.199,
+   "fala": 10,
+   "ini": 47.913,
+   "fim": 49.386,
+   "n": 27
+  },
+  {
+   "clipe": 4,
+   "a": 9.366,
+   "b": 10.84,
+   "fala": 10,
+   "ini": 49.386,
+   "fim": 50.86,
+   "n": 28
+  },
+  {
+   "clipe": 4,
+   "a": 10.84,
+   "b": 12.318,
+   "fala": 10,
+   "ini": 50.86,
+   "fim": 52.338,
+   "n": 29
+  },
+  {
+   "clipe": 4,
+   "a": 12.564,
+   "b": 14.25,
+   "fala": 10,
+   "ini": 52.338,
+   "fim": 54.024,
+   "n": 30
+  }
+ ],
+ "blocos": [
+  {
+   "txt": "ESSE CLIENTE",
+   "ini": 0.0,
+   "fala": 0,
+   "fim": 0.72
+  },
+  {
+   "txt": "NUNCA MAIS VOLTA",
+   "ini": 0.72,
+   "fala": 0,
+   "fim": 1.36
+  },
+  {
+   "txt": "NO SEU RESTAURANTE",
+   "ini": 1.36,
+   "fala": 0,
+   "fim": 2.195
+  },
+  {
+   "txt": "E A CULPA",
+   "ini": 2.195,
+   "fala": 0,
+   "fim": 2.6149999999999998
+  },
+  {
+   "txt": "NÃO FOI DA COMIDA",
+   "ini": 2.6149999999999998,
+   "fala": 0,
+   "fim": 3.655
+  },
+  {
+   "txt": "FOI A MÃO LEVANTADA",
+   "ini": 3.655,
+   "fala": 1,
+   "fim": 4.449
+  },
+  {
+   "txt": "ESPERANDO O GARÇOM",
+   "ini": 4.449,
+   "fala": 1,
+   "fim": 5.209
+  },
+  {
+   "txt": "E QUANDO ELE VEIO",
+   "ini": 5.248999999999999,
+   "fala": 2,
+   "fim": 6.149000000000001
+  },
+  {
+   "txt": "ANOTOU ERRADO",
+   "ini": 6.149000000000001,
+   "fala": 2,
+   "fim": 7.115
+  },
+  {
+   "txt": "PEDIDO SEM CEBOLA",
+   "ini": 7.115,
+   "fala": 2,
+   "fim": 8.039000000000001
+  },
+  {
+   "txt": "VEIO COM CEBOLA",
+   "ini": 8.039000000000001,
+   "fala": 2,
+   "fim": 8.999
+  },
+  {
+   "txt": "AGORA VAMOS",
+   "ini": 8.999,
+   "fala": 3,
+   "fim": 9.599
+  },
+  {
+   "txt": "VOLTAR NO TEMPO",
+   "ini": 9.599,
+   "fala": 3,
+   "fim": 10.279
+  },
+  {
+   "txt": "E OLHA",
+   "ini": 10.279,
+   "fala": 3,
+   "fim": 10.659
+  },
+  {
+   "txt": "A MESMA NOITE",
+   "ini": 10.659,
+   "fala": 3,
+   "fim": 11.299
+  },
+  {
+   "txt": "COM O CARDÁPIO VIRTUAL",
+   "ini": 11.299,
+   "fala": 3,
+   "fim": 12.898
+  },
+  {
+   "txt": "FICA ATÉ O FINAL",
+   "ini": 12.898,
+   "fala": 3,
+   "fim": 13.825000000000001
+  },
+  {
+   "txt": "QUE O ÚLTIMO BOTÃO",
+   "ini": 13.825000000000001,
+   "fala": 3,
+   "fim": 15.085
+  },
+  {
+   "txt": "É O QUE",
+   "ini": 15.085,
+   "fala": 3,
+   "fim": 15.485
+  },
+  {
+   "txt": "O CLIENTE MAIS AMA",
+   "ini": 15.485,
+   "fala": 3,
+   "fim": 16.585
+  },
+  {
+   "txt": "O CLIENTE ESCANEIA",
+   "ini": 16.586000000000002,
+   "fala": 4,
+   "fim": 17.266000000000002
+  },
+  {
+   "txt": "O QR CODE",
+   "ini": 17.266000000000002,
+   "fala": 4,
+   "fim": 17.646
+  },
+  {
+   "txt": "DA MESA",
+   "ini": 17.646,
+   "fala": 4,
+   "fim": 18.086
+  },
+  {
+   "txt": "E PEDE NA HORA",
+   "ini": 18.086,
+   "fala": 4,
+   "fim": 19.226
+  },
+  {
+   "txt": "PELO CELULAR",
+   "ini": 19.226,
+   "fala": 4,
+   "fim": 19.644
+  },
+  {
+   "txt": "SEM ESPERAR NINGUÉM",
+   "ini": 19.644,
+   "fala": 4,
+   "fim": 20.499
+  },
+  {
+   "txt": "E ANTES DE CONFIRMAR",
+   "ini": 20.538999999999998,
+   "fala": 5,
+   "fim": 21.739
+  },
+  {
+   "txt": "ELE VÊ O",
+   "ini": 21.739,
+   "fala": 5,
+   "fim": 22.019000000000002
+  },
+  {
+   "txt": "PEDIDO INTEIRO",
+   "ini": 22.019000000000002,
+   "fala": 5,
+   "fim": 22.538999999999998
+  },
+  {
+   "txt": "EM 3D NA MESA",
+   "ini": 22.538999999999998,
+   "fala": 5,
+   "fim": 24.019
+  },
+  {
+   "txt": "NO TAMANHO REAL",
+   "ini": 24.019,
+   "fala": 5,
+   "fim": 25.049
+  },
+  {
+   "txt": "A COMANDA CAI DIRETO",
+   "ini": 25.049,
+   "fala": 6,
+   "fim": 26.249
+  },
+  {
+   "txt": "NO PAINEL DA COZINHA",
+   "ini": 26.249,
+   "fala": 6,
+   "fim": 27.309
+  },
+  {
+   "txt": "COM MESA ITENS",
+   "ini": 27.309,
+   "fala": 6,
+   "fim": 28.448999999999998
+  },
+  {
+   "txt": "E OBSERVAÇÕES",
+   "ini": 28.448999999999998,
+   "fala": 6,
+   "fim": 29.370000000000005
+  },
+  {
+   "txt": "DO JEITINHO",
+   "ini": 29.370000000000005,
+   "fala": 6,
+   "fim": 29.65
+  },
+  {
+   "txt": "QUE O CLIENTE PEDIU",
+   "ini": 29.65,
+   "fala": 6,
+   "fim": 30.88
+  },
+  {
+   "txt": "E O CLIENTE",
+   "ini": 30.903999999999996,
+   "fala": 7,
+   "fim": 31.483999999999995
+  },
+  {
+   "txt": "AINDA ACOMPANHA",
+   "ini": 31.483999999999995,
+   "fala": 7,
+   "fim": 32.104
+  },
+  {
+   "txt": "TUDO PELO CELULAR",
+   "ini": 32.104,
+   "fala": 7,
+   "fim": 33.324000000000005
+  },
+  {
+   "txt": "EM PREPARO",
+   "ini": 33.324000000000005,
+   "fala": 7,
+   "fim": 34.051
+  },
+  {
+   "txt": "PRONTO",
+   "ini": 34.051,
+   "fala": 7,
+   "fim": 34.338
+  },
+  {
+   "txt": "E CHEGANDO",
+   "ini": 34.338,
+   "fala": 7,
+   "fim": 35.268
+  },
+  {
+   "txt": "NA HORA",
+   "ini": 35.268,
+   "fala": 8,
+   "fim": 35.492000000000004
+  },
+  {
+   "txt": "DE IR EMBORA",
+   "ini": 35.492000000000004,
+   "fala": 8,
+   "fim": 36.092
+  },
+  {
+   "txt": "É SÓ O",
+   "ini": 36.092,
+   "fala": 8,
+   "fim": 36.331999999999994
+  },
+  {
+   "txt": "CLIENTE TOCAR",
+   "ini": 36.331999999999994,
+   "fala": 8,
+   "fim": 36.772000000000006
+  },
+  {
+   "txt": "EM PEDIR A CONTA",
+   "ini": 36.772000000000006,
+   "fala": 8,
+   "fim": 37.751000000000005
+  },
+  {
+   "txt": "A COMANDA APARECE",
+   "ini": 37.751000000000005,
+   "fala": 8,
+   "fim": 38.431000000000004
+  },
+  {
+   "txt": "NO PAINEL",
+   "ini": 38.431000000000004,
+   "fala": 8,
+   "fim": 39.13100000000001
+  },
+  {
+   "txt": "PRONTA PARA FECHAR",
+   "ini": 39.13100000000001,
+   "fala": 8,
+   "fim": 39.851
+  },
+  {
+   "txt": "E O GARÇOM",
+   "ini": 39.851,
+   "fala": 8,
+   "fim": 40.510999999999996
+  },
+  {
+   "txt": "JÁ CHEGA",
+   "ini": 40.510999999999996,
+   "fala": 8,
+   "fim": 40.851
+  },
+  {
+   "txt": "COM A MAQUININHA",
+   "ini": 40.851,
+   "fala": 8,
+   "fim": 41.624
+  },
+  {
+   "txt": "MENOS ESPERA",
+   "ini": 41.624,
+   "fala": 9,
+   "fim": 42.56
+  },
+  {
+   "txt": "PEDIDO SEM ERRO",
+   "ini": 42.56,
+   "fala": 9,
+   "fim": 43.482
+  },
+  {
+   "txt": "COZINHA ORGANIZADA",
+   "ini": 43.482,
+   "fala": 9,
+   "fim": 44.562
+  },
+  {
+   "txt": "E MESA GIRANDO",
+   "ini": 44.562,
+   "fala": 9,
+   "fim": 45.702
+  },
+  {
+   "txt": "MAIS RÁPIDO",
+   "ini": 45.702,
+   "fala": 9,
+   "fim": 46.422
+  },
+  {
+   "txt": "ESSE CLIENTE VOLTA",
+   "ini": 46.422,
+   "fala": 10,
+   "fim": 47.913
+  },
+  {
+   "txt": "QUER O MESMO",
+   "ini": 47.913,
+   "fala": 10,
+   "fim": 48.167
+  },
+  {
+   "txt": "NO SEU RESTAURANTE",
+   "ini": 48.167,
+   "fala": 10,
+   "fim": 48.787
+  },
+  {
+   "txt": "COMENTA 3D",
+   "ini": 48.787,
+   "fala": 10,
+   "fim": 49.74
+  },
+  {
+   "txt": "AQUI EMBAIXO",
+   "ini": 49.74,
+   "fala": 10,
+   "fim": 50.580000000000005
+  },
+  {
+   "txt": "QUE EU TE MANDO",
+   "ini": 50.580000000000005,
+   "fala": 10,
+   "fim": 51.379999999999995
+  },
+  {
+   "txt": "UMA DEMONSTRAÇÃO",
+   "ini": 51.379999999999995,
+   "fala": 10,
+   "fim": 52.22
+  },
+  {
+   "txt": "DO CARDÁPIO",
+   "ini": 52.22,
+   "fala": 10,
+   "fim": 53.13400000000001
+  },
+  {
+   "txt": "DO SEU RESTAURANTE",
+   "ini": 53.13400000000001,
+   "fala": 10,
+   "fim": 54.024
+  }
+ ],
+ "cta": 49.42
+}

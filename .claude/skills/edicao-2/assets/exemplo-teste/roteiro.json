@@ -1,0 +1,33 @@
+{
+  "titulo": "TESTE (I03 do Instagram OS): o defeito que eu achei no painel antes de entregar (25/11/2026)",
+  "voz": { "voice": "pt-BR-AntonioNeural", "rate": "+26%", "pitch": "+2Hz" },
+  "pausa": 0.12,
+  "respiro": 30,
+  "chaves": ["escondido", "fechado", "abertos", "certo", "quebrou", "linha", "dono", "cadeira", "celular", "navegador", "negócio", "TESTE", "checklist"],
+  "frases": [
+    [["a1", "Fui gravar o painel da barbearia pro vídeo,"], ["a2", "e apareceu na tela tudo o que devia estar escondido."]],
+    [["b1", "O caixa fechado no meio do dia,"], ["b2", "e os formulários de gasto e retirada, todos abertos."]],
+    [["c1", "No lugar onde eu testava, tava tudo certo."], ["c2", "Fora dele, quebrou."]],
+    [["d1", "A correção foi uma linha de código."]],
+    [["e1", "Mas se eu não acho,"], ["e2", "quem ia achar era o dono, com cliente na cadeira."]],
+    [["g1", "Agora, antes de entregar, eu abro no celular,"], ["g2", "em outro navegador e fora do lugar de teste."]],
+    [["h1", "Vai contratar um sistema pro seu negócio?"]],
+    [["h2", "Comenta TESTE"], ["h3", "que eu te mando o checklist pra conferir antes de pagar."]]
+  ],
+  "cenas": [
+    { "id": "A", "segs": ["a1"], "mundo": "papel", "faixa": "cheia" },
+    { "id": "B", "segs": ["a2"], "mundo": "papel", "faixa": "cheia" },
+    { "id": "C", "segs": ["b1"], "mundo": "papel", "faixa": "cheia" },
+    { "id": "D", "segs": ["b2"], "mundo": "papel", "faixa": "cheia" },
+    { "id": "E", "segs": ["c1"], "mundo": "papel", "faixa": "cheia" },
+    { "id": "F", "segs": ["c2"], "mundo": "papel", "faixa": "cheia" },
+    { "id": "G", "segs": ["d1"], "mundo": "papel", "faixa": "cheia" },
+    { "id": "H", "segs": ["e1"], "mundo": "papel", "faixa": "cheia" },
+    { "id": "I", "segs": ["e2"], "mundo": "papel", "faixa": "cheia" },
+    { "id": "J", "segs": ["g1"], "mundo": "papel", "faixa": "cheia" },
+    { "id": "K", "segs": ["g2"], "mundo": "papel", "faixa": "cheia" },
+    { "id": "L", "segs": ["h1"], "mundo": "papel", "faixa": "cheia" },
+    { "id": "M", "segs": ["h2"], "mundo": "papel", "faixa": "cheia" },
+    { "id": "N", "segs": ["h3"], "mundo": "papel", "faixa": "cheia" }
+  ]
+}

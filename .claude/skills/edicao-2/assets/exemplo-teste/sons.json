@@ -1,0 +1,16 @@
+{
+  "A": [["@0", 0, "whoosh"], ["gravar", -2, "tique"]],
+  "B": [["apareceu", -2, "whoosh_grande"], ["apareceu", 0, "pop_grave"], ["escondido", -2, "pop"]],
+  "C": [["@0", 0, "whoosh"], ["fechado", -3, "pop_grave"], ["meio", -3, "ding"]],
+  "D": [["gasto", -3, "pop"], ["retirada", -6, "whoosh"], ["retirada", 3, "pop"], ["abertos", -2, "carimbo"]],
+  "E": [["@0", 0, "whoosh"], ["certo", -3, "ding"]],
+  "F": [["@0", 0, "whoosh"], ["quebrou", -3, "pop_grave"]],
+  "G": [["@3", 0, "tecla"], ["@7", 0, "tecla"], ["@11", 0, "tecla"], ["@15", 0, "tecla"], ["linha", -2, "pop"], ["código", -2, "whoosh"], ["código", 8, "ding_agudo"]],
+  "H": [["@0", 0, "whoosh"], ["acho", -2, "tique"]],
+  "I": [["@0", 0, "whoosh"], ["dono", -3, "pop_grave"], ["cadeira", -2, "pop"]],
+  "J": [["@0", 0, "whoosh_grande"], ["celular", -2, "ding"]],
+  "K": [["navegador", -2, "ding"], ["fora", -2, "ding_agudo"]],
+  "L": [["@0", 0, "whoosh"], ["@2", 0, "pop"], ["@8", 0, "pop"], ["@14", 0, "pop"], ["negócio", -2, "ding_agudo"]],
+  "M": [["@0", 0, "whoosh"], ["TESTE", -4, "tecla"], ["TESTE", 0, "tecla"], ["TESTE", 4, "tecla"]],
+  "N": [["@0", 0, "whoosh"], ["checklist", -4, "whoosh"], ["pagar", -3, "pop_grave"], ["fim", -10, "ding"]]
+}

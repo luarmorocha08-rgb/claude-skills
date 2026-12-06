@@ -1,0 +1,21 @@
+{
+  "A": [["@2", 0, "whoosh_grande"], ["@13", 0, "pop_grave"], ["@13", 0, "carimbo"], ["maior", 0, "tique"], ["maior", 4, "tique"], ["maior", 8, "tique"], ["atualizacao", 2, "tique"], ["atualizacao", 7, "tique"], ["atualizacao", 12, "tique"], ["historia", 4, "ding"], ["historia", 6, "ding_agudo"]],
+  "B": [["ninguem", -2, "pop"], ["ninguem", 1, "pop"], ["ninguem", 3, "pop"], ["ninguem", 6, "pop"], ["ninguem", 8, "pop"], ["ninguem", 11, "pop"], ["ninguem", 13, "pop"]],
+  "C": [["chama", 0, "whoosh"], ["chama", 7, "pop_grave"], ["mods", -2, "pop"], ["mods", 0, "ding_agudo"]],
+  "D": [["tres", -3, "pop"], ["melhores", -3, "pop"], ["melhores", 2, "ding_agudo"], ["formas", -3, "pop"], ["usar", -4, "whoosh"], ["usar", 5, "carimbo"], ["usar", 7, "ding"]],
+  "E": [["@1", 0, "pop_grave"], ["sessoes", -3, "whoosh"], ["sessoes", 1, "pop"]],
+  "F": [["@4", 0, "pop"], ["@5", 0, "ding_agudo"], ["@8", 0, "whoosh"], ["fim", -3, "pop"]],
+  "G": [["porque", 0, "tecla"], ["porque", 3, "tecla"], ["agora", 0, "tecla"], ["agora", 3, "tecla"], ["um", 0, "tecla"], ["chat", 0, "tecla"], ["chat", 3, "tecla"], ["do", 0, "tecla"], ["claude", 0, "tecla"], ["claude", 3, "tecla"], ["fala", -2, "pop"], ["fala", -1, "whoosh"], ["outro", -1, "pop"], ["outro", 0, "ding"], ["fim", -16, "pop"]],
+  "H": [["@2", 0, "tique"], ["@4", 0, "pop_grave"], ["@7", 0, "tique"], ["@12", 0, "tique"], ["@12", 0, "pop_grave"], ["@17", 0, "tique"], ["@20", 0, "pop_grave"], ["@22", 0, "tique"], ["@27", 0, "tique"]],
+  "I": [["@1", 0, "tecla"], ["@3", 0, "tecla"], ["@5", 0, "tecla"], ["@7", 0, "tecla"], ["@9", 0, "tecla"], ["@11", 0, "tecla"], ["@13", 0, "tecla"], ["@15", 0, "tecla"], ["@17", 0, "tecla"], ["@19", 0, "tecla"], ["fim", -13, "whoosh_grande"], ["fim", -11, "ding"]],
+  "J": [["sessao", -5, "risco"], ["sessao", -1, "tique"], ["sessao", 3, "tique"], ["sessao", 7, "tique"], ["sessao", 11, "tique"], ["sessao", 15, "tique"], ["funciona", -2, "pop"], ["funciona", 0, "ding_agudo"], ["gerente", -2, "pop"], ["gerente", 2, "pop"], ["gerente", 5, "ding"]],
+  "K": [["@1", 0, "whoosh"], ["@10", 0, "carimbo"], ["@11", 0, "ding_agudo"], ["otimizar", -2, "whoosh"], ["otimizar", 2, "tique"], ["otimizar", 6, "tique"], ["otimizar", 10, "tique"]],
+  "L": [["@3", 0, "whoosh"], ["@13", 0, "pop"], ["@19", 0, "ding_agudo"], ["@25", 0, "pop"], ["@31", 0, "pop"], ["@37", 0, "ding_agudo"], ["@43", 0, "pop"], ["@49", 0, "pop"]],
+  "M": [["@0", 0, "tecla"], ["@2", 0, "tecla"], ["@4", 0, "tecla"], ["@6", 0, "tecla"], ["@8", 0, "tecla"], ["@10", 0, "tecla"], ["@12", 0, "tecla"], ["@14", 0, "tecla"], ["@16", 0, "tecla"], ["@18", 0, "tecla"]],
+  "N": [["@4", 0, "tique"], ["@8", 0, "tique"], ["@12", 0, "tique"], ["escolhe", 2, "pop"], ["escolhe", 3, "ding_agudo"], ["mais", -3, "whoosh"], ["conta", 0, "risco"], ["conta", 2, "carimbo"], ["conta", 4, "ding"]],
+  "O": [["@0", 0, "tique"], ["@5", 0, "tique"], ["@10", 0, "tique"], ["@15", 0, "tique"], ["@20", 0, "tique"], ["@25", 0, "tique"], ["tarefa", -3, "whoosh"], ["tarefa", -2, "pop"], ["tarefa", 4, "pop"], ["tarefa", 10, "pop"], ["tarefa", 15, "carimbo"], ["tarefa", 16, "ding"]],
+  "P": [["@1", 0, "pop_grave"], ["personalizar", -2, "whoosh"], ["personalizar", 1, "risco"], ["personalizar", 7, "risco"], ["cara", 2, "risco"], ["cara", 6, "ding"]],
+  "Q": [["@0", 0, "tecla"], ["@3", 0, "tecla"], ["@6", 0, "tecla"], ["@9", 0, "tecla"], ["@12", 0, "tecla"], ["@15", 0, "tecla"], ["embutido", -2, "whoosh_grande"], ["embutido", 0, "pop"], ["tarefas", 2, "tique"], ["tarefas", 3, "ding_agudo"], ["mensagens", -2, "tique"], ["mensagens", -1, "pop"], ["responder", 2, "tique"], ["responder", 3, "pop"], ["quiser", -4, "tique"], ["quiser", -2, "ding"]],
+  "R": [["mods", -12, "pop"], ["mods", -7, "pop"], ["mods", -2, "pop"], ["mods", 3, "pop"], ["mais", -4, "pop"], ["mais", 0, "pop"], ["mais", 3, "ding"]],
+  "S": [["segue", 0, "tique"], ["segue", 2, "pop"], ["segue", 3, "ding_agudo"], ["comenta", -2, "tique"], ["mod", -1, "tecla"], ["mod", 1, "tecla"], ["mod", 3, "tecla"], ["mod", 6, "ding"], ["mando", 0, "whoosh"], ["mando", 2, "ding_agudo"]]
+}

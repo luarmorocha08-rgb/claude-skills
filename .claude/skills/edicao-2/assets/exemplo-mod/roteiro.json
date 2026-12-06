@@ -1,0 +1,38 @@
+{
+  "voz": { "voice": "pt-BR-AntonioNeural", "rate": "+26%", "pitch": "+2Hz" },
+  "pausa": 0.12,
+  "respiro": 30,
+  "frases": [
+    [["a1", "O Claude acabou de ganhar"], ["a2", "a maior atualização da história,"], ["a3", "e quase ninguém sabe usar ainda."]],
+    [["b1", "Se chama mods."], ["b2", "E essas são as três melhores formas de usar."]],
+    [["c1", "A primeira é fazer as suas sessões do Claude"], ["c2", "conversarem entre si,"], ["c3", "porque agora um chat do Claude fala com outro chat do Claude."]],
+    [["d1", "Um faz a prospecção,"], ["d2", "o outro faz a abordagem."]],
+    [["e1", "E dá pra ter mais uma sessão que funciona como gerente."]],
+    [["f1", "A segunda forma é otimizar o seu uso"], ["f2", "pra você nunca mais jogar dinheiro fora."]],
+    [["g1", "Dá pra criar um mod"], ["g2", "que sempre escolhe o modelo mais em conta,"], ["g3", "pra você não gastar crédito em tarefa simples."]],
+    [["h1", "E a terceira é personalizar a cara do Claude."]],
+    [["i1", "Dá pra ter um painel embutido com lista de tarefas, mensagens pra responder ou o que quiser."]],
+    [["j1", "Então, se você quer esses mods e mais,"], ["j2", "me segue e comenta mod que eu te mando."]]
+  ],
+  "cenas": [
+    { "id": "A", "segs": ["a1", "a2"], "mundo": "papel", "faixa": "cartao" },
+    { "id": "B", "segs": ["a3"], "mundo": "papel", "faixa": "cartao" },
+    { "id": "C", "segs": ["b1"], "mundo": "papel", "faixa": "cartao" },
+    { "id": "D", "segs": ["b2"], "mundo": "papel", "faixa": "cartao" },
+    { "id": "E", "segs": ["c1"], "mundo": "papel", "faixa": "cartao" },
+    { "id": "F", "segs": ["c2"], "mundo": "papel", "faixa": "cartao" },
+    { "id": "G", "segs": ["c3"], "mundo": "papel", "faixa": "cheia" },
+    { "id": "H", "segs": ["d1"], "mundo": "papel", "faixa": "cartao" },
+    { "id": "I", "segs": ["d2"], "mundo": "papel", "faixa": "cartao" },
+    { "id": "J", "segs": ["e1"], "mundo": "papel", "faixa": "cheia" },
+    { "id": "K", "segs": ["f1"], "mundo": "papel", "faixa": "cartao" },
+    { "id": "L", "segs": ["f2"], "mundo": "papel", "faixa": "cartao" },
+    { "id": "M", "segs": ["g1"], "mundo": "papel", "faixa": "cartao" },
+    { "id": "N", "segs": ["g2"], "mundo": "papel", "faixa": "cartao" },
+    { "id": "O", "segs": ["g3"], "mundo": "papel", "faixa": "cartao" },
+    { "id": "P", "segs": ["h1"], "mundo": "papel", "faixa": "cartao" },
+    { "id": "Q", "segs": ["i1"], "mundo": "papel", "faixa": "cheia" },
+    { "id": "R", "segs": ["j1"], "mundo": "papel", "faixa": "cartao" },
+    { "id": "S", "segs": ["j2"], "mundo": "papel", "faixa": "cartao" }
+  ]
+}

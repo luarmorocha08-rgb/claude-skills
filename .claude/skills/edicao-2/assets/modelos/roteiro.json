@@ -1,0 +1,15 @@
+{
+  "voz": { "voice": "pt-BR-AntonioNeural", "rate": "+26%", "pitch": "+2Hz" },
+  "pausa": 0.12,
+  "respiro": 30,
+  "frases": [
+    [["a1", "O gancho, primeira parte,"], ["a2", "e a segunda parte do gancho."]],
+    [["b1", "A frase seguinte, numa cena só."]],
+    [["c1", "Se você quer isso, me segue e comenta PALAVRA que eu te mando."]]
+  ],
+  "cenas": [
+    { "id": "A", "segs": ["a1", "a2"], "mundo": "papel", "faixa": "cartao" },
+    { "id": "B", "segs": ["b1"], "mundo": "papel", "faixa": "cheia" },
+    { "id": "C", "segs": ["c1"], "mundo": "papel", "faixa": "cartao" }
+  ]
+}
