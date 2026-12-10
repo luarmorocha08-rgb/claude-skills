@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; -webkit-tap-highlight-color: transparent; }
+  body { @apply bg-white font-sans text-graphite antialiased; text-rendering: optimizeLegibility; }
+  h1, h2, h3, h4 { @apply font-display text-navy; }
+  ::selection { background: #F28C00; color: #fff; }
+  :focus-visible { outline: 2px solid #F28C00; outline-offset: 3px; border-radius: 6px; }
+  [id] { scroll-margin-top: 96px; }
+}
+
+@layer components {
+  .container-x { @apply mx-auto w-full max-w-7xl px-5 sm:px-8; }
+  .eyebrow { @apply inline-flex items-center gap-3 font-display text-[11px] font-semibold uppercase tracking-brand text-brand; }
+  .eyebrow::before { content: ""; @apply h-px w-8 bg-brand; }
+  .h-section { @apply font-display text-3xl font-bold uppercase leading-[1.08] tracking-tight sm:text-4xl lg:text-5xl; }
+  .lead { @apply text-base leading-relaxed text-graphite/75 sm:text-lg; }
+
+  .btn { @apply relative inline-flex whitespace-nowrap min-h-[48px] items-center justify-center gap-2 overflow-hidden rounded-full px-6 font-display text-[13px] font-bold uppercase tracking-[0.12em] transition-all duration-300 will-change-transform active:scale-[.97]; }
+  .btn-primary { @apply btn bg-brand text-white shadow-glow hover:-translate-y-0.5 hover:bg-brand-light; }
+  .btn-ghost { @apply btn border border-white/25 text-white backdrop-blur hover:border-brand hover:bg-white/5; }
+  .btn-outline { @apply btn border border-navy/15 text-navy hover:-translate-y-0.5 hover:border-brand hover:text-brand; }
+  .btn-whats { @apply btn bg-whatsapp text-white hover:-translate-y-0.5 hover:brightness-105; }
+  .btn-primary::after { content: ""; @apply absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-white/30 to-transparent transition-transform duration-700; }
+  .btn-primary:hover::after { @apply translate-x-full; }
+
+  .chip { @apply inline-flex min-h-[40px] items-center gap-2 rounded-full border px-4 text-sm font-medium transition-all duration-300; }
+  .chip-off { @apply chip border-navy/10 bg-white text-graphite/80 hover:border-brand/50 hover:text-navy; }
+  .chip-on { @apply chip border-navy bg-navy text-white shadow-card; }
+
+  .field { @apply w-full rounded-xl border border-navy/10 bg-white px-4 py-3 text-[15px] text-navy outline-none transition placeholder:text-graphite/40 focus:border-brand focus:ring-4 focus:ring-brand/15; }
+  .label { @apply mb-1.5 block text-[13px] font-semibold text-navy; }
+
+  .glass { @apply border border-white/10 bg-white/[.06] backdrop-blur-xl; }
+  .grid-lines { background-image: linear-gradient(rgba(255,255,255,.045) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.045) 1px, transparent 1px); background-size: 64px 64px; }
+  .ribs { background-image: repeating-linear-gradient(90deg, rgba(7,27,59,.035) 0 2px, transparent 2px 14px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
+
+.leaflet-container { font-family: inherit; z-index: 0; }
+
+/* Abertura (preloader) */
+.ic-intro { animation: icIntroOut .8s cubic-bezier(.76,0,.24,1) 1.4s forwards; }
+.ic-intro-text { animation: icIntroText 1s ease .3s both; }
+@keyframes icIntroOut { to { clip-path: inset(0 0 100% 0); visibility: hidden; } }
+@keyframes icIntroText { from { opacity: 0; letter-spacing: .6em; } to { opacity: 1; letter-spacing: .38em; } }
