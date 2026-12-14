@@ -1,0 +1,204 @@
+/* _comum.css — o restaurante em 3D (salão, mesas, pessoas, prato, QR, maquete). Só tokens da marca. */
+
+/* ── salão em perspectiva ── */
+.r3-palco { position: absolute; inset: 0; perspective: 210cqw; perspective-origin: 50% 8%; --incl: 56deg; --bb: rotateX(-56deg); --bb-inv: rotateX(56deg); }
+.r3-piso {
+  position: absolute; left: 50%; top: 50%;
+  width: 84cqw; height: 110cqw;
+  transform: translate(-50%, -50%) rotateX(var(--incl));
+  transform-style: preserve-3d;
+}
+.r3-tabuas {
+  position: absolute; inset: -14%;
+  background:
+    repeating-linear-gradient(90deg, color-mix(in srgb, var(--fundo) 34%, transparent) 0 0.25cqw, transparent 0.25cqw 7cqw),
+    repeating-linear-gradient(0deg, transparent 0 21cqw, color-mix(in srgb, var(--fundo) 26%, transparent) 21cqw 21.3cqw),
+    linear-gradient(180deg, var(--madeira-clara), var(--madeira) 60%, var(--madeira));
+  -webkit-mask-image: radial-gradient(closest-side, #000 0%, #000 52%, rgb(0 0 0 / .55) 74%, rgb(0 0 0 / .18) 88%, transparent 100%);
+  mask-image: radial-gradient(closest-side, #000 0%, #000 52%, rgb(0 0 0 / .55) 74%, rgb(0 0 0 / .18) 88%, transparent 100%);
+  opacity: .78;
+}
+.r3-luz-piso {
+  position: absolute; inset: -10%;
+  background: radial-gradient(closest-side at 50% 30%,
+    color-mix(in srgb, var(--luz-3) 26%, transparent) 0%, color-mix(in srgb, var(--luz-3) 14%, transparent) 40%,
+    color-mix(in srgb, var(--luz-3) 4%, transparent) 72%, transparent 100%);
+  mix-blend-mode: screen;
+}
+.r3-balcao { position: absolute; left: 14%; right: 14%; top: 0%; height: 6%; transform-style: preserve-3d; }
+.r3-balcao::before { /* tampo do passe, erguido */
+  content: ''; position: absolute; inset: 0; border-radius: 1cqw;
+  background: linear-gradient(180deg, var(--madeira-clara), var(--madeira));
+  box-shadow: inset 0 0 0 0.2cqw color-mix(in srgb, var(--brilho) 12%, transparent);
+  transform: translateZ(3cqw);
+}
+.r3-balcao > i { /* a luz quente da cozinha atrás do passe */
+  position: absolute; left: -20%; right: -20%; top: -160%; height: 260%;
+  background: radial-gradient(closest-side, color-mix(in srgb, var(--destaque) 40%, transparent) 0%, color-mix(in srgb, var(--destaque) 16%, transparent) 45%, color-mix(in srgb, var(--destaque) 4%, transparent) 75%, transparent 100%);
+  transform: translateZ(3.2cqw);
+}
+.r3-caminhos { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; transform: translateZ(0.3cqw); }
+.r3-caminhos path { fill: none; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+.r3-fio { stroke: var(--destaque); stroke-width: 5px; }
+.r3-rastros { filter: blur(10px); opacity: .85; }
+.r3-rastro { stroke: var(--destaque); stroke-width: 26px; opacity: .55; }
+.r3-fio.fraco { stroke: color-mix(in srgb, var(--destaque) 45%, transparent); stroke-width: 3px; }
+.r3-rastro.fraco { opacity: .2; }
+
+/* ── mesa ── */
+.r3-mesa { position: absolute; width: 12.5cqw; aspect-ratio: 1; transform: translate(-50%, -50%); transform-style: preserve-3d; }
+.r3-mesa::before { /* sombra no chão */
+  content: ''; position: absolute; inset: -30%; border-radius: 50%;
+  background: radial-gradient(closest-side, color-mix(in srgb, var(--fundo) 80%, transparent) 0%, color-mix(in srgb, var(--fundo) 40%, transparent) 50%, transparent 100%);
+}
+.r3-tampo {
+  position: absolute; inset: 0; border-radius: 50%; transform: translateZ(2.6cqw); transform-style: preserve-3d;
+  background: radial-gradient(circle at 38% 32%, var(--madeira-clara) 0%, var(--madeira) 70%, color-mix(in srgb, var(--madeira) 70%, var(--fundo)) 100%);
+  box-shadow: inset 0 0 0 0.35cqw color-mix(in srgb, var(--brilho) 10%, transparent);
+}
+.r3-cadeira {
+  position: absolute; left: 50%; top: 50%; width: 5.6cqw; height: 4.6cqw; border-radius: 1.4cqw;
+  background: color-mix(in srgb, var(--madeira-clara) 80%, var(--fundo));
+  transform: translate(-50%, -50%) rotate(var(--a)) translateY(-9cqw) translateZ(1.4cqw);
+}
+.r3-pratinho {
+  position: absolute; left: 50%; top: 50%; width: 4cqw; aspect-ratio: 1; border-radius: 50%;
+  background: radial-gradient(circle, var(--molho) 0 18%, var(--massa) 20% 46%, var(--prato) 50% 100%);
+  transform: translate(-50%, -50%) rotate(var(--a)) translateY(-3.2cqw);
+}
+.r3-brilho-mesa {
+  position: absolute; inset: -80%; border-radius: 50%; opacity: 0; transform: translateZ(0.2cqw);
+  background: radial-gradient(closest-side, color-mix(in srgb, var(--destaque) 70%, transparent) 0%, color-mix(in srgb, var(--destaque) 36%, transparent) 30%, color-mix(in srgb, var(--destaque) 7%, transparent) 62%, transparent 100%);
+}
+.r3-mesa.acesa .r3-brilho-mesa { opacity: 1; }
+.r3-mesa.acesa .r3-tampo { box-shadow: inset 0 0 0 0.35cqw color-mix(in srgb, var(--destaque) 55%, transparent), 0 0 3cqw color-mix(in srgb, var(--destaque) 30%, transparent); }
+
+/* ── pessoa (billboard: sempre de frente para a câmera) ── */
+.r3-pessoa {
+  position: absolute; width: 7.6cqw; height: 19cqw;
+  transform-origin: 50% 100%;
+  transform: translate(-50%, -100%) var(--bb);
+  transform-style: preserve-3d;
+}
+.r3-pessoa .r3-sombra {
+  position: absolute; left: -40%; right: -40%; bottom: -40%; height: 80%; border-radius: 50%;
+  transform-origin: 50% 50%; transform: var(--bb-inv);
+  background: radial-gradient(closest-side, color-mix(in srgb, var(--fundo) 70%, transparent), transparent);
+}
+.r3-corpo {
+  position: absolute; left: 0; right: 0; bottom: 0; height: 64%;
+  border-radius: 46% 46% 14% 14% / 34% 34% 8% 8%;
+  background: linear-gradient(100deg, color-mix(in srgb, var(--roupa) 100%, #fff 14%), var(--roupa) 45%, color-mix(in srgb, var(--roupa) 70%, var(--fundo)) 100%);
+}
+.r3-cabeca {
+  position: absolute; left: 24%; width: 52%; top: 12%; aspect-ratio: 1; border-radius: 50%;
+  background: radial-gradient(circle at 36% 32%, color-mix(in srgb, var(--pele) 100%, #fff 18%), var(--pele) 55%, color-mix(in srgb, var(--pele) 70%, var(--fundo)) 100%);
+}
+.r3-c0 { --roupa: var(--roupa-1); } .r3-c1 { --roupa: var(--roupa-2); } .r3-c2 { --roupa: var(--roupa-3); } .r3-c3 { --roupa: var(--roupa-4); }
+.r3-garcom { --roupa: var(--uniforme); width: 8.4cqw; height: 20cqw; }
+.r3-garcom .r3-corpo { box-shadow: 0 0 0 0.3cqw color-mix(in srgb, var(--destaque) 70%, transparent), 0 0 2.4cqw color-mix(in srgb, var(--destaque) 45%, transparent); }
+.r3-garcom .r3-avental { position: absolute; left: 30%; right: 30%; bottom: 0; height: 52%; border-radius: 0.4cqw 0.4cqw 0.8cqw 0.8cqw; background: linear-gradient(180deg, var(--toalha), color-mix(in srgb, var(--toalha) 80%, var(--texto-suave))); }
+.r3-garcom .r3-bandeja {
+  position: absolute; right: -44%; top: 38%; width: 70%; height: 7%; border-radius: 50%;
+  background: linear-gradient(180deg, var(--brilho), color-mix(in srgb, var(--texto-suave) 80%, var(--fundo)));
+}
+.r3-garcom::after { /* a luz âmbar que acompanha o garçom */
+  content: ''; position: absolute; inset: -60% -120% -30%; z-index: -1;
+  background: radial-gradient(closest-side, color-mix(in srgb, var(--destaque) 30%, transparent), color-mix(in srgb, var(--destaque) 8%, transparent) 60%, transparent);
+}
+
+/* ── o prato herói (2.5D, vista de 3/4) ── */
+.r3-prato { position: absolute; width: 66cqw; aspect-ratio: 1 / 0.64; }
+.r3-prato-sombra {
+  position: absolute; left: 2%; right: 2%; top: 30%; bottom: -14%; border-radius: 50%;
+  background: radial-gradient(closest-side, color-mix(in srgb, var(--fundo) 75%, transparent) 0%, color-mix(in srgb, var(--fundo) 35%, transparent) 60%, transparent 100%);
+}
+.r3-prato-aba {
+  position: absolute; left: 0; right: 0; top: 18%; bottom: 4%; border-radius: 50%;
+  background: radial-gradient(ellipse at 50% 38%, var(--prato) 0%, var(--prato) 52%, color-mix(in srgb, var(--prato) 80%, var(--texto-suave)) 74%, color-mix(in srgb, var(--prato) 60%, var(--texto-suave)) 100%);
+  box-shadow: 0 1.2cqw 0 color-mix(in srgb, var(--prato) 55%, var(--texto-suave)), 0 1.6cqw 2cqw color-mix(in srgb, var(--fundo) 60%, transparent);
+}
+.r3-prato-fundo {
+  position: absolute; left: 17%; right: 17%; top: 31%; bottom: 15%; border-radius: 50%;
+  background: radial-gradient(ellipse at 50% 30%, color-mix(in srgb, var(--prato) 92%, var(--texto-suave)), var(--prato) 70%);
+  box-shadow: inset 0 0.6cqw 1.2cqw color-mix(in srgb, var(--texto-suave) 40%, transparent);
+}
+.r3-massa { position: absolute; left: 26%; right: 26%; top: 8%; bottom: 24%; }
+.r3-massa::before { /* o ninho */
+  content: ''; position: absolute; inset: 34% -6% 2%; border-radius: 50% / 66% 66% 34% 34%;
+  background:
+    repeating-radial-gradient(ellipse 60% 40% at 46% 58%, color-mix(in srgb, var(--massa-clara) 90%, #fff) 0 0.3cqw, var(--massa) 0.32cqw 0.62cqw, color-mix(in srgb, var(--massa) 82%, var(--madeira)) 0.64cqw 0.8cqw),
+    var(--massa);
+  box-shadow: 0 0.6cqw 1.2cqw color-mix(in srgb, var(--madeira) 50%, transparent);
+}
+.r3-fio-massa {
+  position: absolute; left: calc(2% + var(--i) * 5%); right: calc(44% - var(--i) * 4%); top: calc(38% + var(--i) * 4%); height: 26%;
+  border-radius: 50%; border: 0.45cqw solid var(--massa-clara); border-bottom-color: transparent; border-left-color: transparent;
+  transform: rotate(calc(var(--i) * 41deg)); opacity: .8;
+}
+.r3-molho {
+  position: absolute; left: 24%; right: 20%; top: 30%; height: 30%; border-radius: 46% 54% 38% 62% / 58% 48% 52% 42%;
+  background: radial-gradient(ellipse at 40% 32%, color-mix(in srgb, var(--molho) 66%, #fff 34%) 0%, var(--molho) 36%, color-mix(in srgb, var(--molho) 72%, var(--fundo)) 100%);
+  box-shadow: 0.4cqw 0.6cqw 0.8cqw color-mix(in srgb, var(--molho) 50%, transparent);
+}
+.r3-folha {
+  position: absolute; left: calc(50% + var(--x)); top: calc(50% + var(--y)); width: 12%; height: 9%; border-radius: 0 80% 0 80%;
+  background: linear-gradient(135deg, color-mix(in srgb, var(--verde) 70%, #fff 30%), var(--verde));
+  transform: rotate(var(--r));
+}
+.r3-queijo {
+  position: absolute; inset: 0;
+  background:
+    radial-gradient(circle at 40% 30%, var(--prato) 0 1.4%, transparent 1.6%),
+    radial-gradient(circle at 58% 22%, var(--prato) 0 1.1%, transparent 1.3%),
+    radial-gradient(circle at 50% 40%, var(--prato) 0 1.2%, transparent 1.4%),
+    radial-gradient(circle at 34% 46%, var(--prato) 0 0.9%, transparent 1.1%);
+}
+.r3-vapor {
+  position: absolute; left: calc(36% + var(--i) * 10%); top: calc(-34% + var(--i) * 6%); width: 10%; height: 46%; border-radius: 50%;
+  background: radial-gradient(closest-side, color-mix(in srgb, var(--brilho) 26%, transparent), transparent);
+  filter: blur(1.4cqw);
+}
+
+/* ── QR ── */
+.r3-qr { display: block; width: 100%; height: 100%; }
+.r3-qr rect { fill: var(--fundo); }
+.r3-qr .r3-qr-fundo { fill: var(--toalha); }
+
+/* ── maquete isométrica ── */
+.r3-maq-palco { position: absolute; inset: 0; perspective: 300cqw; perspective-origin: 50% 30%; --bb: rotateZ(38deg) rotateX(-60deg); --bb-inv: rotateX(60deg) rotateZ(-38deg); }
+.r3-maq {
+  position: absolute; left: 50%; top: 52%; width: 72cqw; height: 72cqw;
+  transform: translate(-50%, -50%) rotateX(60deg) rotateZ(-38deg);
+  transform-style: preserve-3d;
+}
+.r3-maq-chao {
+  position: absolute; inset: 0; border-radius: 0.6cqw;
+  background:
+    repeating-linear-gradient(90deg, color-mix(in srgb, var(--fundo) 30%, transparent) 0 0.2cqw, transparent 0.2cqw 6cqw),
+    linear-gradient(135deg, var(--madeira-clara), var(--madeira));
+  box-shadow: 0 0 0 0.3cqw color-mix(in srgb, var(--brilho) 10%, transparent);
+}
+.r3-maq-chao::before, .r3-maq-chao::after { /* a espessura da maquete (as duas faces da frente) */
+  content: ''; position: absolute; background: color-mix(in srgb, var(--madeira) 55%, var(--fundo));
+}
+.r3-maq-chao::before { left: 0; right: 0; top: 100%; height: 4cqw; transform-origin: 50% 0; transform: rotateX(-90deg); }
+.r3-maq-chao::after { top: 0; bottom: 0; left: 100%; width: 4cqw; transform-origin: 0 50%; transform: rotateY(90deg); background: color-mix(in srgb, var(--madeira) 40%, var(--fundo)); }
+.r3-maq-parede {
+  position: absolute; background: linear-gradient(0deg, color-mix(in srgb, var(--luz-2) 80%, var(--madeira)), color-mix(in srgb, var(--luz-2) 60%, var(--fundo)));
+  box-shadow: inset 0 0 0 0.25cqw color-mix(in srgb, var(--brilho) 8%, transparent);
+}
+.r3-pa { left: 0; right: 0; top: 0; height: 22cqw; transform-origin: 50% 0; transform: rotateX(90deg); } /* fundo */
+.r3-pb { top: 0; bottom: 0; left: 0; width: 22cqw; transform-origin: 0 50%; transform: rotateY(-90deg); } /* esquerda */
+.r3-maq-luminaria {
+  position: absolute; left: var(--x); top: var(--y); width: 60%; aspect-ratio: 1; transform: translate(-50%, -50%) translateZ(0.1cqw);
+  background: radial-gradient(closest-side, color-mix(in srgb, var(--destaque) 34%, transparent) 0%, color-mix(in srgb, var(--destaque) 14%, transparent) 40%, color-mix(in srgb, var(--destaque) 4%, transparent) 72%, transparent 100%);
+}
+.r3-maq-balcao { position: absolute; left: 8%; right: 30%; top: 3%; height: 11%; transform-style: preserve-3d; }
+.r3-tampo-balcao { position: absolute; inset: 0; transform: translateZ(5cqw); border-radius: 0.6cqw; background: linear-gradient(180deg, var(--madeira-clara), var(--madeira)); box-shadow: 0 0 3cqw color-mix(in srgb, var(--destaque) 30%, transparent); }
+.r3-frente-balcao { position: absolute; left: 0; right: 0; top: 100%; height: 5cqw; transform-origin: 50% 0; transform: rotateX(-90deg); background: color-mix(in srgb, var(--madeira) 60%, var(--fundo)); }
+.r3-maq .r3-mesa { width: 12cqw; }
+.r3-maq .r3-tampo { transform: translateZ(3.4cqw); }
+.r3-maq .r3-cadeira { width: 4.4cqw; height: 3.6cqw; transform: translate(-50%, -50%) rotate(var(--a)) translateY(-8.4cqw) translateZ(1.8cqw); }
+.r3-maq .r3-pratinho { width: 3.6cqw; transform: translate(-50%, -50%) rotate(var(--a)) translateY(-3cqw); }
+.r3-maq .r3-pessoa { width: 5cqw; height: 10.4cqw; }

@@ -1,0 +1,9 @@
+/* garcom — a maquete de perto, o garçom na mesa acesa. CSS natural = quadro aprovado (9:16). */
+.cena-garcom { --luz-a-x: 50%; --luz-a-y: 60%; --luz-b-x: 70%; --luz-b-y: 30%; }
+.cena-garcom .bloco-texto { position: absolute; left: 7cqw; right: 7cqw; top: 12cqh; text-align: center; }
+.cena-garcom .frase { font-size: 11cqmin; }
+/* a câmera chega perto da mesa do meio: a maquete cresce e desliza para centrá-la */
+.cena-garcom .r3-maq { top: 62%; transform: translate(-50%, -50%) rotateX(58deg) rotateZ(-34deg) scale(1.7) translate(-4cqw, -12cqw); }
+.cena-garcom .r3-mesa:not(.acesa) .r3-tampo { filter: brightness(.7); }
+.cena-garcom .r3-pessoa.r3-cliente { filter: brightness(.85); }
+.cena-garcom .r3-maq-palco { --bb: rotateZ(34deg) rotateX(-58deg); --bb-inv: rotateX(58deg) rotateZ(-34deg); }

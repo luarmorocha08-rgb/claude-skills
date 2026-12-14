@@ -1,0 +1,11 @@
+/* salao — a maquete inteira, os garçons correndo. CSS natural = quadro aprovado (9:16). */
+.cena-salao { --luz-a-x: 50%; --luz-a-y: 60%; --luz-b-x: 30%; --luz-b-y: 30%; }
+.cena-salao .bloco-texto { position: absolute; left: 8cqw; right: 8cqw; top: 12cqh; text-align: center; }
+.cena-salao .frase { font-size: 13cqmin; }
+.cena-salao .r3-maq { top: 60%; transform: translate(-50%, -50%) rotateX(60deg) rotateZ(-38deg) scale(.86); }
+.cena-salao .pressa {
+  position: absolute; width: 22cqw; height: 4cqw; transform-origin: 0 50%;
+  transform: translate(0, -50%) rotate(var(--a)) translateZ(0.2cqw);
+  background: linear-gradient(90deg, color-mix(in srgb, var(--destaque) 90%, transparent), color-mix(in srgb, var(--destaque) 40%, transparent) 50%, transparent);
+  filter: blur(0.9cqw); border-radius: 2cqw;
+}

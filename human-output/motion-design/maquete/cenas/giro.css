@@ -1,0 +1,6 @@
+/* giro — a maquete inteira acesa, girando. CSS natural = quadro aprovado (9:16). */
+.cena-giro { --luz-a-x: 50%; --luz-a-y: 62%; --luz-b-x: 50%; --luz-b-y: 24%; }
+.cena-giro .bloco-texto { position: absolute; left: 7cqw; right: 7cqw; top: 11cqh; text-align: center; }
+.cena-giro .linha { font-size: 10.5cqmin; line-height: 1.08; }
+.cena-giro .r3-maq { top: 63%; transform: translate(-50%, -50%) rotateX(60deg) rotateZ(-50deg) scale(.92); }
+.cena-giro .r3-maq-palco { --bb: rotateZ(50deg) rotateX(-60deg); --bb-inv: rotateX(60deg) rotateZ(-50deg); }

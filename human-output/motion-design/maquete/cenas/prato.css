@@ -1,0 +1,40 @@
+/* prato — o prato salta do celular para a mesa. CSS natural = quadro aprovado (9:16). */
+.cena-prato { --luz-a-x: 50%; --luz-a-y: 56%; --luz-b-x: 30%; --luz-b-y: 30%; }
+.cena-prato .bloco-texto { position: absolute; left: 7cqw; right: 7cqw; top: 12cqh; text-align: center; }
+.cena-prato .frase { font-size: 11.5cqmin; }
+
+.cena-prato .mesa-palco { position: absolute; inset: 0; perspective: 170cqw; perspective-origin: 50% 20%; transform-style: preserve-3d; }
+.cena-prato .mesa-tampo {
+  position: absolute; left: -30cqw; right: -30cqw; top: 40cqh; height: 130cqw;
+  transform: rotateX(62deg); transform-origin: 50% 0; transform-style: preserve-3d;
+  background:
+    repeating-linear-gradient(90deg, color-mix(in srgb, var(--fundo) 28%, transparent) 0 0.3cqw, transparent 0.3cqw 14cqw),
+    radial-gradient(ellipse 60% 50% at 50% 30%, var(--madeira-clara), var(--madeira) 70%, color-mix(in srgb, var(--madeira) 60%, var(--fundo)) 100%);
+}
+.cena-prato .mesa-tampo::before { /* o fundo some no escuro, sem borda */
+  content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, var(--fundo) 0%, transparent 18%);
+}
+.cena-prato .mesa-luz-ar {
+  position: absolute; left: 50%; top: 30%; width: 120cqw; height: 90cqw; translate: -50% -50%;
+  background: radial-gradient(closest-side, color-mix(in srgb, var(--destaque) 36%, transparent) 0%, color-mix(in srgb, var(--destaque) 16%, transparent) 40%, color-mix(in srgb, var(--destaque) 4%, transparent) 70%, transparent 100%);
+}
+/* o celular deitado na mesa, na frente, um pouco à direita */
+.cena-prato .celular-deitado { position: absolute; left: 62%; top: 52%; transform: translate(-50%, -50%) rotate(-24deg); }
+.cena-prato .fone.m-celular { width: 25cqmin; }
+.cena-prato .tela-menu { position: absolute; inset: 0; background: linear-gradient(180deg, color-mix(in srgb, var(--fundo) 90%, var(--madeira)), var(--fundo)); padding: 12% 9%; }
+.cena-prato .tela-menu i { display: block; border-radius: 0.8cqw; margin-bottom: 7%; background: color-mix(in srgb, var(--texto) 14%, transparent); }
+.cena-prato .tela-foto { height: 42%; background: radial-gradient(circle at 50% 50%, var(--molho) 0 14%, var(--massa) 16% 34%, var(--prato) 36% 52%, color-mix(in srgb, var(--destaque) 30%, var(--fundo)) 56%) !important; }
+.cena-prato .tela-l1 { height: 6%; width: 70%; }
+.cena-prato .tela-l2 { height: 4%; width: 46%; }
+.cena-prato .tela-l3 { height: 4%; width: 58%; }
+.cena-prato .feixe { /* a luz que sobe da tela até o prato, sem borda */
+  position: absolute; left: 50%; top: 40%; width: 60cqw; height: 60cqw; translate: -50% -50%;
+  background: radial-gradient(closest-side, color-mix(in srgb, var(--destaque) 40%, transparent), color-mix(in srgb, var(--destaque) 10%, transparent) 60%, transparent);
+}
+/* o prato, pousado no centro da mesa */
+.cena-prato .prato-ar { position: absolute; left: 42cqw; top: 59cqh; translate: -50% -50%; }
+.cena-prato .prato-ar .r3-prato { position: relative; width: 70cqw; }
+.cena-prato .prato-sombra-mesa {
+  position: absolute; left: -10%; right: -10%; top: 40%; bottom: -30%;
+  background: radial-gradient(closest-side, color-mix(in srgb, var(--destaque) 40%, transparent), color-mix(in srgb, var(--destaque) 10%, transparent) 60%, transparent);
+}

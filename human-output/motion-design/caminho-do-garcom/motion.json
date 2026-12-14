@@ -1,0 +1,386 @@
+{
+  "versao": 1,
+  "titulo": "Cardápio 3D · O caminho do garçom",
+  "slug": "caminho-do-garcom",
+  "fps": 60,
+  "bpm": 120,
+  "formatoBase": "9x16",
+  "formatos": [
+    "9x16"
+  ],
+  "movimento": {
+    "curvaEntrada": [
+      0.16,
+      1,
+      0.3,
+      1
+    ],
+    "cascataLetra": 0.026,
+    "cascataPalavra": 0.045,
+    "entrada": 0.6,
+    "opacidade": 0.18,
+    "subida": 0.18,
+    "desfoque": 0.14,
+    "saida": 0.25,
+    "camera": 0.012
+  },
+  "linguagem": [
+    {
+      "titulo": "Fio condutor",
+      "texto": "Uma linha de luz âmbar é o caminho do garçom. Ela embola no salão lotado, é puxada pelo celular, desenha o prato na mesa, vira um caminho curto até o cliente e, no fim, liga o salão inteiro."
+    },
+    {
+      "titulo": "Ritmo",
+      "texto": "120 BPM: uma batida = 0,5 s. Cada cena tem uma virada principal na batida e um hold longo, porque a narração passa por cima."
+    },
+    {
+      "titulo": "Texto",
+      "texto": "Pouco texto, grande, no alto (12–28 % da altura). Entra do desfoque para o foco, palavra a palavra, 45 ms entre elas. Nunca quica."
+    },
+    {
+      "titulo": "Câmera",
+      "texto": "Sempre andando: o salão em perspectiva desliza e gira um fio; push-in de 1,2 %/s no hold."
+    },
+    {
+      "titulo": "Luz",
+      "texto": "Preto quente de salão à noite; a única cor viva é o âmbar do fio e das mesas acesas, sempre sem borda."
+    },
+    {
+      "titulo": "Hold",
+      "texto": "Hold longo e vivo para caber a fala: o fio pulsa como corrente de luz andando, as mesas acesas respiram, o vapor sobe."
+    }
+  ],
+  "referencias": [],
+  "cenas": [
+    {
+      "id": "vaievem",
+      "tipo": "frase",
+      "papel": "desenvolvimento",
+      "titulo": "O problema",
+      "dur": 7,
+      "ideia": "O caminho do garçom se desenha em luz no salão lotado e, de tanto ir e voltar, vira um nó embolado.",
+      "camera": "Começa baixa e perto do passe; sobe e recua até ver o salão inteiro em 1,5 s; depois desliza devagar para a direita, acompanhando o garçom.",
+      "quadros": [
+        {
+          "id": "inicio",
+          "rotulo": "Início",
+          "legenda": "O salão lotado; o fio sai do passe da cozinha",
+          "t": 0.3
+        },
+        {
+          "id": "meio",
+          "rotulo": "Passo 2",
+          "legenda": "O fio vai e volta: a primeira mesa, de volta ao passe, outra mesa",
+          "t": 1.5
+        },
+        {
+          "id": "fim",
+          "rotulo": "Fim",
+          "legenda": "O nó inteiro sobre o salão; o garçom perdido no meio",
+          "t": 3.2,
+          "aprovado": true
+        }
+      ],
+      "batidas": [
+        {
+          "t": 0,
+          "tipo": "camera",
+          "texto": "A câmera nasce baixa, perto do passe, e recua subindo até ver o salão (1,5 s, curva forte)."
+        },
+        {
+          "t": 0.25,
+          "tipo": "luz",
+          "texto": "O fio âmbar sai do passe e corre até a primeira mesa, rápido no começo e freando ao chegar."
+        },
+        {
+          "t": 0.5,
+          "tipo": "tipo",
+          "texto": "'Sexta à noite, casa cheia' sai do desfoque palavra a palavra, 45 ms entre elas; o destaque acende em 0,4 s."
+        },
+        {
+          "t": 1,
+          "tipo": "objeto",
+          "texto": "O fio volta ao passe e parte de novo, a cada batida um trecho novo, cruzando por cima do anterior: ida, volta, ida."
+        },
+        {
+          "t": 3,
+          "tipo": "vida",
+          "texto": "Hold: o nó fica pulsando como corrente de luz andando pelo caminho; o garçom desliza um fio de um lado para o outro."
+        },
+        {
+          "t": 4,
+          "tipo": "luz",
+          "texto": "Um pulso de luz percorre o nó inteiro, do passe até a última mesa, em 1,5 s."
+        },
+        {
+          "t": 5.5,
+          "tipo": "objeto",
+          "texto": "Uma mesa ao fundo levanta a mão do cliente: o garçom vira para ela, mas está do outro lado."
+        },
+        {
+          "t": 6.6,
+          "tipo": "transicao",
+          "texto": "O nó inteiro é puxado para um ponto de luz no centro, que vira o brilho da tela do celular na próxima cena."
+        }
+      ],
+      "saida": {
+        "tipo": "ponto-de-luz",
+        "ponto": [
+          50,
+          62
+        ],
+        "texto": "O nó é puxado para um ponto de luz"
+      }
+    },
+    {
+      "id": "prato",
+      "tipo": "aparelho",
+      "papel": "climax",
+      "titulo": "A virada",
+      "dur": 9,
+      "ideia": "O cliente aponta o celular para a mesa e o fio de luz sai da tela e desenha o prato em cima da mesa, no tamanho real.",
+      "camera": "Herda o ponto de luz; desce devagar sobre a mesa (tilt de 4°) e faz push-in de 3 % até o prato.",
+      "quadros": [
+        {
+          "id": "inicio",
+          "rotulo": "Início",
+          "legenda": "A mesa com o QR; o celular sobe na mão do cliente",
+          "t": 0.4
+        },
+        {
+          "id": "meio",
+          "rotulo": "Passo 2",
+          "legenda": "O fio sai da tela e começa a desenhar o prato",
+          "t": 1.6
+        },
+        {
+          "id": "fim",
+          "rotulo": "Fim",
+          "legenda": "O prato em AR em cima da mesa, no tamanho real, o mesmo prato na tela",
+          "t": 3.4,
+          "aprovado": true
+        }
+      ],
+      "batidas": [
+        {
+          "t": 0,
+          "tipo": "objeto",
+          "texto": "O celular sobe da borda de baixo com mola curta e para mirando a mesa; a tela acende do ponto de luz."
+        },
+        {
+          "t": 1,
+          "tipo": "luz",
+          "texto": "O fio sai da câmera do celular e corre pela mesa até o centro, em 0,5 s."
+        },
+        {
+          "t": 1.5,
+          "tipo": "objeto",
+          "texto": "O prato nasce do fio: primeiro o contorno em luz, depois o prato branco, a massa, o molho e o manjericão caindo em cascata (60 ms entre eles), com um quique pequeno."
+        },
+        {
+          "t": 2.5,
+          "tipo": "tipo",
+          "texto": "'No tamanho real, em cima da mesa' entra palavra a palavra; o destaque varre do creme para o âmbar."
+        },
+        {
+          "t": 3.5,
+          "tipo": "vida",
+          "texto": "Hold: o prato gira 6° bem devagar (é 3D de verdade), o vapor sobe, o halo âmbar respira."
+        },
+        {
+          "t": 4.5,
+          "tipo": "luz",
+          "texto": "Um reflexo passa pela borda do prato, uma vez só."
+        },
+        {
+          "t": 5.5,
+          "tipo": "objeto",
+          "texto": "Na tela do celular, o mesmo prato gira junto com o da mesa."
+        },
+        {
+          "t": 7,
+          "tipo": "luz",
+          "texto": "O halo âmbar respira mais fundo, e o vapor sobe mais um fio."
+        },
+        {
+          "t": 8.6,
+          "tipo": "transicao",
+          "texto": "O halo cresce e dissolve a mesa; o salão da próxima cena aparece por baixo."
+        }
+      ],
+      "saida": {
+        "tipo": "dissolver"
+      }
+    },
+    {
+      "id": "livre",
+      "tipo": "frase",
+      "papel": "respiro",
+      "titulo": "O novo papel",
+      "dur": 8,
+      "ideia": "O nó de luz se desfaz e vira um caminho curto e calmo, do passe até uma mesa só, onde o garçom para e conversa.",
+      "camera": "Desce até o salão, mais perto que na cena 1; push-in lento centrado na mesa acesa.",
+      "quadros": [
+        {
+          "id": "inicio",
+          "rotulo": "Início",
+          "legenda": "O salão calmo, ainda sem caminho",
+          "t": 0.3
+        },
+        {
+          "id": "fim",
+          "rotulo": "Fim",
+          "legenda": "Um caminho curto até a mesa do meio; o garçom parado ali, a mesa acesa",
+          "t": 2.6,
+          "aprovado": true
+        }
+      ],
+      "batidas": [
+        {
+          "t": 0,
+          "tipo": "luz",
+          "texto": "Restos do nó entram desfocados e se desembolam, assentando numa linha só."
+        },
+        {
+          "t": 0.5,
+          "tipo": "luz",
+          "texto": "O caminho curto se desenha do passe até a mesa do meio, em 0,8 s, sem volta."
+        },
+        {
+          "t": 1,
+          "tipo": "objeto",
+          "texto": "O garçom chega pelo caminho e para na mesa com um assentamento curto; a mesa acende do centro para fora."
+        },
+        {
+          "t": 1.5,
+          "tipo": "tipo",
+          "texto": "'O garçom volta a atender' entra palavra a palavra; 'atender' acende âmbar."
+        },
+        {
+          "t": 2.5,
+          "tipo": "vida",
+          "texto": "Hold: a luz da mesa respira; o garçom e os clientes balançam um fio, como numa conversa; as outras mesas calmas."
+        },
+        {
+          "t": 3.5,
+          "tipo": "objeto",
+          "texto": "O garçom inclina na direção do cliente, como quem sugere o prato da casa."
+        },
+        {
+          "t": 4.5,
+          "tipo": "luz",
+          "texto": "Um pulso de luz anda pelo caminho curto, do passe até a mesa."
+        },
+        {
+          "t": 5.5,
+          "tipo": "objeto",
+          "texto": "O cliente da direita ri: um balanço curto."
+        },
+        {
+          "t": 6.5,
+          "tipo": "luz",
+          "texto": "A mesa acesa respira mais forte, uma vez."
+        },
+        {
+          "t": 7.7,
+          "tipo": "transicao",
+          "texto": "Avançar e desfocar: a câmera sobe acelerando e o salão inteiro aparece por baixo."
+        }
+      ],
+      "saida": {
+        "tipo": "avancar-desfocar"
+      }
+    },
+    {
+      "id": "casa",
+      "tipo": "montagem",
+      "papel": "prova",
+      "titulo": "O resultado",
+      "dur": 7,
+      "ideia": "Um caminho só, liso, passa por todas as mesas e cada uma acende quando ele passa; as três conquistas entram em pilha.",
+      "camera": "Mais alta e mais longe; giro lento de 3° no hold.",
+      "quadros": [
+        {
+          "id": "inicio",
+          "rotulo": "Início",
+          "legenda": "O caminho começa no passe; 'Menos erro'",
+          "t": 0.6
+        },
+        {
+          "id": "meio",
+          "rotulo": "Passo 2",
+          "legenda": "Metade das mesas acesas; 'Mesa girando'",
+          "t": 1.6
+        },
+        {
+          "id": "fim",
+          "rotulo": "Fim",
+          "legenda": "O salão inteiro aceso, ligado por um caminho só",
+          "t": 3,
+          "aprovado": true
+        }
+      ],
+      "batidas": [
+        {
+          "t": 0,
+          "tipo": "luz",
+          "texto": "O caminho liso sai do passe em serpentina; cada mesa acende quando ele passa (a cada 120 ms, em accelerando)."
+        },
+        {
+          "t": 0.5,
+          "tipo": "tipo",
+          "texto": "'Menos erro' entra do desfoque."
+        },
+        {
+          "t": 1.5,
+          "tipo": "tipo",
+          "texto": "'Mesa girando' entra embaixo, na batida."
+        },
+        {
+          "t": 2.5,
+          "tipo": "tipo",
+          "texto": "'Equipe atendendo' entra e 'atendendo' acende âmbar; a última mesa acende junto."
+        },
+        {
+          "t": 3,
+          "tipo": "vida",
+          "texto": "Hold: a corrente de luz anda pelo caminho; o salão gira 3° devagar."
+        },
+        {
+          "t": 4,
+          "tipo": "luz",
+          "texto": "Um pulso de luz percorre a serpentina inteira, acendendo mesa por mesa num brilho de passagem."
+        },
+        {
+          "t": 5,
+          "tipo": "objeto",
+          "texto": "Os dois garçons trocam de mesa pelo caminho, sem cruzar."
+        },
+        {
+          "t": 6,
+          "tipo": "luz",
+          "texto": "O brilho chega na última mesa e volta a respirar."
+        },
+        {
+          "t": 6.6,
+          "tipo": "transicao",
+          "texto": "Tudo esmaece até o preto quente (volta para você na câmera, no CTA)."
+        }
+      ],
+      "saida": {
+        "tipo": "esmaecer"
+      }
+    }
+  ],
+  "capa": {
+    "cena": "prato",
+    "quadro": "fim"
+  },
+  "storyboard": {
+    "revisao": 10,
+    "aprovadoEm": null
+  },
+  "versoes": [],
+  "criadoEm": "2026-12-14",
+  "cartaz": "Cardápio 3D vai tirar o emprego do seu garçom?"
+}

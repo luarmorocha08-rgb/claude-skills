@@ -1,0 +1,53 @@
+/* marca/tokens.css — direção proposta para @ramosraul.ia (sem marca enviada ainda):
+   preto quente de salão à noite, texto creme, um único destaque âmbar (luz de restaurante).
+   Fontes (OFL): Inter Display + Inter. */
+@font-face { font-family: "Inter Display"; src: url("fontes/InterDisplay-ExtraLight.otf") format("opentype"); font-weight: 200; font-style: normal; font-display: block; }
+@font-face { font-family: "Inter Display"; src: url("fontes/InterDisplay-Light.otf") format("opentype"); font-weight: 300; font-style: normal; font-display: block; }
+@font-face { font-family: "Inter Display"; src: url("fontes/InterDisplay-Regular.otf") format("opentype"); font-weight: 400; font-style: normal; font-display: block; }
+@font-face { font-family: "Inter Display"; src: url("fontes/InterDisplay-SemiBold.otf") format("opentype"); font-weight: 600; font-style: normal; font-display: block; }
+@font-face { font-family: "Inter"; src: url("fontes/Inter-Regular.otf") format("opentype"); font-weight: 400; font-style: normal; font-display: block; }
+@font-face { font-family: "Inter"; src: url("fontes/Inter-Medium.otf") format("opentype"); font-weight: 500; font-style: normal; font-display: block; }
+
+:root {
+  --fundo: #070504;
+  --texto: #f6efe6;
+  --texto-suave: #a39586;
+  --destaque: #ffb547;
+  --destaque-grad: linear-gradient(100deg, #fff4df 6%, #ffd894 30%, #ffb547 56%, #f2862e 80%, #d9601f 100%);
+  --destaque-grad-vertical: linear-gradient(180deg, #fff4df 0%, #ffd894 25%, #f2862e 72%, #d9601f 100%);
+  --brilho: #fff1d6;
+  --luz-1: #6b3a12;
+  --luz-2: #2a1a10;
+  --luz-3: #d98a2b;
+  --luz-4: #5a4a3c;
+  --madeira: #3b2618;
+  --madeira-clara: #5c3d27;
+  --toalha: #efe6d8;
+  --prato: #f7f2ea;
+  --molho: #b8431f;
+  --verde: #6f9a3a;
+  --pele: #c98d64;
+  --uniforme: #1b1512;
+  --massa: #e7b45a;
+  --massa-clara: #f7d993;
+  --roupa-1: #7a5a44;
+  --roupa-2: #46566a;
+  --roupa-3: #8b6a34;
+  --roupa-4: #5e4760;
+  --vidro: linear-gradient(color-mix(in srgb, #120c08 62%, transparent), color-mix(in srgb, #080504 74%, transparent));
+  --vidro-reflexo: linear-gradient(158deg, color-mix(in srgb, #ffffff 9%, transparent) 0%, color-mix(in srgb, #ffffff 2%, transparent) 28%, transparent 46%);
+  --vidro-borda: linear-gradient(145deg, color-mix(in srgb, var(--brilho) 36%, transparent), color-mix(in srgb, var(--brilho) 7%, transparent) 36%, color-mix(in srgb, var(--brilho) 4%, transparent) 64%, color-mix(in srgb, var(--destaque) 30%, transparent));
+  --cartao-forte: radial-gradient(ellipse 95% 85% at 85% 0%, #ffe2b0 0%, #e39a44 32%, #7a3f17 68%, #261206 100%);
+  --cartao-heroi: radial-gradient(ellipse 85% 70% at 50% 38%, #d98a2b 0%, #6b3a12 26%, #2a1a10 58%, #0a0604 100%);
+  --linha: color-mix(in srgb, var(--texto) 16%, transparent);
+  --fonte-titulo: "Inter Display", "Inter", system-ui, sans-serif;
+  --fonte-texto: "Inter", system-ui, sans-serif;
+  --fonte-marca: "Inter Display", "Inter", system-ui, sans-serif;
+  --marca-a-peso: 200;
+  --marca-b-peso: 600;
+  --titulo-peso: 400;
+  --titulo-tracking: -0.045em;
+  --titulo-entrelinha: 1.04;
+  --raio: 1.6cqw;
+  --raio-capa: 0.5cqw;
+}

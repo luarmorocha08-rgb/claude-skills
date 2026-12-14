@@ -1,0 +1,51 @@
+/* prato — o prato em AR em cima da mesa. CSS natural = quadro aprovado (9:16). */
+.cena-prato { --luz-a-x: 50%; --luz-a-y: 56%; --luz-b-x: 70%; --luz-b-y: 30%; }
+.cena-prato .bloco-texto { position: absolute; left: 7cqw; right: 7cqw; top: 12cqh; text-align: center; }
+.cena-prato .frase { font-size: 11.5cqmin; }
+
+/* a mesa: um tampo de madeira grande em perspectiva, saindo pelas bordas */
+.cena-prato .mesa-palco { position: absolute; inset: 0; perspective: 160cqw; perspective-origin: 50% 20%; }
+.cena-prato .mesa-tampo {
+  position: absolute; left: -30cqw; right: -30cqw; top: 40cqh; height: 120cqw;
+  transform: rotateX(64deg); transform-origin: 50% 0; transform-style: preserve-3d;
+  background:
+    repeating-linear-gradient(90deg, color-mix(in srgb, var(--fundo) 28%, transparent) 0 0.3cqw, transparent 0.3cqw 14cqw),
+    radial-gradient(ellipse 60% 50% at 50% 30%, var(--madeira-clara), var(--madeira) 70%, color-mix(in srgb, var(--madeira) 60%, var(--fundo)) 100%);
+  -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 12%, #000 100%);
+  mask-image: linear-gradient(180deg, transparent 0%, #000 12%, #000 100%);
+}
+.cena-prato .mesa-luz-ar { /* a luz âmbar do AR, sem borda, debaixo do prato */
+  position: absolute; left: 50%; top: 36%; width: 110cqw; height: 80cqw; translate: -50% -50%;
+  background: radial-gradient(closest-side, color-mix(in srgb, var(--destaque) 42%, transparent) 0%, color-mix(in srgb, var(--destaque) 20%, transparent) 34%, color-mix(in srgb, var(--destaque) 6%, transparent) 66%, transparent 100%);
+}
+.cena-prato .qr-cartao { position: absolute; left: 7cqw; top: 46cqh; width: 15cqw; height: 19cqw; }
+.cena-prato .qr-face {
+  position: absolute; inset: 0; padding: 1.5cqw; border-radius: 0.8cqw; background: var(--toalha);
+  transform: perspective(80cqw) rotateY(18deg) rotateX(6deg);
+  box-shadow: 0.6cqw 1cqw 2cqw color-mix(in srgb, var(--fundo) 60%, transparent);
+}
+.cena-prato .qr-pe { position: absolute; left: -10%; right: -20%; bottom: -12%; height: 24%; border-radius: 50%;
+  background: radial-gradient(closest-side, color-mix(in srgb, var(--fundo) 70%, transparent), transparent); }
+
+/* o prato em AR: grande, no centro da mesa */
+.cena-prato .prato-ar { position: absolute; left: 50%; top: 56cqh; translate: -50% -50%; }
+.cena-prato .prato-ar .r3-prato { position: relative; width: 74cqw; }
+.cena-prato .prato-ar::before { /* o halo do AR: luz âmbar sem borda saindo de baixo do prato */
+  content: ''; position: absolute; left: -24%; right: -24%; top: -10%; bottom: -30%;
+  background: radial-gradient(closest-side at 50% 62%, color-mix(in srgb, var(--destaque) 44%, transparent) 0%, color-mix(in srgb, var(--destaque) 22%, transparent) 40%, color-mix(in srgb, var(--destaque) 6%, transparent) 72%, transparent 100%);
+}
+
+/* o fio: sai da tela do celular e termina no prato */
+.cena-prato .fio-ar { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.cena-prato .fio-ar path { fill: none; stroke: var(--destaque); stroke-linecap: round; vector-effect: non-scaling-stroke; }
+.cena-prato .fio-ar-linha { stroke-width: 6px; stroke: var(--brilho); }
+.cena-prato .fio-ar-rastro { stroke-width: 34px; opacity: .7; filter: blur(10px); }
+
+/* o celular, na mão do cliente, perto da câmera, mirando a mesa */
+.cena-prato .aparelho { position: absolute; left: 58cqw; top: 61cqh; rotate: -8deg; }
+.cena-prato .fone.m-celular { width: 28cqmin; }
+.cena-prato .tela-ar { position: absolute; inset: 0; overflow: hidden; background: linear-gradient(180deg, var(--fundo), var(--madeira)); }
+.cena-prato .tela-mesa { position: absolute; left: -10%; right: -10%; top: 22%; bottom: 0; background: linear-gradient(180deg, var(--madeira), var(--madeira-clara)); }
+.cena-prato .prato-mini { left: 50%; top: 44%; width: 120%; translate: -50% -40%; }
+.cena-prato .tela-ar::after { content: ''; position: absolute; inset: 0; background: radial-gradient(closest-side at 50% 46%, color-mix(in srgb, var(--destaque) 30%, transparent), transparent); mix-blend-mode: screen; }
+.cena-prato .prato-mini .r3-vapor { display: none; }

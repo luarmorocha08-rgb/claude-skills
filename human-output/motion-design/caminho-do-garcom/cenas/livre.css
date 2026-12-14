@@ -1,0 +1,12 @@
+/* livre — o caminho curto e a mesa acesa. CSS natural = quadro aprovado (9:16). */
+.cena-livre { --luz-a-x: 50%; --luz-a-y: 50%; --luz-b-x: 30%; --luz-b-y: 30%; }
+.cena-livre .bloco-texto { position: absolute; left: 8cqw; right: 8cqw; top: 12cqh; text-align: center; }
+.cena-livre .frase { font-size: 13cqmin; }
+/* a câmera mais perto do salão: a mesa do garçom no centro do quadro */
+.cena-livre .r3-palco.perto { perspective-origin: 50% 30%; }
+.cena-livre .r3-piso { top: 66%; transform: translate(-50%, -50%) rotateX(52deg) scale(1.45) translateY(-8cqw); }
+/* as outras mesas ficam calmas, mais escuras */
+.cena-livre .r3-mesa:not(.acesa) .r3-tampo { filter: brightness(.72); }
+.cena-livre .r3-pessoa.r3-cliente { filter: brightness(.82); }
+.cena-livre .r3-garcom { filter: none; }
+.cena-livre .r3-luz-piso { background: radial-gradient(closest-side at 50% 45%, color-mix(in srgb, var(--luz-3) 30%, transparent) 0%, color-mix(in srgb, var(--luz-3) 10%, transparent) 50%, transparent 100%); }

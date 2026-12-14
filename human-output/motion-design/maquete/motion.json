@@ -1,0 +1,367 @@
+{
+  "versao": 1,
+  "titulo": "Cardápio 3D · A maquete",
+  "slug": "maquete",
+  "fps": 60,
+  "bpm": 120,
+  "formatoBase": "9x16",
+  "formatos": [
+    "9x16"
+  ],
+  "movimento": {
+    "curvaEntrada": [
+      0.16,
+      1,
+      0.3,
+      1
+    ],
+    "cascataLetra": 0.026,
+    "cascataPalavra": 0.045,
+    "entrada": 0.6,
+    "opacidade": 0.18,
+    "subida": 0.18,
+    "desfoque": 0.14,
+    "saida": 0.25,
+    "camera": 0.012
+  },
+  "linguagem": [
+    {
+      "titulo": "Fio condutor",
+      "texto": "A câmera. O restaurante é uma maquete de madeira no escuro, e a câmera mergulha nela: desce numa mesa, entra no celular, volta para a maquete e, no fim, recua até ver tudo girando."
+    },
+    {
+      "titulo": "Ritmo",
+      "texto": "120 BPM: uma batida = 0,5 s. Uma virada grande por cena, na batida, e hold longo para caber a fala."
+    },
+    {
+      "titulo": "Texto",
+      "texto": "Pouco texto, grande, no alto (12–28 % da altura). Do desfoque para o foco, palavra a palavra, 45 ms. Nunca quica."
+    },
+    {
+      "titulo": "Câmera",
+      "texto": "Orbita a maquete devagar (2 a 4° por cena) e faz os mergulhos com curva de mergulho em escala logarítmica."
+    },
+    {
+      "titulo": "Luz",
+      "texto": "Preto quente; luminárias âmbar em cima das mesas, sempre sem borda. Mesa acesa = mesa bem atendida."
+    },
+    {
+      "titulo": "Física",
+      "texto": "Objetos têm peso: o prato salta, sobe, gira meia volta e pousa com um quique curto; os garçons correndo têm rastro de pressa."
+    }
+  ],
+  "referencias": [],
+  "cenas": [
+    {
+      "id": "salao",
+      "tipo": "montagem",
+      "papel": "desenvolvimento",
+      "titulo": "O problema",
+      "dur": 7,
+      "ideia": "O restaurante inteiro como uma maquete girando no escuro; três garçons correm de mesa em mesa, deixando rastros de pressa.",
+      "camera": "A maquete nasce do escuro, longe e desfocada, e chega até o enquadramento em 1,2 s; depois orbita 4° devagar.",
+      "quadros": [
+        {
+          "id": "inicio",
+          "rotulo": "Início",
+          "legenda": "A maquete chegando do escuro",
+          "t": 0.3
+        },
+        {
+          "id": "fim",
+          "rotulo": "Fim",
+          "legenda": "A casa cheia; os garçons correndo, com rastro de pressa",
+          "t": 2.5,
+          "aprovado": true
+        }
+      ],
+      "batidas": [
+        {
+          "t": 0,
+          "tipo": "camera",
+          "texto": "A maquete sai do desfoque e chega da profundidade, girando 12° até assentar (1,2 s, curva forte)."
+        },
+        {
+          "t": 0.5,
+          "tipo": "objeto",
+          "texto": "As mesas enchem: os clientes surgem em cascata (40 ms entre eles), cada um com um quique curto."
+        },
+        {
+          "t": 1,
+          "tipo": "tipo",
+          "texto": "'Sexta à noite, casa cheia' sai do desfoque palavra a palavra; o destaque acende."
+        },
+        {
+          "t": 1.5,
+          "tipo": "objeto",
+          "texto": "Os três garçons começam a correr em zigue-zague, cada um num ritmo; o rastro âmbar estica atrás deles."
+        },
+        {
+          "t": 3,
+          "tipo": "vida",
+          "texto": "Hold: a maquete orbita devagar; os garçons trocam de direção a cada batida, nunca chegando."
+        },
+        {
+          "t": 4.5,
+          "tipo": "luz",
+          "texto": "As luminárias piscam suave, uma vez, como em casa lotada."
+        },
+        {
+          "t": 6,
+          "tipo": "objeto",
+          "texto": "Dois garçons quase se esbarram no corredor do meio."
+        },
+        {
+          "t": 6.5,
+          "tipo": "transicao",
+          "texto": "Mergulho: a câmera desce em escala logarítmica numa mesa da frente até o tampo cobrir o quadro."
+        }
+      ],
+      "saida": {
+        "tipo": "mergulho",
+        "alvo": ".r3-mesa[data-mesa='1-2']",
+        "alvoTexto": "na mesa da frente"
+      }
+    },
+    {
+      "id": "prato",
+      "tipo": "aparelho",
+      "papel": "climax",
+      "titulo": "A virada",
+      "dur": 9,
+      "ideia": "Na mesa, o celular deitado acende e o prato salta da tela para a mesa, no tamanho real, pousando com peso.",
+      "camera": "Herda o mergulho e termina de descer até a mesa; depois push-in de 3 % até o prato.",
+      "quadros": [
+        {
+          "id": "inicio",
+          "rotulo": "Início",
+          "legenda": "O tampo da mesa e o celular deitado, de perto",
+          "t": 0.4
+        },
+        {
+          "id": "meio",
+          "rotulo": "Passo 2",
+          "legenda": "O prato saltando da tela, ainda pequeno, subindo",
+          "t": 1.6
+        },
+        {
+          "id": "fim",
+          "rotulo": "Fim",
+          "legenda": "O prato pousado na mesa, no tamanho real, ao lado do celular",
+          "t": 3.4,
+          "aprovado": true
+        }
+      ],
+      "batidas": [
+        {
+          "t": 0,
+          "tipo": "camera",
+          "texto": "A câmera termina o mergulho e assenta sobre a mesa; a tela do celular acende do preto."
+        },
+        {
+          "t": 1,
+          "tipo": "luz",
+          "texto": "Uma luz âmbar sobe da tela, sem borda, como um feixe."
+        },
+        {
+          "t": 1.25,
+          "tipo": "objeto",
+          "texto": "O prato salta da tela pequeno, sobe crescendo e girando meia volta (0,8 s) e pousa na mesa com um quique curto, no tamanho real."
+        },
+        {
+          "t": 2.25,
+          "tipo": "luz",
+          "texto": "No pouso, a luz âmbar se espalha pela mesa e o vapor começa a subir."
+        },
+        {
+          "t": 2.5,
+          "tipo": "tipo",
+          "texto": "'Da tela pra mesa, no tamanho real' entra palavra a palavra; 'mesa' acende."
+        },
+        {
+          "t": 4,
+          "tipo": "vida",
+          "texto": "Hold: o prato gira devagar, 6° (é 3D de verdade); a luz respira."
+        },
+        {
+          "t": 5.5,
+          "tipo": "luz",
+          "texto": "Um reflexo passa pela borda do prato, uma vez."
+        },
+        {
+          "t": 7,
+          "tipo": "objeto",
+          "texto": "A tela do celular desliza para o próximo prato do cardápio."
+        },
+        {
+          "t": 8.6,
+          "tipo": "transicao",
+          "texto": "A câmera sobe de volta e a maquete reaparece por baixo (dissolve com desfoque)."
+        }
+      ],
+      "saida": {
+        "tipo": "dissolver"
+      }
+    },
+    {
+      "id": "garcom",
+      "tipo": "frase",
+      "papel": "respiro",
+      "titulo": "O novo papel",
+      "dur": 8,
+      "ideia": "De volta à maquete, de perto: ninguém corre mais; o garçom está parado numa mesa, conversando, e a mesa acende.",
+      "camera": "Perto e baixa na mesa do meio; órbita lenta de 3° em volta dela.",
+      "quadros": [
+        {
+          "id": "inicio",
+          "rotulo": "Início",
+          "legenda": "A maquete de perto, ainda chegando",
+          "t": 0.3
+        },
+        {
+          "id": "fim",
+          "rotulo": "Fim",
+          "legenda": "O garçom na mesa do meio, a mesa acesa, o salão calmo",
+          "t": 2.6,
+          "aprovado": true
+        }
+      ],
+      "batidas": [
+        {
+          "t": 0,
+          "tipo": "camera",
+          "texto": "A câmera chega descendo na mesa do meio, assentando em 1 s."
+        },
+        {
+          "t": 0.5,
+          "tipo": "objeto",
+          "texto": "O garçom chega andando calmo e para na mesa com um assentamento curto."
+        },
+        {
+          "t": 1,
+          "tipo": "luz",
+          "texto": "A mesa acende do centro para fora, em âmbar."
+        },
+        {
+          "t": 1.5,
+          "tipo": "tipo",
+          "texto": "'Tempo pra atender de verdade' entra palavra a palavra; 'de verdade' acende."
+        },
+        {
+          "t": 3,
+          "tipo": "vida",
+          "texto": "Hold: o garçom inclina na direção do cliente; os clientes balançam um fio, como numa conversa."
+        },
+        {
+          "t": 4.5,
+          "tipo": "objeto",
+          "texto": "O cliente da direita ri: um balanço curto."
+        },
+        {
+          "t": 6,
+          "tipo": "luz",
+          "texto": "A luminária da mesa respira mais forte, uma vez."
+        },
+        {
+          "t": 7,
+          "tipo": "objeto",
+          "texto": "O garçom aponta para o passe: o prato da casa está saindo."
+        },
+        {
+          "t": 7.6,
+          "tipo": "transicao",
+          "texto": "A câmera recua acelerando e a maquete inteira aparece."
+        }
+      ],
+      "saida": {
+        "tipo": "avancar-desfocar"
+      }
+    },
+    {
+      "id": "giro",
+      "tipo": "montagem",
+      "papel": "prova",
+      "titulo": "O resultado",
+      "dur": 7,
+      "ideia": "A maquete inteira gira devagar como uma vitrine; as mesas acendem uma a uma e as três conquistas entram em pilha.",
+      "camera": "Longe e alta; a maquete gira 12° no plano todo, sem parar.",
+      "quadros": [
+        {
+          "id": "inicio",
+          "rotulo": "Início",
+          "legenda": "Duas mesas acesas; 'Menos erro'",
+          "t": 0.6
+        },
+        {
+          "id": "meio",
+          "rotulo": "Passo 2",
+          "legenda": "Seis mesas acesas; 'Mesa girando'",
+          "t": 1.6
+        },
+        {
+          "id": "fim",
+          "rotulo": "Fim",
+          "legenda": "A maquete inteira acesa, girando",
+          "t": 3,
+          "aprovado": true
+        }
+      ],
+      "batidas": [
+        {
+          "t": 0,
+          "tipo": "luz",
+          "texto": "As mesas acendem uma a uma, da frente para o fundo, em accelerando (150 → 60 ms)."
+        },
+        {
+          "t": 0.5,
+          "tipo": "tipo",
+          "texto": "'Menos erro' sai do desfoque."
+        },
+        {
+          "t": 1.5,
+          "tipo": "tipo",
+          "texto": "'Mesa girando' entra embaixo, na batida."
+        },
+        {
+          "t": 2.5,
+          "tipo": "tipo",
+          "texto": "'Equipe atendendo' entra e 'atendendo' acende âmbar; a última mesa acende junto."
+        },
+        {
+          "t": 3.5,
+          "tipo": "vida",
+          "texto": "Hold: a maquete gira devagar; as luminárias respiram em fases diferentes."
+        },
+        {
+          "t": 5,
+          "tipo": "objeto",
+          "texto": "Um cliente levanta da mesa da frente e outro senta: a mesa girando."
+        },
+        {
+          "t": 6,
+          "tipo": "luz",
+          "texto": "Um brilho atravessa 'atendendo' uma vez."
+        },
+        {
+          "t": 6.6,
+          "tipo": "transicao",
+          "texto": "Tudo esmaece até o preto quente (volta para você na câmera, no CTA)."
+        }
+      ],
+      "saida": {
+        "tipo": "esmaecer"
+      }
+    }
+  ],
+  "capa": {
+    "cena": "prato",
+    "quadro": "fim"
+  },
+  "storyboard": {
+    "revisao": 4,
+    "aprovadoEm": null
+  },
+  "versoes": [],
+  "criadoEm": "2026-12-14",
+  "cartaz": "Cardápio 3D vai tirar o emprego do seu garçom?"
+}

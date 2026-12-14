@@ -1,0 +1,5 @@
+/* vaievem — o salão lotado e o nó de luz. CSS natural = quadro aprovado (9:16). */
+.cena-vaievem { --luz-a-x: 50%; --luz-a-y: 30%; --luz-b-x: 40%; --luz-b-y: 70%; }
+.cena-vaievem .bloco-texto { position: absolute; left: 8cqw; right: 8cqw; top: 12cqh; text-align: center; }
+.cena-vaievem .frase { font-size: 13cqmin; }
+.cena-vaievem .r3-piso { top: 60%; }
