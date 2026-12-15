@@ -1,0 +1,17 @@
+import sys, os, bpy
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import restaurante as R
+bpy.ops.wm.read_factory_settings(use_empty=True)
+mt = R.M()
+R.mundo((0.02, 0.014, 0.01)); R.luz_geral(400)
+R.caixa('chao', (0, 0, -0.05), (10, 10, 0.1), R.mat_tabuas(), bisel=0)
+R.mesa('m', (0, 0.6, 0), mt)
+R.pessoa('cli', (0.0, 1.2, 0), 3.14159, mt, 'cliente', True, 1, 'conversa')
+R.cadeira('cad', (0, 1.38, 0), 0, mt)
+R.pessoa('g', (-0.9, 0.2, 0), 0.4, mt, 'garcom', False, 40, 'neutro')
+R.pessoa('c2', (0.95, 0.4, 0), -0.5, mt, 'cliente', False, 3, 'aceno')
+R.prato('pr', (0.15, 0.4, 0.778), mt, 1.0)
+R.luminaria('lum', (0, 0.6, 3.2), mt)
+R.camera((0.3, -3.2, 1.5), (0, 0.6, 0.9), lente=40)
+R.preparar_render(sys.argv[-1], 540, 960, 48)
+bpy.ops.render.render(write_still=True)
