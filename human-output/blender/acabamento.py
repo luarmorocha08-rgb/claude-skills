@@ -45,13 +45,19 @@ def gradiente(w, h):
     return g
 
 def texto(img, linhas):
-    W, H = img.size
-    tam = int(W * (0.115 if len(linhas) < 3 else 0.098))
+    sombra, camada = camadas_texto(img.size, linhas)
+    base = Image.alpha_composite(img.convert('RGBA'), sombra)
+    return Image.alpha_composite(base, camada).convert('RGB')
+
+def camadas_texto(tamanho, linhas, total=None, pular=0):
+    """devolve (sombra, letras) como camadas RGBA, para animar a entrada do texto"""
+    W, H = tamanho
+    tam = int(W * (0.115 if (total or len(linhas)) < 3 else 0.098))
     fonte = ImageFont.truetype(os.path.join(FONTES, 'InterDisplay-Regular.otf'), tam)
     entre = int(tam * 1.08)
-    y = int(H * 0.115)
-    sombra = Image.new('L', img.size, 0); ds = ImageDraw.Draw(sombra)
-    camada = Image.new('RGBA', img.size, (0, 0, 0, 0)); dc = ImageDraw.Draw(camada)
+    y = int(H * 0.115) + pular * entre
+    sombra = Image.new('L', tamanho, 0); ds = ImageDraw.Draw(sombra)
+    camada = Image.new('RGBA', tamanho, (0, 0, 0, 0)); dc = ImageDraw.Draw(camada)
     for linha, dest in linhas:
         largura = dc.textlength(linha, font=fonte) - tam * 0.03 * len(linha) * 0  # tracking natural da Inter Display
         x = (W - largura) / 2
@@ -62,9 +68,9 @@ def texto(img, linhas):
             dc.text((x, y), antes, font=fonte, fill=CREME + (255,))
             xd = x + dc.textlength(antes, font=fonte)
             wd = int(dc.textlength(dest, font=fonte)) + 4
-            mask = Image.new('L', img.size, 0); ImageDraw.Draw(mask).text((xd, y), dest, font=fonte, fill=255)
+            mask = Image.new('L', tamanho, 0); ImageDraw.Draw(mask).text((xd, y), dest, font=fonte, fill=255)
             gr = gradiente(wd, H)
-            full = Image.new('RGBA', img.size, (0, 0, 0, 0)); full.paste(gr, (int(xd), 0))
+            full = Image.new('RGBA', tamanho, (0, 0, 0, 0)); full.paste(gr, (int(xd), 0))
             full.putalpha(mask)
             camada = Image.alpha_composite(camada, full); dc = ImageDraw.Draw(camada)
             depois = linha[ini + len(dest):]
@@ -73,10 +79,8 @@ def texto(img, linhas):
             dc.text((x, y), linha, font=fonte, fill=CREME + (255,))
         y += entre
     sombra = sombra.filter(ImageFilter.GaussianBlur(tam * 0.18))
-    base = img.convert('RGBA')
-    preto = Image.new('RGBA', img.size, (8, 5, 3, 255)); preto.putalpha(sombra.point(lambda v: int(v * 0.75)))
-    base = Image.alpha_composite(base, preto)
-    return Image.alpha_composite(base, camada).convert('RGB')
+    preto = Image.new('RGBA', tamanho, (8, 5, 3, 255)); preto.putalpha(sombra.point(lambda v: int(v * 0.75)))
+    return preto, camada
 
 if __name__ == '__main__':
     ent, sai, cena = sys.argv[1:4]
