@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Reel 3D — Atendimento</title>
+<style>
+  html,body{margin:0;padding:0;width:1080px;height:1920px;overflow:hidden;background:#05070f;font-family:"Inter Display","Inter",sans-serif;}
+  #stage{position:absolute;inset:0;}
+  canvas{display:block;}
+  .abs{position:absolute;}
+  #fade{inset:0;background:#000;opacity:0;pointer-events:none;}
+  #vignette{inset:0;background:radial-gradient(ellipse at 50% 45%,rgba(0,0,0,0) 55%,rgba(0,0,0,.55) 100%);pointer-events:none;}
+  #clock{left:60px;top:70px;padding:16px 30px 16px 26px;border-radius:999px;background:rgba(8,12,28,.72);border:2px solid rgba(255,255,255,.18);color:#fff;font-size:56px;font-weight:800;letter-spacing:1px;display:flex;align-items:center;gap:18px;font-variant-numeric:tabular-nums;backdrop-filter:blur(6px);}
+  #clock .dot{width:26px;height:26px;border-radius:50%;background:#ffd166;box-shadow:0 0 18px #ffd166;}
+  #clock.night .dot{background:#9fb4ff;box-shadow:0 0 18px #9fb4ff;}
+  #clock .lbl{font-size:26px;font-weight:600;opacity:.7;letter-spacing:2px;text-transform:uppercase;}
+  #badge{right:60px;top:86px;padding:12px 24px;border-radius:12px;background:rgba(255,255,255,.12);border:2px solid rgba(255,255,255,.35);color:#fff;font-size:26px;font-weight:700;letter-spacing:4px;}
+  #caption{left:60px;right:60px;top:200px;text-align:center;color:#fff;font-size:80px;line-height:1.08;font-weight:900;letter-spacing:-1px;text-shadow:0 6px 30px rgba(0,0,0,.75),0 2px 4px rgba(0,0,0,.9);}
+  #caption .y{color:#ffd166}#caption .g{color:#4ff0a0}#caption .r{color:#ff6b6b}
+  #caption .sub{display:block;font-size:44px;font-weight:600;opacity:.85;margin-top:18px;letter-spacing:0;}
+  /* chat */
+  #chat{left:110px;width:860px;bottom:130px;height:600px;border-radius:46px;overflow:hidden;background:#0b141a;box-shadow:0 30px 80px rgba(0,0,0,.6);border:3px solid rgba(255,255,255,.08);display:flex;flex-direction:column;}
+  #chat .hd{height:118px;flex:none;background:#1f2c34;display:flex;align-items:center;gap:22px;padding:0 30px;color:#e9edef;}
+  #chat .av{width:72px;height:72px;border-radius:50%;background:#3b8b6e;display:flex;align-items:center;justify-content:center;font-size:34px;font-weight:800;color:#fff;}
+  #chat .nm{font-size:36px;font-weight:700;}
+  #chat .st{font-size:25px;opacity:.7;margin-top:4px;}
+  #chat .body{flex:1;display:flex;flex-direction:column;justify-content:flex-end;padding:20px 26px 26px;gap:14px;overflow:hidden;background:#0b141a;}
+  .msg{max-width:78%;padding:16px 22px 12px;border-radius:24px;font-size:33px;line-height:1.22;color:#e9edef;position:relative;transform-origin:bottom;}
+  .msg.out{align-self:flex-end;background:#005c4b;border-bottom-right-radius:8px;}
+  .msg.in{align-self:flex-start;background:#202c33;border-bottom-left-radius:8px;}
+  .msg .tm{display:block;text-align:right;font-size:22px;opacity:.65;margin-top:6px;}
+  .msg .tag{display:inline-block;font-size:22px;font-weight:700;color:#4ff0a0;margin-bottom:6px;letter-spacing:1px;}
+  .sys{align-self:center;background:#182229;color:#ffd166;font-size:26px;padding:10px 22px;border-radius:14px;font-weight:600;}
+  /* summary card */
+  #summary{left:110px;width:860px;bottom:150px;border-radius:40px;background:#f6f7fb;color:#111827;padding:40px 46px;box-shadow:0 30px 80px rgba(0,0,0,.55);}
+  #summary .t1{font-size:28px;font-weight:700;letter-spacing:3px;color:#0f9d68;text-transform:uppercase;}
+  #summary .t2{font-size:46px;font-weight:900;margin:10px 0 26px;}
+  #summary .row{display:flex;justify-content:space-between;font-size:34px;padding:14px 0;border-top:2px solid #e3e6ee;}
+  #summary .row b{font-weight:800;text-align:right}
+  #summary .row span{color:#6b7280}
+  #summary .ft{margin-top:20px;font-size:28px;color:#374151;background:#e8fff4;border-radius:16px;padding:16px 20px;}
+  /* menu */
+  #menu{left:150px;width:780px;bottom:220px;border-radius:30px;background:#202c33;color:#cfd8dc;padding:36px 44px;font-size:40px;line-height:1.6;font-family:"DejaVu Sans Mono",monospace;box-shadow:0 30px 80px rgba(0,0,0,.6);}
+  #menu .strike{position:absolute;left:20px;top:50%;height:16px;background:#ff4d4d;border-radius:8px;transform:rotate(-8deg);box-shadow:0 0 20px rgba(255,77,77,.8);}
+  /* notif */
+  #notif{left:90px;width:900px;top:560px;border-radius:34px;background:rgba(246,247,251,.96);color:#111;padding:28px 34px;display:flex;gap:26px;align-items:center;box-shadow:0 20px 60px rgba(0,0,0,.45);}
+  #notif .ic{width:84px;height:84px;border-radius:22px;background:#0f9d68;color:#fff;display:flex;align-items:center;justify-content:center;font-size:48px;font-weight:900;flex:none;}
+  #notif .a{font-size:26px;color:#6b7280;font-weight:600}
+  #notif .b{font-size:36px;font-weight:800;margin-top:4px}
+  /* rewind */
+  #rewind{inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(255,255,255,.05) 0 3px,rgba(0,0,0,0) 3px 7px);}
+  #rwicon{left:0;right:0;top:880px;text-align:center;font-size:170px;color:rgba(255,255,255,.9);font-weight:900;letter-spacing:-30px;text-shadow:0 0 40px rgba(120,200,255,.8);}
+  /* CTA */
+  #cta{inset:0;display:flex;flex-direction:column;align-items:center;color:#fff;text-align:center;}
+  #cta .c1{margin-top:250px;font-size:76px;font-weight:800;}
+  #cta .c2{margin-top:10px;font-size:118px;font-weight:900;letter-spacing:-2px;padding:20px 50px;border-radius:30px;background:linear-gradient(90deg,#11c27a,#4ff0a0);color:#04150d;box-shadow:0 20px 70px rgba(79,240,160,.45);}
+  #cta .c3{margin-top:34px;font-size:48px;font-weight:600;line-height:1.25;opacity:.92;}
+  #cta .arrow{margin-top:10px;font-size:150px;font-weight:900;color:#4ff0a0;text-shadow:0 0 40px rgba(79,240,160,.7);}
+  #cta .handle{position:absolute;bottom:120px;left:0;right:0;font-size:46px;font-weight:700;opacity:.85;}
+  .hide{display:none!important;}
+</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js"}}</script>
+</head>
+<body>
+<div id="stage"></div>
+<div id="vignette" class="abs"></div>
+<div id="rewind" class="abs hide"></div>
+<div id="rwicon" class="abs hide">◀◀</div>
+<div id="clock" class="abs night"><div class="dot"></div><span id="clockT">22:47</span><span class="lbl" id="clockL">noite</span></div>
+<div id="badge" class="abs">SIMULAÇÃO</div>
+<div id="caption" class="abs"></div>
+<div id="chat" class="abs hide"><div class="hd"><div class="av" id="chatAv">M</div><div><div class="nm" id="chatNm"></div><div class="st" id="chatSt"></div></div></div><div class="body" id="chatBody"></div></div>
+<div id="summary" class="abs hide">
+  <div class="t1">Resumo da assistente</div>
+  <div class="t2">Novo cliente agendado</div>
+  <div class="row"><span>Cliente</span><b>Lucas</b></div>
+  <div class="row"><span>Problema</span><b>Split 12 mil não gela</b></div>
+  <div class="row"><span>Bairro</span><b>Jardim América</b></div>
+  <div class="row"><span>Horário</span><b>Amanhã, 8h30</b></div>
+  <div class="ft">Saiu do roteiro? Ela passa a conversa pra você.</div>
+</div>
+<div id="menu" class="abs hide">Digite 1 para orçamento<br>Digite 2 para horários<br>Digite 3 para atendente<div class="strike" id="strike"></div></div>
+<div id="notif" class="abs hide"><div class="ic">✓</div><div><div class="a">Enquanto você dormia</div><div class="b">Lucas agendado · 8h30 · Jardim América</div></div></div>
+<div id="cta" class="abs hide">
+  <div class="c1">Comenta</div>
+  <div class="c2">ATENDIMENTO</div>
+  <div class="c3">que eu te mostro como isso<br>fica no seu negócio</div>
+  <div class="arrow" id="ctaArrow">↓</div>
+  <div class="handle">@ramosraul.ia</div>
+</div>
+<div id="fade" class="abs"></div>
+<script type="module" src="./scene.js"></script>
+</body>
+</html>
