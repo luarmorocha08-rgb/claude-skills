@@ -29,7 +29,10 @@ for frase in rot["frases"]:
             pal.append({"seg": sid, "w": w.replace('"', ''), "n": norm(w)})
 
 m = WhisperModel("small", device="cpu", compute_type="int8")
-segs, _ = m.transcribe(str(AUD / "voz.wav"), language="pt", word_timestamps=True, vad_filter=False)
+import subprocess as _sp, numpy as _np
+_raw = _sp.run(["ffmpeg","-loglevel","error","-i",str(AUD / "voz.wav"),"-ar","16000","-ac","1","-f","f32le","-"],capture_output=True,check=True).stdout
+_a16 = _np.frombuffer(_raw, dtype=_np.float32)
+segs, _ = m.transcribe(_a16, language="pt", word_timestamps=True, vad_filter=False)
 ws = [(norm(x.word), x.start, x.end) for s in segs for x in s.words]
 ws = [w for w in ws if w[0]]
 print("whisper:", " ".join(w[0] for w in ws))
@@ -62,7 +65,7 @@ with wave.open(str(AUD / "voz.wav")) as wv:
 dur = len(x) / sr
 FIM = int(round(dur * FPS)) + rot.get("respiro", 30)
 hop = sr // FPS
-amp = np.array([np.sqrt(np.mean(x[i * hop:(i + 1) * hop] ** 2) + 1e-12) for i in range(FIM)])
+amp = np.array([np.sqrt(np.mean(x[i * hop:(i + 1) * hop] ** 2) + 1e-12) if len(x[i * hop:(i + 1) * hop]) else 0.0 for i in range(FIM)])
 amp = np.clip(amp / (np.percentile(amp, 95) + 1e-9), 0, 1)
 
 fr = lambda s: int(round(s * FPS))

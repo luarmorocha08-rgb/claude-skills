@@ -9,7 +9,7 @@ import { ChipTexto, Fundo, Moldura } from "./Quadro";
  * verde), sem boneco embaixo porque o vídeo é só animação: a folha CAIXA FECHADO com a moldura vermelha e o
  * relógio 15:02 (cena C). O feed mostra de y 285 a 1635.
  */
-const CAPA = { cena: "E", frame: 40, sobe: 40, linhas: ["22H47 → 8H", "= VENDA PERDIDA"] };
+const CAPA = { cena: "E", frame: 40, sobe: 0, linhas: ["22H47 → 8H", "= VENDA PERDIDA"] };
 
 export const Capa: React.FC = () => {
   const fontes = useFontes();
