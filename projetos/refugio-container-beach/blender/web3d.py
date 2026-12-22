@@ -134,6 +134,7 @@ def smooth(b):
         for _ in range(1 if mn == 'calcada' else 3): x = .5*x+.5*np.stack([np.bincount(i, x[j, q], m_) for q in range(3)], 1)/dg_
         out[lo_:hi_] = x[g_]
     return out
+import base64
 from PIL import Image
 LV = {}; RNG = {'dia': 4.0, 'noite': 4.0}
 for mode, shot in (('dia', '04_piscina'), ('noite', '07a_noite_piscina')):
@@ -180,6 +181,6 @@ meta['copa'] = {'p': put(v.reshape(-1).astype('f4')), 'i': put(np.array(tri(f), 
 tint = {}
 for m in mats:
     b = next(n for n in bpy.data.materials[m].node_tree.nodes if n.type == 'BSDF_PRINCIPLED'); tint[m] = [round(x, 4) for x in b.inputs['Base Color'].default_value[:3]]
-meta['cor'] = tint; meta['bytes'] = len(blob); json.dump(meta, open(OUT+'/cena.json', 'w'), separators=(',', ':')); open(OUT+'/cena.bin', 'wb').write(blob)
+meta['cor'] = tint; b64 = base64.b64encode(blob).decode(); meta['bytes'] = len(b64)+2; json.dump(meta, open(OUT+'/cena.json', 'w'), separators=(',', ':')); json.dump(b64, open(OUT+'/geometria.json', 'w'))  # texto: links publicos nao servem .bin
 [os.remove(OUT+x) for x in ('/_in.exr', '/_out.exr') if os.path.exists(OUT+x)]
 print('bin MB', len(blob)/1e6)

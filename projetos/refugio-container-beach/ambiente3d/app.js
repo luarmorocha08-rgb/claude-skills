@@ -83,9 +83,9 @@ const glass=new T.ShaderMaterial({transparent:true,depthWrite:false,side:T.Doubl
 // ---- carga
 const img=(u,rep)=>new Promise((ok,no)=>new T.TextureLoader().load(u,t=>{if(rep){t.wrapS=t.wrapT=T.RepeatWrapping;t.colorSpace=T.SRGBColorSpace;t.anisotropy=8}else{t.generateMipmaps=false;t.minFilter=T.LinearFilter}ok(t)},undefined,no));
 async function load(){
-  const J=await(await fetch('cena.json')).json(), tot=J.bytes||10e6, rs=await fetch('cena.bin'); if(!rs.ok)throw 0; const rd=rs.body.getReader(), ch=[]; let n=0;
+  const J=await(await fetch('cena.json')).json(), tot=J.bytes||10e6, rs=await fetch('geometria.json'); if(!rs.ok)throw 0; const rd=rs.body.getReader(), ch=[]; let n=0;
   for(;;){const{done,value}=await rd.read();if(done)break;ch.push(value);n+=value.length;$('bar').firstChild.style.width=Math.min(94,n/tot*94)+'%';$('msg').textContent=`Carregando ${(n/1e6).toFixed(1).replace('.',',')} de ${(tot/1e6).toFixed(1).replace('.',',')} MB`}
-  const B=new Uint8Array(n);let o=0;for(const c of ch){B.set(c,o);o+=c.length} const buf=B.buffer;
+  const s=atob(await new Blob(ch).text().then(JSON.parse)),B=new Uint8Array(s.length);for(let i=0;i<s.length;i++)B[i]=s.charCodeAt(i);const buf=B.buffer;
   const names=[...new Set(Object.values(TEX).map(t=>t[0]))], tx={}; const [lD,lN]=(await Promise.all([img('luz_dia.webp'),img('luz_noite.webp'),...names.map(async k=>{tx[k]=await img(k+'.webp',1)})]));
   const ud={value:lD},un={value:lN},A=(C,r,s,nm)=>new T.BufferAttribute(new C(buf,r[0],r[1]),s,nm), [b0,bs]=J.pos;
   const EM={lampada:[5,3.4,1.9],luz_difusa:[3.4,2.4,1.4],brasa:[4,.9,.12]};
