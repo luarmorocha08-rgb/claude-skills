@@ -1,0 +1,20 @@
+{
+  "A": [["@0", 0, "whoosh"], ["dez", -3, "pop_grave"], ["chamou", -2, "pop"]],
+  "B": [["@0", 0, "whoosh"], ["@4", 0, "tique"], ["@10", 0, "tique"], ["@16", 0, "tique"], ["manhã", -2, "pop_grave"]],
+  "C": [["@0", 0, "whoosh"], ["comprado", -4, "pop"], ["concorrente", -2, "carimbo"]],
+  "D": [["@0", 0, "pop"], ["preço", 0, "risco"], ["qualidade", 2, "risco"]],
+  "E": [["@0", 0, "whoosh"], ["demora", -2, "carimbo"]],
+  "F": [["@0", 0, "whoosh_grande"], ["noite", -2, "tique"]],
+  "G": [["IA", -2, "whoosh"], ["IA", 0, "ding_agudo"], ["atendendo", 0, "pop"]],
+  "H": [["@0", 0, "pop"], ["hora", -4, "pop"], ["hora", 0, "ding"]],
+  "I": [["@0", 0, "pop"], ["assistente", -2, "pop"], ["gente", 0, "ding"]],
+  "J": [["@0", 0, "whoosh"], ["serviço", -3, "pop"], ["serviço", 4, "pop"], ["bairro", -3, "pop"], ["bairro", 4, "pop"], ["horário", -3, "pop"], ["horário", 4, "pop"]],
+  "K": [["@0", 0, "whoosh"], ["Agenda", 0, "carimbo"], ["você", -4, "pop"]],
+  "L": [["@0", 0, "whoosh"], ["@3", 0, "tecla"], ["@7", 0, "tecla"], ["@11", 0, "tecla"], ["resumido", -2, "ding"]],
+  "M": [["@0", 0, "pop"], ["roteiro", 0, "pop"], ["passa", 0, "whoosh"], ["passa", 8, "pop_grave"]],
+  "N": [["@0", 0, "pop"], ["digite", 0, "risco"], ["digite", 5, "pop_grave"]],
+  "O": [["@0", 0, "whoosh"], ["vendendo", -8, "pop"], ["vendendo", -2, "pop"], ["vendendo", 4, "ding"]],
+  "P": [["@0", 0, "whoosh"], ["dorme", -3, "ding_agudo"]],
+  "Q": [["@0", 0, "whoosh_grande"], ["@3", 0, "pop"], ["ATENDIMENTO", -6, "tecla"], ["ATENDIMENTO", -2, "tecla"], ["ATENDIMENTO", 2, "tecla"], ["ATENDIMENTO", 6, "tecla"]],
+  "R": [["@4", 0, "whoosh"], ["negócio", -2, "pop"], ["fim", -10, "ding"]]
+}
