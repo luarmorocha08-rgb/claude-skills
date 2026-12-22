@@ -572,7 +572,7 @@ def look(p,t,lens): CO.location=p; CO.rotation_euler=(Vector(t)-Vector(p)).to_tr
 # nome: (pos, alvo, lente, (w,h), modo, ocultar, exposicao)
 # nome: (pos, alvo, lente, (w,h), modo, ocultar, exposicao, balanco de branco K)
 SHOTS={
- '02a_aerea':((15.5,-8.5,24),(2.6,11.3,0),52,(1400,1700),'dia',['entorno'],0,6500),
+ '02a_aerea':((15.5,-8.5,24),(2.0,10.9,0),46,(1400,1700),'dia',['entorno'],0,6500),
  '02b_topo_sem_coberturas':((2.5,12.5,60),(2.5,12.5,0),0,(720,1900),'dia',['entorno','cobertura','teto','pergola'],0,6500),
  '03_entrada':((4.05,-4.3,1.6),(2.75,1.2,1.42),24,(1800,1200),'dia',[],.1,6500),
  '03b_jardim_ducha':((3.55,5.60,1.75),(2.25,.6,.95),19,(1800,1200),'dia',[],.35,6000),
@@ -582,7 +582,7 @@ SHOTS={
  '06b_suite2_estar':((2.02,22.25,1.62),(1.25,19.4,1.15),15,(1800,1200),'dia',[],2.1,4800),
  '06c_patio_suite2':((3.62,23.50,1.70),(3.35,19.4,1.0),18,(1800,1200),'dia',[],.35,5800),
  '07a_noite_piscina':((4.50,1.0,1.75),(1.75,5.6,.75),18,(1800,1200),'noite',[],.35,5300),
- '07b_noite_aerea':((13.5,-7.5,17.5),(2.5,9.2,0),46,(1400,1700),'noite',['entorno'],.6,5400),
+ '07b_noite_aerea':((13.5,-7.5,17.5),(1.7,8.9,0),39,(1400,1700),'noite',['entorno'],.6,5400),
  '07c_noite_patio':((3.62,23.50,1.70),(3.35,19.4,1.05),18,(1800,1200),'noite',[],.35,5300),
 }
 MOON=sun(.10,-60,50,(.55,.70,1)); COL['sol'].objects.unlink(MOON); col('lua').objects.link(MOON)
