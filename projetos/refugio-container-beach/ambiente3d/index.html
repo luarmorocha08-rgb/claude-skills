@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Refúgio em 3D</title>
+<meta name="claude:search" content="Ambiente 3D navegável de uma pequena hospedagem em containers, em terreno de 5 por 25 metros. A pessoa caminha pela entrada, piscina, área gourmet e suítes, alterna entre dia e noite e vê o terreno de cima com ou sem cobertura. Também chamado de tour virtual, maquete eletrônica ou passeio 3D.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}html,body{height:100%;margin:0;overflow:hidden;background:#0c4a50;color:#fff;font:16px/1.4 Jost,"Century Gothic",Futura,sans-serif}
+canvas#c{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab;outline:none}canvas#c:active{cursor:grabbing}
+button{font:500 16px/1 Jost,sans-serif;color:#fff;background:#0c3f45e6;border:0;border-radius:8px;min-height:44px;padding:0 15px;cursor:pointer;white-space:nowrap;flex:none}
+button:hover{background:#14626a}button[aria-pressed=true],button[aria-current=true]{background:#fff;color:#0c3f45}button:focus-visible{outline:3px solid #ffb88f;outline-offset:2px}
+#top{position:fixed;top:0;left:0;right:0;display:flex;gap:8px;padding:max(12px,env(safe-area-inset-top)) max(12px,env(safe-area-inset-right)) 0 max(12px,env(safe-area-inset-left));align-items:flex-start;flex-wrap:wrap;pointer-events:none}#top>*{pointer-events:auto}
+#map{width:210px;height:44px;background:#0c3f45e6;border-radius:8px;padding:0;overflow:hidden;margin-right:auto}#map svg{display:block;width:100%;height:100%}
+#bot{position:fixed;left:0;right:0;bottom:0;padding:0 0 max(12px,env(safe-area-inset-bottom))}#rooms{display:flex;gap:8px;overflow-x:auto;padding:4px max(12px,env(safe-area-inset-left));scrollbar-width:none}#rooms::-webkit-scrollbar{display:none}@media(min-width:900px){#rooms{justify-content:center}}
+#hint{position:fixed;left:50%;bottom:84px;transform:translateX(-50%);background:#0c3f45e6;border-radius:8px;padding:9px 15px;text-align:center;width:max-content;max-width:calc(100vw - 24px);pointer-events:none;transition:opacity .5s}
+#joy{position:fixed;left:22px;bottom:92px;width:116px;height:116px;border-radius:50%;background:#0c3f4599;border:2px solid #ffffff80;touch-action:none;display:none}#joy i{position:absolute;left:33px;top:33px;width:46px;height:46px;border-radius:50%;background:#fff;pointer-events:none}@media(max-width:480px){#map{width:128px}button{padding:0 11px;font-size:15px}}@media(pointer:coarse){#joy{display:block}#hint{bottom:222px}}
+.air #joy{display:none}#roof{display:none}.air #roof{display:block}
+#load{position:fixed;inset:0;background:#0c4a50;display:grid;place-content:center;gap:16px;padding:24px;text-align:center;transition:opacity .5s}#load h1{font:500 clamp(32px,6vw,52px)/1.05 Jost,sans-serif;margin:0}#load p{margin:0;font-size:17px}#bar{height:8px;border-radius:4px;background:#ffffff30;overflow:hidden}#bar i{display:block;height:100%;width:0;background:#f0936d}
+#fade{position:fixed;inset:0;background:#0b1c1e;opacity:0;pointer-events:none;transition:opacity .18s}
+</style></head><body>
+<canvas id="c" tabindex="0" aria-label="Ambiente 3D do Refúgio Container Beach. Setas ou W A S D andam, arrastar olha ao redor."></canvas><div id="fade"></div>
+<div id="top"><button id="map" aria-label="Mapa do terreno: toque para ir a um ponto"><svg viewBox="-.6 -.5 26.2 6" preserveAspectRatio="xMidYMid meet"><rect width="25" height="5" fill="#e8dcc6"/><rect x="1.75" y=".5" width="4" height="2.2" fill="#3fb3bb"/><rect x="5.9" width="6.65" height="5" fill="#c9a77c"/><rect x="7.8" y="1.45" width="2.83" height="1.55" fill="#1f7a5c"/><path d="M12.58 .15h6.06v2.44h-6.06zM18.74 .15h6.06v2.44h-6.06z" fill="#8a5a34"/><rect x="13.75" y="3.72" width="4.94" height=".1" fill="#8a5a34"/><rect width="25" height="5" fill="none" stroke="#fff" stroke-width=".25"/><g id="me"><path d="M0-1.3 .8 .9 0 .45-.8 .9z" fill="#d8431a" stroke="#fff" stroke-width=".25"/></g></svg></button>
+<button id="roof" aria-pressed="false">Cobertura</button><button id="air">Ver de cima</button><button id="night">Noite</button></div>
+<div id="joy" aria-hidden="true"><i></i></div><div id="hint"></div><div id="bot"><div id="rooms"></div></div>
+<div id="load"><h1>Refúgio Container Beach</h1><p id="msg">Preparando o ambiente 3D</p><div id="bar"><i></i></div></div>
+<script src="three.min.js"></script><script src="mundo.js"></script><script src="app.js"></script></body></html>

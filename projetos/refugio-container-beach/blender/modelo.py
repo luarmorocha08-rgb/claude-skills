@@ -153,11 +153,11 @@ def boxes(name, L, m, bevel=0):
     for (x0,x1,y0,y1,z0,z1) in L:
         k = len(V); V += [(x0,y0,z0),(x1,y0,z0),(x1,y1,z0),(x0,y1,z0),(x0,y0,z1),(x1,y0,z1),(x1,y1,z1),(x0,y1,z1)]
         F += [tuple(i+k for i in f) for f in BF]
-    return mesh(name, V, F, m, bevel=bevel)
+    o = mesh(name, V, F, m, bevel=bevel); o['lm'] = 1; return o      # 'lm': recebe mapa de luz no ambiente 3D
 def box(n, x0,x1,y0,y1,z0,z1, m, bevel=.004): return boxes(n, [(x0,x1,y0,y1,z0,z1)], m, bevel)
 def soft(n, x0,x1,y0,y1,z0,z1, m, r=.04, rot=None):
     cx,cy,cz = (x0+x1)/2,(y0+y1)/2,(z0+z1)/2; o = boxes(n, [(x0-cx,x1-cx,y0-cy,y1-cy,z0-cz,z1-cz)], m); o.location = (cx,cy,cz)
-    b = o.modifiers.new('b','BEVEL'); b.width = min(r, min(x1-x0,y1-y0,z1-z0)*.49); b.segments = 5
+    o['lm'] = 0; b = o.modifiers.new('b','BEVEL'); b.width = min(r, min(x1-x0,y1-y0,z1-z0)*.49); b.segments = 5
     o.data.polygons.foreach_set('use_smooth', [True]*6)
     if rot: o.rotation_euler = rot
     return o
