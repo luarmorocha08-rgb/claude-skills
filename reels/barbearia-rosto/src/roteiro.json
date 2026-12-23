@@ -1,0 +1,318 @@
+{
+ "frases": [
+  [
+   [
+    "a1",
+    "Essa barbearia fatura quanto por mês?"
+   ]
+  ],
+  [
+   [
+    "a2",
+    "Se o dono da barbearia não sabe,"
+   ],
+   [
+    "a3",
+    "ele está perdendo dinheiro e nem percebe."
+   ]
+  ],
+  [
+   [
+    "b1",
+    "Olha essa terça, 3 da tarde,"
+   ],
+   [
+    "b2",
+    "uma cadeira ficou vazia e ninguém viu."
+   ]
+  ],
+  [
+   [
+    "c1",
+    "Na outra, tinha cliente marcado"
+   ],
+   [
+    "c2",
+    "que esqueceu e ninguém avisou."
+   ]
+  ],
+  [
+   [
+    "d1",
+    "E aquele que vinha todo mês,"
+   ],
+   [
+    "d2",
+    "sumiu e ninguém chamou de volta."
+   ]
+  ],
+  [
+   [
+    "e1",
+    "Agora a mesma barbearia com sistema."
+   ]
+  ],
+  [
+   [
+    "f1",
+    "O cliente marca sozinho pelo celular,"
+   ],
+   [
+    "f2",
+    "recebe um lembrete no WhatsApp"
+   ],
+   [
+    "f3",
+    "e para de esquecer."
+   ]
+  ],
+  [
+   [
+    "g1",
+    "E o dono vê tudo."
+   ]
+  ],
+  [
+   [
+    "g2",
+    "Ticket médio,"
+   ],
+   [
+    "g3",
+    "serviço que mais vende,"
+   ],
+   [
+    "g4",
+    "barbeiro que mais fatura"
+   ],
+   [
+    "g5",
+    "e os horários que mais ficam vazios."
+   ]
+  ],
+  [
+   [
+    "h1",
+    "Se terça à tarde tá parado,"
+   ],
+   [
+    "h2",
+    "é ali que entra a promoção."
+   ]
+  ],
+  [
+   [
+    "i1",
+    "E tem mais."
+   ]
+  ],
+  [
+   [
+    "i2",
+    "O sistema acha o cliente que sumiu"
+   ],
+   [
+    "i3",
+    "e chama ele de volta, sozinho."
+   ]
+  ],
+  [
+   [
+    "j1",
+    "Barbearia cheia não é sorte,"
+   ],
+   [
+    "j2",
+    "é número na tela."
+   ]
+  ],
+  [
+   [
+    "k1",
+    "Comenta BARBEARIA que eu te mostro como fica na sua."
+   ]
+  ]
+ ],
+ "cenas": [
+  {
+   "id": "A",
+   "segs": [
+    "a1"
+   ],
+   "mundo": "papel",
+   "faixa": "cartao"
+  },
+  {
+   "id": "B",
+   "segs": [
+    "a2"
+   ],
+   "mundo": "papel",
+   "faixa": "cartao"
+  },
+  {
+   "id": "C",
+   "segs": [
+    "a3"
+   ],
+   "mundo": "papel",
+   "faixa": "cartao"
+  },
+  {
+   "id": "D",
+   "segs": [
+    "b1"
+   ],
+   "mundo": "papel",
+   "faixa": "cartao"
+  },
+  {
+   "id": "E",
+   "segs": [
+    "b2"
+   ],
+   "mundo": "papel",
+   "faixa": "cartao"
+  },
+  {
+   "id": "F",
+   "segs": [
+    "c1"
+   ],
+   "mundo": "papel",
+   "faixa": "cartao"
+  },
+  {
+   "id": "G",
+   "segs": [
+    "c2"
+   ],
+   "mundo": "papel",
+   "faixa": "cartao"
+  },
+  {
+   "id": "H",
+   "segs": [
+    "d1"
+   ],
+   "mundo": "papel",
+   "faixa": "cartao"
+  },
+  {
+   "id": "I",
+   "segs": [
+    "d2"
+   ],
+   "mundo": "papel",
+   "faixa": "cartao"
+  },
+  {
+   "id": "J",
+   "segs": [
+    "e1"
+   ],
+   "mundo": "papel",
+   "faixa": "cartao"
+  },
+  {
+   "id": "K",
+   "segs": [
+    "f1"
+   ],
+   "mundo": "papel",
+   "faixa": "cheia"
+  },
+  {
+   "id": "L",
+   "segs": [
+    "f2"
+   ],
+   "mundo": "papel",
+   "faixa": "cartao"
+  },
+  {
+   "id": "M",
+   "segs": [
+    "f3"
+   ],
+   "mundo": "papel",
+   "faixa": "cartao"
+  },
+  {
+   "id": "N",
+   "segs": [
+    "g1",
+    "g2",
+    "g3"
+   ],
+   "mundo": "papel",
+   "faixa": "cheia"
+  },
+  {
+   "id": "P",
+   "segs": [
+    "g4"
+   ],
+   "mundo": "papel",
+   "faixa": "cartao"
+  },
+  {
+   "id": "Q",
+   "segs": [
+    "g5"
+   ],
+   "mundo": "papel",
+   "faixa": "cartao"
+  },
+  {
+   "id": "R",
+   "segs": [
+    "h1",
+    "h2"
+   ],
+   "mundo": "papel",
+   "faixa": "cartao"
+  },
+  {
+   "id": "T",
+   "segs": [
+    "i1",
+    "i2"
+   ],
+   "mundo": "papel",
+   "faixa": "cartao"
+  },
+  {
+   "id": "U",
+   "segs": [
+    "i3"
+   ],
+   "mundo": "papel",
+   "faixa": "cheia"
+  },
+  {
+   "id": "V",
+   "segs": [
+    "j1"
+   ],
+   "mundo": "papel",
+   "faixa": "cartao"
+  },
+  {
+   "id": "W",
+   "segs": [
+    "j2"
+   ],
+   "mundo": "papel",
+   "faixa": "cartao"
+  },
+  {
+   "id": "X",
+   "segs": [
+    "k1"
+   ],
+   "mundo": "papel",
+   "faixa": "cartao"
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "titulo": {
+  "y": 285,
+  "cor": "#fff1dc",
+  "lado": "#d2461f",
+  "destaque": "#ffb81c",
+  "ladoDestaque": "#a8380f",
+  "palavras": [
+   "QUANTO",
+   "NÃO",
+   "DINHEIRO",
+   "PERCEBE",
+   "15H",
+   "VAZIA",
+   "ESQUECEU",
+   "MÊS",
+   "SUMIU",
+   "NINGUÉM",
+   "SISTEMA",
+   "SOZINHO",
+   "WHATSAPP",
+   "OCUPADA",
+   "PAINEL",
+   "TICKET",
+   "VENDE",
+   "FATURA",
+   "VAZIO",
+   "PARADA",
+   "PROMOÇÃO",
+   "MAIS",
+   "30",
+   "VOLTA",
+   "SORTE",
+   "NÚMERO",
+   "BARBEARIA"
+  ]
+ },
+ "legenda": {
+  "y": 1418,
+  "tamanho": 74,
+  "cor": "#ffffff",
+  "ativa": "#ffc62e",
+  "contorno": "rgba(14,10,26,.92)"
+ },
+ "trocas": {
+  "trinta dias": "30 dias"
+ },
+ "personagem": {},
+ "capa": {
+  "tipo": "clara",
+  "etiquetas": [
+   {
+    "texto": "ESSA CADEIRA",
+    "y": 290
+   }
+  ],
+  "linhas": [
+   "FATURA",
+   "QUANTO?"
+  ],
+  "tamanhos": [
+   1.45,
+   1.72
+  ],
+  "linhaDestaque": 1,
+  "y": 595,
+  "cores": {
+   "fundo": "#eeece9",
+   "grade": "#e6e4e0",
+   "etiqueta": "#353332",
+   "texto": "#3b3938",
+   "textoLado": "#a9a49b",
+   "destaque": "#3f9159",
+   "destaqueLado": "#245236"
+  }
+ }
+}

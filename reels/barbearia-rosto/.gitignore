@@ -1,0 +1,14 @@
+node_modules/
+public/
+audio/
+entrega/
+out/
+src/dados.ts
+src/rosto.ts
+# kit da skill edicao-2 (de terceiros, fica fora do repositório público)
+src/base.ts
+src/legenda.ts
+src/roteiro.ts
+src/Quadro.tsx
+src/Reel.tsx
+src/Capa.tsx
