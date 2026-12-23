@@ -1,0 +1,69 @@
+{
+ "titulo": {
+  "y": 285,
+  "cor": "#fff1dc",
+  "lado": "#d2461f",
+  "destaque": "#ffb81c",
+  "ladoDestaque": "#a8380f",
+  "palavras": [
+   "EMPREGO",
+   "ODEIA",
+   "CHEIA",
+   "WHATSAPP",
+   "LARGA",
+   "CADERNO",
+   "RETORNO",
+   "OUTRO",
+   "MESMA",
+   "LIVRE",
+   "AGENDADO",
+   "SOZINHO",
+   "PUDER",
+   "REMARCA",
+   "VOLTA",
+   "VOCÊ",
+   "SISTEMA",
+   "GENTE",
+   "CONTRATE",
+   "EQUIPE",
+   "AGENDA"
+  ]
+ },
+ "legenda": {
+  "y": 1418,
+  "tamanho": 74,
+  "cor": "#ffffff",
+  "ativa": "#ffc62e",
+  "contorno": "rgba(14,10,26,.92)"
+ },
+ "trocas": {},
+ "personagem": {},
+ "capa": {
+  "tipo": "clara",
+  "etiquetas": [
+   {
+    "texto": "SUA RECEPCIONISTA ODEIA",
+    "y": 290
+   }
+  ],
+  "linhas": [
+   "TIRA ISSO",
+   "DELA"
+  ],
+  "tamanhos": [
+   1.25,
+   2.6
+  ],
+  "linhaDestaque": 1,
+  "y": 595,
+  "cores": {
+   "fundo": "#eeece9",
+   "grade": "#e6e4e0",
+   "etiqueta": "#353332",
+   "texto": "#3b3938",
+   "textoLado": "#a9a49b",
+   "destaque": "#3f9159",
+   "destaqueLado": "#245236"
+  }
+ }
+}
