@@ -1,0 +1,70 @@
+{
+ "titulo": {
+  "y": 285,
+  "cor": "#fff1dc",
+  "lado": "#d2461f",
+  "destaque": "#ffb81c",
+  "ladoDestaque": "#a8380f",
+  "palavras": [
+   "JANEIRO",
+   "NINGUÉM",
+   "LISTA",
+   "IGUAL",
+   "LOTA",
+   "CULPA",
+   "DESCONHECIDO",
+   "OUTUBRO",
+   "NOVEMBRO",
+   "GOSTARAM",
+   "SUMIU",
+   "SERVIÇO",
+   "SISTEMA",
+   "TEMPO",
+   "CERTA",
+   "PRONTO",
+   "DISPARO",
+   "AUTORIZOU",
+   "HOJE",
+   "3",
+   "NOVO",
+   "COMPROU"
+  ]
+ },
+ "legenda": {
+  "y": 1418,
+  "tamanho": 74,
+  "cor": "#ffffff",
+  "ativa": "#ffc62e",
+  "contorno": "rgba(14,10,26,.92)"
+ },
+ "trocas": {},
+ "personagem": {},
+ "capa": {
+  "tipo": "clara",
+  "etiquetas": [
+   {
+    "texto": "SEU JANEIRO NÃO É FRACO",
+    "y": 290
+   }
+  ],
+  "linhas": [
+   "VOCÊ NÃO",
+   "CHAMOU"
+  ],
+  "tamanhos": [
+   1.25,
+   1.95
+  ],
+  "linhaDestaque": 1,
+  "y": 595,
+  "cores": {
+   "fundo": "#eeece9",
+   "grade": "#e6e4e0",
+   "etiqueta": "#353332",
+   "texto": "#3b3938",
+   "textoLado": "#a9a49b",
+   "destaque": "#3f9159",
+   "destaqueLado": "#245236"
+  }
+ }
+}
