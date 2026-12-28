@@ -1,0 +1,76 @@
+{
+ "titulo": {
+  "y": 285,
+  "cor": "#fff1dc",
+  "lado": "#d2461f",
+  "destaque": "#ffb81c",
+  "ladoDestaque": "#a8380f",
+  "palavras": [
+   "CONCORRENTE",
+   "GOOGLE",
+   "VÊ",
+   "NOVE",
+   "QUEIMOU",
+   "CELULAR",
+   "QUEM?",
+   "NOTA",
+   "WHATSAPP",
+   "DESCE",
+   "CADÊ",
+   "INSTAGRAM",
+   "BEM",
+   "NEM",
+   "OUTRO",
+   "MELHOR",
+   "EXPLICA",
+   "FAZ",
+   "ONDE",
+   "CHAMAR",
+   "TUDO",
+   "SUA",
+   "PROCURA",
+   "ENCONTRA",
+   "CHAMA",
+   "CONHECE",
+   "AGORA",
+   "CARTEIRA"
+  ]
+ },
+ "legenda": {
+  "y": 1418,
+  "tamanho": 74,
+  "cor": "#ffffff",
+  "ativa": "#ffc62e",
+  "contorno": "rgba(14,10,26,.92)"
+ },
+ "trocas": {},
+ "personagem": {},
+ "capa": {
+  "tipo": "clara",
+  "etiquetas": [
+   {
+    "texto": "NÃO FOI O CONCORRENTE",
+    "y": 290
+   }
+  ],
+  "linhas": [
+   "PERDEU PRO",
+   "GOOGLE"
+  ],
+  "tamanhos": [
+   1.25,
+   1.95
+  ],
+  "linhaDestaque": 1,
+  "y": 595,
+  "cores": {
+   "fundo": "#eeece9",
+   "grade": "#e6e4e0",
+   "etiqueta": "#353332",
+   "texto": "#3b3938",
+   "textoLado": "#a9a49b",
+   "destaque": "#3f9159",
+   "destaqueLado": "#245236"
+  }
+ }
+}
